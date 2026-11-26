@@ -1,0 +1,237 @@
+{
+  "seed_interval": "680001-690003: unused by train, dev, first audit",
+  "models": {
+    "joint_seed91": {
+      "suites": {
+        "new_ordinary": {
+          "total": 120,
+          "full_exact": 107,
+          "numeric_exact": 115,
+          "relation_exact": 109,
+          "positive_relation_worlds": 39,
+          "positive_relation_full_exact": 32,
+          "relation_false_changes": 4,
+          "numeric_invalid": 2,
+          "relation_false_positive": 9
+        },
+        "new_large": {
+          "total": 60,
+          "full_exact": 55,
+          "numeric_exact": 60,
+          "relation_exact": 55,
+          "positive_relation_worlds": 19,
+          "positive_relation_full_exact": 14,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 5
+        },
+        "new_amount_6": {
+          "total": 60,
+          "full_exact": 55,
+          "numeric_exact": 60,
+          "relation_exact": 55,
+          "positive_relation_worlds": 12,
+          "positive_relation_full_exact": 8,
+          "relation_false_changes": 1,
+          "numeric_invalid": 0,
+          "relation_false_positive": 4
+        },
+        "new_mixed": {
+          "total": 120,
+          "full_exact": 110,
+          "numeric_exact": 119,
+          "relation_exact": 111,
+          "positive_relation_worlds": 38,
+          "positive_relation_full_exact": 30,
+          "relation_false_changes": 1,
+          "numeric_invalid": 1,
+          "relation_false_positive": 8
+        }
+      },
+      "long_rollouts": [
+        {
+          "seed": 690001,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 2,
+          "first_incorrect_step": 3,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 690002,
+          "requested": 45,
+          "steps_run": 25,
+          "exact_steps": 7,
+          "first_incorrect_step": 8,
+          "halted_at_step": 25,
+          "changed_actions": 18
+        },
+        {
+          "seed": 690003,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 2,
+          "first_incorrect_step": 3,
+          "halted_at_step": null,
+          "changed_actions": 33
+        }
+      ]
+    },
+    "joint_seed92": {
+      "suites": {
+        "new_ordinary": {
+          "total": 120,
+          "full_exact": 111,
+          "numeric_exact": 118,
+          "relation_exact": 112,
+          "positive_relation_worlds": 39,
+          "positive_relation_full_exact": 31,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 4
+        },
+        "new_large": {
+          "total": 60,
+          "full_exact": 58,
+          "numeric_exact": 60,
+          "relation_exact": 58,
+          "positive_relation_worlds": 19,
+          "positive_relation_full_exact": 17,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 1
+        },
+        "new_amount_6": {
+          "total": 60,
+          "full_exact": 59,
+          "numeric_exact": 60,
+          "relation_exact": 59,
+          "positive_relation_worlds": 12,
+          "positive_relation_full_exact": 11,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 0
+        },
+        "new_mixed": {
+          "total": 120,
+          "full_exact": 116,
+          "numeric_exact": 119,
+          "relation_exact": 117,
+          "positive_relation_worlds": 38,
+          "positive_relation_full_exact": 35,
+          "relation_false_changes": 0,
+          "numeric_invalid": 1,
+          "relation_false_positive": 3
+        }
+      },
+      "long_rollouts": [
+        {
+          "seed": 690001,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 6,
+          "first_incorrect_step": 7,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 690002,
+          "requested": 45,
+          "steps_run": 25,
+          "exact_steps": 7,
+          "first_incorrect_step": 8,
+          "halted_at_step": 25,
+          "changed_actions": 18
+        },
+        {
+          "seed": 690003,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 6,
+          "first_incorrect_step": 7,
+          "halted_at_step": null,
+          "changed_actions": 33
+        }
+      ]
+    },
+    "joint_rollout_seed92": {
+      "suites": {
+        "new_ordinary": {
+          "total": 120,
+          "full_exact": 114,
+          "numeric_exact": 118,
+          "relation_exact": 115,
+          "positive_relation_worlds": 39,
+          "positive_relation_full_exact": 34,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 1
+        },
+        "new_large": {
+          "total": 60,
+          "full_exact": 59,
+          "numeric_exact": 60,
+          "relation_exact": 59,
+          "positive_relation_worlds": 19,
+          "positive_relation_full_exact": 18,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 0
+        },
+        "new_amount_6": {
+          "total": 60,
+          "full_exact": 59,
+          "numeric_exact": 60,
+          "relation_exact": 59,
+          "positive_relation_worlds": 12,
+          "positive_relation_full_exact": 11,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 0
+        },
+        "new_mixed": {
+          "total": 120,
+          "full_exact": 119,
+          "numeric_exact": 119,
+          "relation_exact": 120,
+          "positive_relation_worlds": 38,
+          "positive_relation_full_exact": 38,
+          "relation_false_changes": 0,
+          "numeric_invalid": 1,
+          "relation_false_positive": 0
+        }
+      },
+      "long_rollouts": [
+        {
+          "seed": 690001,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 19,
+          "first_incorrect_step": 20,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 690002,
+          "requested": 45,
+          "steps_run": 25,
+          "exact_steps": 7,
+          "first_incorrect_step": 8,
+          "halted_at_step": 25,
+          "changed_actions": 18
+        },
+        {
+          "seed": 690003,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 42,
+          "first_incorrect_step": 43,
+          "halted_at_step": null,
+          "changed_actions": 33
+        }
+      ]
+    }
+  },
+  "full_state_exact": "numeric AND all own/link/near relation sets"
+}

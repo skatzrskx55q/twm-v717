@@ -1,0 +1,437 @@
+{
+  "seeds": [
+    996001,
+    996015
+  ],
+  "length": 90,
+  "models": {
+    "joint_onpolicy_seed641": {
+      "full_autonomous": 0,
+      "exact_steps": 268,
+      "invalid": 8,
+      "trajectories": [
+        {
+          "seed": 996001,
+          "requested": 90,
+          "steps_run": 77,
+          "exact_steps": 18,
+          "first_incorrect_step": 19,
+          "halted_at_step": 77,
+          "changed_actions": 57
+        },
+        {
+          "seed": 996002,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 11,
+          "first_incorrect_step": 12,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996003,
+          "requested": 90,
+          "steps_run": 29,
+          "exact_steps": 28,
+          "first_incorrect_step": 29,
+          "halted_at_step": 29,
+          "changed_actions": 21
+        },
+        {
+          "seed": 996004,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 16,
+          "first_incorrect_step": 17,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        },
+        {
+          "seed": 996005,
+          "requested": 90,
+          "steps_run": 89,
+          "exact_steps": 1,
+          "first_incorrect_step": 2,
+          "halted_at_step": 89,
+          "changed_actions": 66
+        },
+        {
+          "seed": 996006,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 4,
+          "first_incorrect_step": 2,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996007,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 18,
+          "first_incorrect_step": 19,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996008,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 69,
+          "first_incorrect_step": 70,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996009,
+          "requested": 90,
+          "steps_run": 21,
+          "exact_steps": 20,
+          "first_incorrect_step": 21,
+          "halted_at_step": 21,
+          "changed_actions": 15
+        },
+        {
+          "seed": 996010,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 1,
+          "first_incorrect_step": 2,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996011,
+          "requested": 90,
+          "steps_run": 49,
+          "exact_steps": 18,
+          "first_incorrect_step": 4,
+          "halted_at_step": 49,
+          "changed_actions": 36
+        },
+        {
+          "seed": 996012,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 6,
+          "first_incorrect_step": 7,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996013,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 10,
+          "first_incorrect_step": 11,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996014,
+          "requested": 90,
+          "steps_run": 37,
+          "exact_steps": 35,
+          "first_incorrect_step": 36,
+          "halted_at_step": 37,
+          "changed_actions": 27
+        },
+        {
+          "seed": 996015,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 13,
+          "first_incorrect_step": 14,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        }
+      ]
+    },
+    "joint_mixed_seed654": {
+      "full_autonomous": 0,
+      "exact_steps": 480,
+      "invalid": 8,
+      "trajectories": [
+        {
+          "seed": 996001,
+          "requested": 90,
+          "steps_run": 77,
+          "exact_steps": 18,
+          "first_incorrect_step": 19,
+          "halted_at_step": 77,
+          "changed_actions": 57
+        },
+        {
+          "seed": 996002,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 30,
+          "first_incorrect_step": 31,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996003,
+          "requested": 90,
+          "steps_run": 29,
+          "exact_steps": 28,
+          "first_incorrect_step": 29,
+          "halted_at_step": 29,
+          "changed_actions": 21
+        },
+        {
+          "seed": 996004,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 16,
+          "first_incorrect_step": 17,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        },
+        {
+          "seed": 996005,
+          "requested": 90,
+          "steps_run": 89,
+          "exact_steps": 63,
+          "first_incorrect_step": 64,
+          "halted_at_step": 89,
+          "changed_actions": 66
+        },
+        {
+          "seed": 996006,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 41,
+          "first_incorrect_step": 42,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996007,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 29,
+          "first_incorrect_step": 30,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996008,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 69,
+          "first_incorrect_step": 70,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996009,
+          "requested": 90,
+          "steps_run": 21,
+          "exact_steps": 20,
+          "first_incorrect_step": 21,
+          "halted_at_step": 21,
+          "changed_actions": 15
+        },
+        {
+          "seed": 996010,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 1,
+          "first_incorrect_step": 2,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996011,
+          "requested": 90,
+          "steps_run": 49,
+          "exact_steps": 48,
+          "first_incorrect_step": 49,
+          "halted_at_step": 49,
+          "changed_actions": 36
+        },
+        {
+          "seed": 996012,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 6,
+          "first_incorrect_step": 7,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996013,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 59,
+          "first_incorrect_step": 26,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996014,
+          "requested": 90,
+          "steps_run": 37,
+          "exact_steps": 36,
+          "first_incorrect_step": 37,
+          "halted_at_step": 37,
+          "changed_actions": 27
+        },
+        {
+          "seed": 996015,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 16,
+          "first_incorrect_step": 17,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        }
+      ]
+    },
+    "joint_mixed_seed655": {
+      "full_autonomous": 0,
+      "exact_steps": 428,
+      "invalid": 8,
+      "trajectories": [
+        {
+          "seed": 996001,
+          "requested": 90,
+          "steps_run": 77,
+          "exact_steps": 18,
+          "first_incorrect_step": 19,
+          "halted_at_step": 77,
+          "changed_actions": 57
+        },
+        {
+          "seed": 996002,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 30,
+          "first_incorrect_step": 31,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996003,
+          "requested": 90,
+          "steps_run": 29,
+          "exact_steps": 28,
+          "first_incorrect_step": 29,
+          "halted_at_step": 29,
+          "changed_actions": 21
+        },
+        {
+          "seed": 996004,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 16,
+          "first_incorrect_step": 17,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        },
+        {
+          "seed": 996005,
+          "requested": 90,
+          "steps_run": 89,
+          "exact_steps": 63,
+          "first_incorrect_step": 64,
+          "halted_at_step": 89,
+          "changed_actions": 66
+        },
+        {
+          "seed": 996006,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 5,
+          "first_incorrect_step": 6,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996007,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 29,
+          "first_incorrect_step": 30,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996008,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 69,
+          "first_incorrect_step": 70,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996009,
+          "requested": 90,
+          "steps_run": 21,
+          "exact_steps": 20,
+          "first_incorrect_step": 21,
+          "halted_at_step": 21,
+          "changed_actions": 15
+        },
+        {
+          "seed": 996010,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 1,
+          "first_incorrect_step": 2,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996011,
+          "requested": 90,
+          "steps_run": 49,
+          "exact_steps": 48,
+          "first_incorrect_step": 49,
+          "halted_at_step": 49,
+          "changed_actions": 36
+        },
+        {
+          "seed": 996012,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 6,
+          "first_incorrect_step": 7,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996013,
+          "requested": 90,
+          "steps_run": 90,
+          "exact_steps": 43,
+          "first_incorrect_step": 44,
+          "halted_at_step": null,
+          "changed_actions": 67
+        },
+        {
+          "seed": 996014,
+          "requested": 90,
+          "steps_run": 37,
+          "exact_steps": 36,
+          "first_incorrect_step": 37,
+          "halted_at_step": 37,
+          "changed_actions": 27
+        },
+        {
+          "seed": 996015,
+          "requested": 90,
+          "steps_run": 17,
+          "exact_steps": 16,
+          "first_incorrect_step": 17,
+          "halted_at_step": 17,
+          "changed_actions": 12
+        }
+      ]
+    }
+  },
+  "no_oracle_state_injection": true,
+  "elapsed_s": 5.89
+}

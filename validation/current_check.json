@@ -1,0 +1,14 @@
+{
+  "name": "v717",
+  "exit_code": 0,
+  "seconds": 8.65,
+  "command": [
+    "python",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "tests/test_v717.py"
+  ]
+}

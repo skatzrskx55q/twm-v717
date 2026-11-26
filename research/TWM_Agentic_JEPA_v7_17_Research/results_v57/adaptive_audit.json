@@ -1,0 +1,158 @@
+{
+  "mode": "adaptive",
+  "score_threshold": 0.0,
+  "max_per_role": 16,
+  "training_checkpoint_inherited_from_v56": true,
+  "runs": {
+    "60": {
+      "doors": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 3.2666666666666666,
+        "failure_offsets": []
+      },
+      "reversed_conditions": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.1666666666666665,
+        "failure_offsets": []
+      },
+      "pair": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.7333333333333334,
+        "failure_offsets": []
+      },
+      "swapped": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "quad": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 1.9,
+        "failure_offsets": []
+      },
+      "alias": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 6.333333333333333,
+        "failure_offsets": []
+      },
+      "sparse_87": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "crowded_25": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 62.9,
+        "failure_offsets": []
+      }
+    },
+    "61": {
+      "doors": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 3.2666666666666666,
+        "failure_offsets": []
+      },
+      "reversed_conditions": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.1666666666666665,
+        "failure_offsets": []
+      },
+      "pair": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.7333333333333334,
+        "failure_offsets": []
+      },
+      "swapped": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "quad": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 1.9,
+        "failure_offsets": []
+      },
+      "alias": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 6.333333333333333,
+        "failure_offsets": []
+      },
+      "sparse_87": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "crowded_25": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 62.9,
+        "failure_offsets": []
+      }
+    },
+    "62": {
+      "doors": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 3.2666666666666666,
+        "failure_offsets": []
+      },
+      "reversed_conditions": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.1666666666666665,
+        "failure_offsets": []
+      },
+      "pair": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.7333333333333334,
+        "failure_offsets": []
+      },
+      "swapped": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "quad": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 1.9,
+        "failure_offsets": []
+      },
+      "alias": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 6.333333333333333,
+        "failure_offsets": []
+      },
+      "sparse_87": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 2.5,
+        "failure_offsets": []
+      },
+      "crowded_25": {
+        "exact": 30,
+        "total": 30,
+        "mean_bindings": 62.9,
+        "failure_offsets": []
+      }
+    }
+  }
+}

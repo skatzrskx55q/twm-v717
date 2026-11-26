@@ -1,0 +1,9 @@
+{
+  "version": "v5.7", "status": "failed_preliminary_training", "seed": 7,
+  "model": "RoleRetriever", "scheme": "direct end-to-end training of fact matcher and role aggregator, without literal matching pretraining",
+  "train_steps": 600,
+  "heldout": {"complete_recall_worlds": 5, "worlds": 35, "positive_entities_retrieved": 87, "positive_entities_total": 140, "budget": 6},
+  "diagnosis": "candidate logits collapsed to nearly the same value for all entities; alphabetical tie-breaking missed candidates",
+  "remedy": "synthetic partial-literal matching pretraining (400 batches) then train a role-level aggregator (500 updates). No change to v5.6 transition weights.",
+  "note": "Retained as negative result. Initial failed checkpoint was overwritten during development and is not provided; run trace and results are preserved."
+}

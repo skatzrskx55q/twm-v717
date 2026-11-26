@@ -1,0 +1,194 @@
+{
+  "methods": "No teacher import in runtime. Oracle read only in evaluator/trainer.",
+  "train_amounts": [
+    1,
+    5
+  ],
+  "unseen_amount_6": true,
+  "exact_state_requires_numeric_and_all_three_relation_sets": true,
+  "audit_seeds": [
+    630001,
+    630111,
+    630221,
+    630331,
+    650001,
+    660001,
+    670001
+  ],
+  "models": {
+    "joint_seed91": {
+      "datasets": {
+        "ordinary": {
+          "total": 120,
+          "full_exact": 107,
+          "numeric_exact": 120,
+          "relation_exact": 107,
+          "positive_relation_worlds": 30,
+          "positive_relation_full_exact": 19,
+          "relation_false_changes": 2,
+          "numeric_invalid": 0,
+          "relation_false_positive": 11
+        },
+        "larger": {
+          "total": 70,
+          "full_exact": 65,
+          "numeric_exact": 70,
+          "relation_exact": 65,
+          "positive_relation_worlds": 24,
+          "positive_relation_full_exact": 20,
+          "relation_false_changes": 1,
+          "numeric_invalid": 0,
+          "relation_false_positive": 4
+        },
+        "amount_6_untrained": {
+          "total": 70,
+          "full_exact": 67,
+          "numeric_exact": 70,
+          "relation_exact": 67,
+          "positive_relation_worlds": 25,
+          "positive_relation_full_exact": 22,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 3
+        },
+        "mixed_modes": {
+          "total": 120,
+          "full_exact": 109,
+          "numeric_exact": 118,
+          "relation_exact": 110,
+          "positive_relation_worlds": 41,
+          "positive_relation_full_exact": 33,
+          "relation_false_changes": 2,
+          "numeric_invalid": 1,
+          "relation_false_positive": 7
+        }
+      },
+      "counterfactual": {
+        "pairs": 60,
+        "both_exact": 53,
+        "gold_rule_changed_result_pairs": 44,
+        "correct_same_vs_different_decision": 59
+      },
+      "permutation": {
+        "cases": 40,
+        "equivariant": 40
+      },
+      "rollouts": [
+        {
+          "seed": 660001,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 11,
+          "first_incorrect_step": 12,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 660002,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 2,
+          "first_incorrect_step": 3,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 660003,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 1,
+          "first_incorrect_step": 2,
+          "halted_at_step": null,
+          "changed_actions": 33
+        }
+      ]
+    },
+    "joint_seed92": {
+      "datasets": {
+        "ordinary": {
+          "total": 120,
+          "full_exact": 110,
+          "numeric_exact": 120,
+          "relation_exact": 110,
+          "positive_relation_worlds": 30,
+          "positive_relation_full_exact": 21,
+          "relation_false_changes": 1,
+          "numeric_invalid": 0,
+          "relation_false_positive": 6
+        },
+        "larger": {
+          "total": 70,
+          "full_exact": 65,
+          "numeric_exact": 69,
+          "relation_exact": 65,
+          "positive_relation_worlds": 24,
+          "positive_relation_full_exact": 20,
+          "relation_false_changes": 1,
+          "numeric_invalid": 1,
+          "relation_false_positive": 3
+        },
+        "amount_6_untrained": {
+          "total": 70,
+          "full_exact": 64,
+          "numeric_exact": 70,
+          "relation_exact": 64,
+          "positive_relation_worlds": 25,
+          "positive_relation_full_exact": 19,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 0
+        },
+        "mixed_modes": {
+          "total": 120,
+          "full_exact": 115,
+          "numeric_exact": 119,
+          "relation_exact": 116,
+          "positive_relation_worlds": 41,
+          "positive_relation_full_exact": 37,
+          "relation_false_changes": 0,
+          "numeric_invalid": 1,
+          "relation_false_positive": 3
+        }
+      },
+      "counterfactual": {
+        "pairs": 60,
+        "both_exact": 53,
+        "gold_rule_changed_result_pairs": 44,
+        "correct_same_vs_different_decision": 59
+      },
+      "permutation": {
+        "cases": 40,
+        "equivariant": 40
+      },
+      "rollouts": [
+        {
+          "seed": 660001,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 11,
+          "first_incorrect_step": 12,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 660002,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 2,
+          "first_incorrect_step": 3,
+          "halted_at_step": null,
+          "changed_actions": 33
+        },
+        {
+          "seed": 660003,
+          "requested": 45,
+          "steps_run": 45,
+          "exact_steps": 10,
+          "first_incorrect_step": 6,
+          "halted_at_step": null,
+          "changed_actions": 33
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "version": "v5.6 research",
+  "seed": 60,
+  "base_checkpoint": "checkpoints/v55_seed57_template.pt",
+  "steps": 200,
+  "batch": 5,
+  "train_loss": [
+    [
+      0,
+      1.06945
+    ],
+    [
+      25,
+      0.70182
+    ],
+    [
+      50,
+      0.32328
+    ],
+    [
+      75,
+      0.05814
+    ],
+    [
+      100,
+      0.01987
+    ],
+    [
+      125,
+      0.03275
+    ],
+    [
+      150,
+      0.01094
+    ],
+    [
+      175,
+      0.01351
+    ],
+    [
+      199,
+      0.00236
+    ]
+  ],
+  "evaluation": {
+    "new_collision": {
+      "exact": 14,
+      "total": 20,
+      "changes": 18,
+      "changed_exact": 13,
+      "no_ops": 2,
+      "no_op_exact": 1,
+      "edit_tp": 58,
+      "edit_fp": 6,
+      "edit_fn": 0
+    },
+    "original_samepred": {
+      "exact": 98,
+      "total": 100,
+      "changes": 96,
+      "changed_exact": 94,
+      "no_ops": 4,
+      "no_op_exact": 4,
+      "edit_tp": 374,
+      "edit_fp": 2,
+      "edit_fn": 0
+    },
+    "new_samepred": {
+      "exact": 20,
+      "total": 20,
+      "changes": 20,
+      "changed_exact": 20,
+      "no_ops": 0,
+      "no_op_exact": 0,
+      "edit_tp": 95,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_reverse": {
+      "exact": 20,
+      "total": 20,
+      "changes": 19,
+      "changed_exact": 19,
+      "no_ops": 1,
+      "no_op_exact": 1,
+      "edit_tp": 93,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_fourth": {
+      "exact": 20,
+      "total": 20,
+      "changes": 20,
+      "changed_exact": 20,
+      "no_ops": 0,
+      "no_op_exact": 0,
+      "edit_tp": 70,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_familiar": {
+      "exact": 20,
+      "total": 20,
+      "changes": 18,
+      "changed_exact": 18,
+      "no_ops": 2,
+      "no_op_exact": 2,
+      "edit_tp": 58,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "flip_pairs": {
+      "both_exact": 80,
+      "discriminating_pairs": 80
+    },
+    "eight_step": {
+      "correct": 8,
+      "total": 8
+    }
+  }
+}

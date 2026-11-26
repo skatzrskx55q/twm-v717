@@ -1,0 +1,33 @@
+{
+  "seed": 92,
+  "epochs": 4,
+  "worlds": 3500,
+  "history": [
+    {
+      "epoch": 1,
+      "ordinary_dev_exact": 84,
+      "trajectory_dev_exact": 88,
+      "train_loss": 0.04622
+    },
+    {
+      "epoch": 2,
+      "ordinary_dev_exact": 88,
+      "trajectory_dev_exact": 87,
+      "train_loss": 0.04271
+    },
+    {
+      "epoch": 3,
+      "ordinary_dev_exact": 87,
+      "trajectory_dev_exact": 90,
+      "train_loss": 0.04051
+    },
+    {
+      "epoch": 4,
+      "ordinary_dev_exact": 87,
+      "trajectory_dev_exact": 90,
+      "train_loss": 0.03917
+    }
+  ],
+  "training_trajectories_are_teacher_generated": true,
+  "not_on_policy_DAgger": true
+}

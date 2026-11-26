@@ -1,0 +1,8 @@
+v25 step 1/650: loss=0.1773 mean50=0.1773
+v25 step 100/650: loss=0.0145 mean50=0.0323
+v25 step 200/650: loss=0.0100 mean50=0.0112
+v25 step 300/650: loss=0.0001 mean50=0.0042
+v25 step 400/650: loss=0.0010 mean50=0.0015
+v25 step 500/650: loss=0.0018 mean50=0.0009
+v25 step 600/650: loss=0.0000 mean50=0.0005
+v25 step 650/650: loss=0.0005 mean50=0.0003

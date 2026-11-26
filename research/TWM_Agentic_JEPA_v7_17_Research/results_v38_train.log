@@ -1,0 +1,9 @@
+epoch=4 val_accuracy=0.4736 loss=1.150
+epoch=8 val_accuracy=0.4820 loss=1.126
+epoch=12 val_accuracy=0.4799 loss=1.130
+epoch=16 val_accuracy=0.4717 loss=1.119
+epoch=20 val_accuracy=0.4706 loss=1.119
+epoch=24 val_accuracy=0.4726 loss=1.095
+epoch=28 val_accuracy=0.4762 loss=1.104
+epoch=30 val_accuracy=0.4756 loss=1.101
+{"seed": 3801, "train_effect_examples": 28000, "validation_effect_examples": 4666, "epochs": 30, "best_validation_accuracy": 0.487569659948349, "architecture": "shared 24->96->96->17 network", "support": "fixed 17 monotone candidate functions of three binary variables", "note": "Partial evidence can be structurally non-identifiable; not all validation labels can be recovered."}

@@ -1,0 +1,4 @@
+cwd: TWM_Agentic_JEPA_v7_17_Research
+command: python -m pytest -q -p no:cacheprovider tests/test_v717.py
+..........                                                               [100%]
+10 passed in 2.67s

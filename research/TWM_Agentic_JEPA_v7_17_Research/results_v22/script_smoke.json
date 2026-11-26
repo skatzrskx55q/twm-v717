@@ -1,0 +1,295 @@
+{
+  "comparison": {
+    "seed": 330117,
+    "pairs_per_scenario": 10,
+    "scenarios": [
+      [
+        1,
+        18
+      ],
+      [
+        3,
+        30
+      ],
+      [
+        6,
+        80
+      ],
+      [
+        12,
+        100
+      ],
+      [
+        20,
+        120
+      ]
+    ],
+    "v2_1": {
+      "near_misses": [
+        {
+          "conditions": 1,
+          "distractors": 18,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.954728714376688
+        },
+        {
+          "conditions": 3,
+          "distractors": 30,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.993714597215876
+        },
+        {
+          "conditions": 6,
+          "distractors": 80,
+          "pairs": 10,
+          "both_validity_accuracy": 0.9,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 0.9,
+          "probability_gap": 0.9152980692771961
+        },
+        {
+          "conditions": 12,
+          "distractors": 100,
+          "pairs": 10,
+          "both_validity_accuracy": 0.9,
+          "both_exact_state_accuracy": 0.9,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 0.9,
+          "probability_gap": 0.8954833783587673
+        },
+        {
+          "conditions": 20,
+          "distractors": 120,
+          "pairs": 10,
+          "both_validity_accuracy": 0.9,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 0.9,
+          "probability_gap": 0.9148377051722492
+        }
+      ],
+      "other_tests": {
+        "counterfactual_swap": {
+          "pairs": 10,
+          "correct_pair": 1.0,
+          "exact_pair": 1.0
+        },
+        "counterfactual_new": {
+          "pairs": 10,
+          "correct_pair": 1.0,
+          "exact_pair": 1.0
+        },
+        "novel_k0_d18": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        },
+        "novel_k4_d18": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        },
+        "novel_k8_d45": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        }
+      }
+    },
+    "v2_2": {
+      "near_misses": [
+        {
+          "conditions": 1,
+          "distractors": 18,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.9989573974977247
+        },
+        {
+          "conditions": 3,
+          "distractors": 30,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.9998775301237401
+        },
+        {
+          "conditions": 6,
+          "distractors": 80,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.9999201804229415
+        },
+        {
+          "conditions": 12,
+          "distractors": 100,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.9999353758100142
+        },
+        {
+          "conditions": 20,
+          "distractors": 120,
+          "pairs": 10,
+          "both_validity_accuracy": 1.0,
+          "both_exact_state_accuracy": 1.0,
+          "positive_valid_recall": 1.0,
+          "negative_reject_rate": 1.0,
+          "probability_gap": 0.9999344431781537
+        }
+      ],
+      "other_tests": {
+        "counterfactual_swap": {
+          "pairs": 10,
+          "correct_pair": 1.0,
+          "exact_pair": 1.0
+        },
+        "counterfactual_new": {
+          "pairs": 10,
+          "correct_pair": 1.0,
+          "exact_pair": 1.0
+        },
+        "novel_k0_d18": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        },
+        "novel_k4_d18": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        },
+        "novel_k8_d45": {
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state": 1.0
+        }
+      }
+    },
+    "elapsed_seconds": 0.9
+  },
+  "multi_effect": {
+    "v2_1": {
+      "seed": 330134,
+      "results": [
+        {
+          "conditions": 1,
+          "additions": 2,
+          "removals": 2,
+          "distractors": 16,
+          "n": 10,
+          "validity_accuracy": 0.9,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 3,
+          "additions": 4,
+          "removals": 4,
+          "distractors": 30,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 8,
+          "additions": 6,
+          "removals": 6,
+          "distractors": 60,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 12,
+          "additions": 8,
+          "removals": 8,
+          "distractors": 100,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        }
+      ],
+      "note": "Held-out grammar with 2..8 effects of each kind. Effects still must be specified in rules."
+    },
+    "v2_2": {
+      "seed": 330134,
+      "results": [
+        {
+          "conditions": 1,
+          "additions": 2,
+          "removals": 2,
+          "distractors": 16,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 3,
+          "additions": 4,
+          "removals": 4,
+          "distractors": 30,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 8,
+          "additions": 6,
+          "removals": 6,
+          "distractors": 60,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        },
+        {
+          "conditions": 12,
+          "additions": 8,
+          "removals": 8,
+          "distractors": 100,
+          "n": 10,
+          "validity_accuracy": 1.0,
+          "exact_state_accuracy": 1.0,
+          "edit_precision": 1.0,
+          "edit_recall": 1.0
+        }
+      ],
+      "note": "Held-out grammar with 2..8 effects of each kind. Effects still must be specified in rules."
+    }
+  },
+  "training_invoked": false,
+  "note": "For model v2.2, the primary change is data curriculum."
+}

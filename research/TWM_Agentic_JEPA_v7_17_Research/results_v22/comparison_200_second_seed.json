@@ -1,0 +1,189 @@
+{
+  "seed": 845977,
+  "pairs_per_scenario": 200,
+  "scenarios": [
+    [
+      1,
+      18
+    ],
+    [
+      3,
+      30
+    ],
+    [
+      6,
+      80
+    ],
+    [
+      12,
+      100
+    ],
+    [
+      20,
+      120
+    ]
+  ],
+  "v2_1": {
+    "near_misses": [
+      {
+        "conditions": 1,
+        "distractors": 18,
+        "pairs": 200,
+        "both_validity_accuracy": 0.785,
+        "both_exact_state_accuracy": 0.895,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.785,
+        "probability_gap": 0.7709487407281995
+      },
+      {
+        "conditions": 3,
+        "distractors": 30,
+        "pairs": 200,
+        "both_validity_accuracy": 0.8,
+        "both_exact_state_accuracy": 0.94,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.8,
+        "probability_gap": 0.8258069368958241
+      },
+      {
+        "conditions": 6,
+        "distractors": 80,
+        "pairs": 200,
+        "both_validity_accuracy": 0.84,
+        "both_exact_state_accuracy": 0.915,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.84,
+        "probability_gap": 0.8504987713352602
+      },
+      {
+        "conditions": 12,
+        "distractors": 100,
+        "pairs": 200,
+        "both_validity_accuracy": 0.87,
+        "both_exact_state_accuracy": 0.945,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.87,
+        "probability_gap": 0.8806111605542537
+      },
+      {
+        "conditions": 20,
+        "distractors": 120,
+        "pairs": 200,
+        "both_validity_accuracy": 0.83,
+        "both_exact_state_accuracy": 0.95,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.83,
+        "probability_gap": 0.849468897000188
+      }
+    ],
+    "other_tests": {
+      "counterfactual_swap": {
+        "pairs": 200,
+        "correct_pair": 1.0,
+        "exact_pair": 1.0
+      },
+      "counterfactual_new": {
+        "pairs": 200,
+        "correct_pair": 1.0,
+        "exact_pair": 1.0
+      },
+      "novel_k0_d18": {
+        "n": 200,
+        "validity_accuracy": 1.0,
+        "exact_state": 1.0
+      },
+      "novel_k4_d18": {
+        "n": 200,
+        "validity_accuracy": 0.955,
+        "exact_state": 0.975
+      },
+      "novel_k8_d45": {
+        "n": 200,
+        "validity_accuracy": 0.935,
+        "exact_state": 0.975
+      }
+    }
+  },
+  "v2_2": {
+    "near_misses": [
+      {
+        "conditions": 1,
+        "distractors": 18,
+        "pairs": 200,
+        "both_validity_accuracy": 0.97,
+        "both_exact_state_accuracy": 0.97,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.97,
+        "probability_gap": 0.9689800163233303
+      },
+      {
+        "conditions": 3,
+        "distractors": 30,
+        "pairs": 200,
+        "both_validity_accuracy": 1.0,
+        "both_exact_state_accuracy": 1.0,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 1.0,
+        "probability_gap": 0.9998725159550577
+      },
+      {
+        "conditions": 6,
+        "distractors": 80,
+        "pairs": 200,
+        "both_validity_accuracy": 0.985,
+        "both_exact_state_accuracy": 0.985,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.985,
+        "probability_gap": 0.9849224184320338
+      },
+      {
+        "conditions": 12,
+        "distractors": 100,
+        "pairs": 200,
+        "both_validity_accuracy": 0.985,
+        "both_exact_state_accuracy": 0.985,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.985,
+        "probability_gap": 0.9849367383581159
+      },
+      {
+        "conditions": 20,
+        "distractors": 120,
+        "pairs": 200,
+        "both_validity_accuracy": 0.995,
+        "both_exact_state_accuracy": 0.995,
+        "positive_valid_recall": 1.0,
+        "negative_reject_rate": 0.995,
+        "probability_gap": 0.9949362621954185
+      }
+    ],
+    "other_tests": {
+      "counterfactual_swap": {
+        "pairs": 200,
+        "correct_pair": 1.0,
+        "exact_pair": 1.0
+      },
+      "counterfactual_new": {
+        "pairs": 200,
+        "correct_pair": 1.0,
+        "exact_pair": 1.0
+      },
+      "novel_k0_d18": {
+        "n": 200,
+        "validity_accuracy": 1.0,
+        "exact_state": 1.0
+      },
+      "novel_k4_d18": {
+        "n": 200,
+        "validity_accuracy": 1.0,
+        "exact_state": 1.0
+      },
+      "novel_k8_d45": {
+        "n": 200,
+        "validity_accuracy": 1.0,
+        "exact_state": 1.0
+      }
+    }
+  },
+  "elapsed_seconds": 15.73
+}

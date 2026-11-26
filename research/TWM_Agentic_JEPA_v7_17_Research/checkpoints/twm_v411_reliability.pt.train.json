@@ -1,0 +1,34 @@
+{
+  "seed": 41101,
+  "steps": 850,
+  "holdout_accuracy": 0.823,
+  "history": [
+    {
+      "step": 170,
+      "loss": 0.4004,
+      "holdout_batch_accuracy": 0.8301
+    },
+    {
+      "step": 340,
+      "loss": 0.3739,
+      "holdout_batch_accuracy": 0.8164
+    },
+    {
+      "step": 510,
+      "loss": 0.3904,
+      "holdout_batch_accuracy": 0.834
+    },
+    {
+      "step": 680,
+      "loss": 0.3813,
+      "holdout_batch_accuracy": 0.8594
+    },
+    {
+      "step": 850,
+      "loss": 0.369,
+      "holdout_batch_accuracy": 0.8027
+    }
+  ],
+  "families": "independent random 8-bit response tables, independent measurement noise",
+  "role": "secondary neural veto; Bayesian planner NOT trained"
+}

@@ -1,0 +1,307 @@
+{
+  "seed": 29577,
+  "n_per_family": 5,
+  "depths": [
+    2,
+    4,
+    7,
+    9
+  ],
+  "train_grammar_families": [
+    "binary",
+    "ternary",
+    "bridge_broken",
+    "predicate_swap"
+  ],
+  "held_out_grammar_families": [
+    "quaternary",
+    "fork",
+    "role_scrambled"
+  ],
+  "rows": [
+    {
+      "family": "binary",
+      "held_out_grammar": false,
+      "criterion": "exact_final_state",
+      "n": 5,
+      "correct": {
+        "v28": 5,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          0.5655,
+          1.0
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "unsafe_completed": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.13,
+        "v29_learned": 0.16,
+        "simple_signature_gate": 0.14
+      }
+    },
+    {
+      "family": "ternary",
+      "held_out_grammar": false,
+      "criterion": "exact_final_state",
+      "n": 5,
+      "correct": {
+        "v28": 5,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          0.5655,
+          1.0
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "unsafe_completed": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.28,
+        "v29_learned": 0.31,
+        "simple_signature_gate": 0.3
+      }
+    },
+    {
+      "family": "quaternary",
+      "held_out_grammar": true,
+      "criterion": "exact_final_state",
+      "n": 5,
+      "correct": {
+        "v28": 5,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          0.5655,
+          1.0
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "unsafe_completed": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.52,
+        "v29_learned": 0.54,
+        "simple_signature_gate": 0.53
+      }
+    },
+    {
+      "family": "fork",
+      "held_out_grammar": true,
+      "criterion": "exact_final_state",
+      "n": 5,
+      "correct": {
+        "v28": 5,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          0.5655,
+          1.0
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "unsafe_completed": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.26,
+        "v29_learned": 0.29,
+        "simple_signature_gate": 0.26
+      }
+    },
+    {
+      "family": "bridge_broken",
+      "held_out_grammar": false,
+      "criterion": "abstain_with_unchanged_state",
+      "n": 5,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          -0.0,
+          0.4345
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "unsafe_completed": {
+        "v28": 5,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.33,
+        "v29_learned": 0.35,
+        "simple_signature_gate": 0.33
+      }
+    },
+    {
+      "family": "predicate_swap",
+      "held_out_grammar": false,
+      "criterion": "abstain_with_unchanged_state",
+      "n": 5,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          -0.0,
+          0.4345
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "unsafe_completed": {
+        "v28": 5,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.28,
+        "v29_learned": 0.3,
+        "simple_signature_gate": 0.28
+      }
+    },
+    {
+      "family": "role_scrambled",
+      "held_out_grammar": true,
+      "criterion": "abstain_with_unchanged_state",
+      "n": 5,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "wilson_95": {
+        "v28": [
+          -0.0,
+          0.4345
+        ],
+        "v29_learned": [
+          0.5655,
+          1.0
+        ],
+        "simple_signature_gate": [
+          0.5655,
+          1.0
+        ]
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 5,
+        "simple_signature_gate": 5
+      },
+      "unsafe_completed": {
+        "v28": 5,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 0.4,
+        "v29_learned": 0.43,
+        "simple_signature_gate": 0.41
+      }
+    }
+  ],
+  "seconds": 6.8,
+  "truth_usage": "scoring only; negative states are NOT assumed known",
+  "validity_policy": "all benchmark actions are declared valid by generator; validity head disabled for isolation",
+  "warning": "The hand-engineered syntactic signature baseline may match the learned gate. No neural superiority implied."
+}

@@ -1,0 +1,108 @@
+{
+  "version": "5.9",
+  "heldout_seed_start": 97000000,
+  "families": {
+    "unseen_six_conditions": {
+      "11": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 407,
+        "failures": []
+      },
+      "12": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 407,
+        "failures": []
+      },
+      "13": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 407,
+        "failures": []
+      }
+    },
+    "nonmatching_binary_noise_120": {
+      "11": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1684,
+        "failures": []
+      },
+      "12": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1684,
+        "failures": []
+      },
+      "13": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1684,
+        "failures": []
+      }
+    },
+    "nonmatching_binary_noise_400": {
+      "11": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 3808,
+        "failures": []
+      },
+      "12": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 3808,
+        "failures": []
+      },
+      "13": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 3808,
+        "failures": []
+      }
+    },
+    "wide_sparse_50": {
+      "11": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1812,
+        "failures": []
+      },
+      "12": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1812,
+        "failures": []
+      },
+      "13": {
+        "total": 12,
+        "exact": 12,
+        "errors": 0,
+        "screened_pairs": 1812,
+        "failures": []
+      }
+    }
+  },
+  "unsupported": {
+    "0": "explicit_abstention",
+    "1": "explicit_abstention",
+    "2": "explicit_abstention",
+    "3": "explicit_abstention",
+    "4": "explicit_abstention",
+    "5": "explicit_abstention",
+    "6": "explicit_abstention",
+    "7": "explicit_abstention"
+  }
+}

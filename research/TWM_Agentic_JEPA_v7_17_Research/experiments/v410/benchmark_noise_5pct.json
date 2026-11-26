@@ -1,0 +1,372 @@
+{
+  "version": "4.10",
+  "seed": 41277,
+  "cases_per_category": 45,
+  "budget": 10,
+  "noise": 0.05,
+  "conditions": {
+    "renamed_2": {
+      "cases": 45,
+      "relation_count": 2,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 37,
+        "symbolic_active": 37,
+        "structural_only": 0,
+        "random_probe_neural": 36
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 37,
+          "abstained": 8
+        },
+        "symbolic_active": {
+          "predicted": 37,
+          "abstained": 8
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "predicted": 36,
+          "abstained": 9
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 6,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 18,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 19,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 24,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        }
+      ]
+    },
+    "renamed_3": {
+      "cases": 45,
+      "relation_count": 3,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 36,
+        "symbolic_active": 36,
+        "structural_only": 0,
+        "random_probe_neural": 22
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 36,
+          "abstained": 9
+        },
+        "symbolic_active": {
+          "predicted": 36,
+          "abstained": 9
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "predicted": 22,
+          "abstained": 23
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 2,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 3,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 5,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        },
+        {
+          "case": 10,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        }
+      ]
+    },
+    "arity3": {
+      "cases": 45,
+      "relation_count": 3,
+      "arity": 3,
+      "category": "matched",
+      "correct": {
+        "neural_active": 44,
+        "symbolic_active": 44,
+        "structural_only": 0,
+        "random_probe_neural": 25
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 44,
+          "abstained": 1
+        },
+        "symbolic_active": {
+          "predicted": 44,
+          "abstained": 1
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "abstained": 19,
+          "predicted": 26
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 21,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        }
+      ]
+    },
+    "arity4": {
+      "cases": 45,
+      "relation_count": 3,
+      "arity": 4,
+      "category": "matched",
+      "correct": {
+        "neural_active": 35,
+        "symbolic_active": 35,
+        "structural_only": 0,
+        "random_probe_neural": 23
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 35,
+          "abstained": 10
+        },
+        "symbolic_active": {
+          "predicted": 35,
+          "abstained": 10
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "predicted": 24,
+          "abstained": 21
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 4,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 7,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 11,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        },
+        {
+          "case": 14,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        }
+      ]
+    },
+    "four_candidates": {
+      "cases": 45,
+      "relation_count": 4,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 37,
+        "symbolic_active": 37,
+        "structural_only": 0,
+        "random_probe_neural": 10
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 38,
+          "abstained": 7
+        },
+        "symbolic_active": {
+          "predicted": 38,
+          "abstained": 7
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "predicted": 10,
+          "abstained": 35
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 1,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        },
+        {
+          "case": 4,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        },
+        {
+          "case": 6,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        },
+        {
+          "case": 10,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "no_behavioral_match",
+            "candidate_count": 0
+          }
+        }
+      ]
+    },
+    "novel_semantics": {
+      "cases": 45,
+      "relation_count": 3,
+      "arity": 2,
+      "category": "novel",
+      "correct": {
+        "neural_active": 23,
+        "symbolic_active": 23,
+        "structural_only": 45,
+        "random_probe_neural": 35
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 22,
+          "abstained": 23
+        },
+        "symbolic_active": {
+          "predicted": 22,
+          "abstained": 23
+        },
+        "structural_only": {
+          "abstained": 45
+        },
+        "random_probe_neural": {
+          "predicted": 10,
+          "abstained": 35
+        }
+      },
+      "mean_active_probes": 10.0,
+      "neural_failures_sample": [
+        {
+          "case": 0,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 10
+          }
+        },
+        {
+          "case": 1,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 10
+          }
+        },
+        {
+          "case": 2,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 10
+          }
+        },
+        {
+          "case": 3,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 10
+          }
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1.37,
+  "inference_truth_access": false,
+  "important": "A named relation can be experimentally activated in the target; source has complete 8-context behavior; target holdout excluded from probing. This is not arbitrary-world causal discovery."
+}

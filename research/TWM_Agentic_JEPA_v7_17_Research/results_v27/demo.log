@@ -1,0 +1,4 @@
+TWM v2.7 CPU demo: TRAINING/TRUTH only used for evaluation after inference
+valid: True status: complete selected: 2
+exact_state: True
+proposed novel predicates: 0

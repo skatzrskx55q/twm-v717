@@ -1,0 +1,42 @@
+{
+  "seed": 31001,
+  "difficulty": "paired",
+  "n_per_depth": 3,
+  "rows": [
+    {
+      "depth": 2,
+      "n": 3,
+      "hybrid_exact": 3,
+      "rule_only_exact": 0,
+      "empirical_only_exact": 0,
+      "hybrid_abstain": 0,
+      "hybrid_validity_correct": 3,
+      "declared_exact": 3,
+      "observed_effect_exact": 3
+    },
+    {
+      "depth": 4,
+      "n": 3,
+      "hybrid_exact": 3,
+      "rule_only_exact": 0,
+      "empirical_only_exact": 0,
+      "hybrid_abstain": 0,
+      "hybrid_validity_correct": 3,
+      "declared_exact": 3,
+      "observed_effect_exact": 3
+    },
+    {
+      "depth": 7,
+      "n": 3,
+      "hybrid_exact": 3,
+      "rule_only_exact": 0,
+      "empirical_only_exact": 0,
+      "hybrid_abstain": 0,
+      "hybrid_validity_correct": 3,
+      "declared_exact": 3,
+      "observed_effect_exact": 3
+    }
+  ],
+  "elapsed_seconds": 0.56,
+  "notes": "Paired synthetic generator; frozen v3.0 and v2.8, no new weights; symbolic composition baseline can match this task."
+}

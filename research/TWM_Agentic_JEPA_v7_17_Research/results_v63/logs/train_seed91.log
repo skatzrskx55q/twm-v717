@@ -1,0 +1,6 @@
+91 {'epoch': 1, 'train_loss': 0.46312, 'val_joint_exact': 85, 'val_numeric_exact': 119, 'val_relations_exact': 85, 'val_relation_changed_exact': 2, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 2, 'train_loss': 0.2104, 'val_joint_exact': 90, 'val_numeric_exact': 119, 'val_relations_exact': 90, 'val_relation_changed_exact': 11, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 3, 'train_loss': 0.11699, 'val_joint_exact': 107, 'val_numeric_exact': 119, 'val_relations_exact': 107, 'val_relation_changed_exact': 28, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 4, 'train_loss': 0.0821, 'val_joint_exact': 103, 'val_numeric_exact': 119, 'val_relations_exact': 103, 'val_relation_changed_exact': 27, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 5, 'train_loss': 0.07031, 'val_joint_exact': 109, 'val_numeric_exact': 119, 'val_relations_exact': 109, 'val_relation_changed_exact': 30, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 6, 'train_loss': 0.06556, 'val_joint_exact': 112, 'val_numeric_exact': 119, 'val_relations_exact': 112, 'val_relation_changed_exact': 31, 'val_relation_changed_count': 37, 'validation_worlds': 120}

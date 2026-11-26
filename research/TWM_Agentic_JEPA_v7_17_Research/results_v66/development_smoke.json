@@ -1,0 +1,398 @@
+{
+  "audit_seeds": {
+    "ordinary": 1800101,
+    "larger": 1800201,
+    "amount6": 1800301,
+    "boundary": 1800401,
+    "four_laws": 1800501,
+    "rollout45": 1810001,
+    "rollout90": 1820001
+  },
+  "all_models_same_cases": true,
+  "teacher_only_evaluation": true,
+  "no_oracle_state_injection": true,
+  "no_runtime_repair": true,
+  "results": {
+    "joint_mixed_seed654": {
+      "datasets": {
+        "ordinary": {
+          "total": 150,
+          "full_exact": 148,
+          "numeric_exact": 148,
+          "relation_exact": 149,
+          "positive_relation_worlds": 41,
+          "positive_relation_full_exact": 41,
+          "relation_false_changes": 1,
+          "numeric_invalid": 2,
+          "relation_false_positive": 1
+        },
+        "larger": {
+          "total": 60,
+          "full_exact": 57,
+          "numeric_exact": 57,
+          "relation_exact": 58,
+          "positive_relation_worlds": 22,
+          "positive_relation_full_exact": 21,
+          "relation_false_changes": 1,
+          "numeric_invalid": 2,
+          "relation_false_positive": 1
+        },
+        "amount6": {
+          "total": 60,
+          "full_exact": 59,
+          "numeric_exact": 60,
+          "relation_exact": 59,
+          "positive_relation_worlds": 17,
+          "positive_relation_full_exact": 16,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 0
+        },
+        "boundary": {
+          "total": 80,
+          "full_exact": 73,
+          "numeric_exact": 74,
+          "relation_exact": 76,
+          "positive_relation_worlds": 25,
+          "positive_relation_full_exact": 23,
+          "relation_false_changes": 2,
+          "numeric_invalid": 2,
+          "relation_false_positive": 2
+        }
+      },
+      "four_law_full": 35,
+      "four_law_total": 35,
+      "rollout45": {
+        "full": 2,
+        "count": 6,
+        "exact_steps": 127,
+        "invalid": 1,
+        "first_error_steps": [
+          5,
+          3,
+          3,
+          null,
+          null,
+          6
+        ],
+        "episodes": [
+          {
+            "seed": 1810001,
+            "requested": 45,
+            "steps_run": 5,
+            "exact_steps": 4,
+            "first_incorrect_step": 5,
+            "halted_at_step": 5,
+            "changed_actions": 3
+          },
+          {
+            "seed": 1810002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 2,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810003,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 26,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810005,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810006,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout90": {
+        "full": 0,
+        "count": 6,
+        "exact_steps": 140,
+        "invalid": 1,
+        "first_error_steps": [
+          3,
+          10,
+          20,
+          30,
+          50,
+          20
+        ],
+        "episodes": [
+          {
+            "seed": 1820001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 2,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820002,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820003,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 19,
+            "first_incorrect_step": 20,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820004,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 29,
+            "first_incorrect_step": 30,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 49,
+            "first_incorrect_step": 50,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820006,
+            "requested": 90,
+            "steps_run": 53,
+            "exact_steps": 32,
+            "first_incorrect_step": 20,
+            "halted_at_step": 53,
+            "changed_actions": 39
+          }
+        ]
+      }
+    },
+    "joint_onpolicy_seed661": {
+      "datasets": {
+        "ordinary": {
+          "total": 150,
+          "full_exact": 147,
+          "numeric_exact": 148,
+          "relation_exact": 148,
+          "positive_relation_worlds": 41,
+          "positive_relation_full_exact": 40,
+          "relation_false_changes": 1,
+          "numeric_invalid": 1,
+          "relation_false_positive": 1
+        },
+        "larger": {
+          "total": 60,
+          "full_exact": 56,
+          "numeric_exact": 57,
+          "relation_exact": 57,
+          "positive_relation_worlds": 22,
+          "positive_relation_full_exact": 20,
+          "relation_false_changes": 1,
+          "numeric_invalid": 2,
+          "relation_false_positive": 2
+        },
+        "amount6": {
+          "total": 60,
+          "full_exact": 58,
+          "numeric_exact": 60,
+          "relation_exact": 58,
+          "positive_relation_worlds": 17,
+          "positive_relation_full_exact": 15,
+          "relation_false_changes": 0,
+          "numeric_invalid": 0,
+          "relation_false_positive": 1
+        },
+        "boundary": {
+          "total": 80,
+          "full_exact": 74,
+          "numeric_exact": 74,
+          "relation_exact": 78,
+          "positive_relation_worlds": 25,
+          "positive_relation_full_exact": 24,
+          "relation_false_changes": 1,
+          "numeric_invalid": 1,
+          "relation_false_positive": 1
+        }
+      },
+      "four_law_full": 35,
+      "four_law_total": 35,
+      "rollout45": {
+        "full": 0,
+        "count": 6,
+        "exact_steps": 35,
+        "invalid": 1,
+        "first_error_steps": [
+          5,
+          3,
+          16,
+          10,
+          3,
+          4
+        ],
+        "episodes": [
+          {
+            "seed": 1810001,
+            "requested": 45,
+            "steps_run": 5,
+            "exact_steps": 4,
+            "first_incorrect_step": 5,
+            "halted_at_step": 5,
+            "changed_actions": 3
+          },
+          {
+            "seed": 1810002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 2,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810003,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 15,
+            "first_incorrect_step": 16,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810005,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 2,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 1810006,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 3,
+            "first_incorrect_step": 4,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout90": {
+        "full": 0,
+        "count": 6,
+        "exact_steps": 97,
+        "invalid": 1,
+        "first_error_steps": [
+          3,
+          10,
+          10,
+          30,
+          8,
+          40
+        ],
+        "episodes": [
+          {
+            "seed": 1820001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 2,
+            "first_incorrect_step": 3,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820002,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820003,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820004,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 29,
+            "first_incorrect_step": 30,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 1820006,
+            "requested": 90,
+            "steps_run": 53,
+            "exact_steps": 39,
+            "first_incorrect_step": 40,
+            "halted_at_step": 53,
+            "changed_actions": 39
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 6.65
+}

@@ -1,0 +1,62 @@
+{
+  "training_steps": 1100,
+  "seed": 46011,
+  "seconds": 19.13,
+  "trace": [
+    {
+      "step": 100,
+      "loss": 0.94998
+    },
+    {
+      "step": 200,
+      "loss": 0.16033
+    },
+    {
+      "step": 300,
+      "loss": 0.36204
+    },
+    {
+      "step": 400,
+      "loss": 0.03683
+    },
+    {
+      "step": 500,
+      "loss": 0.01105
+    },
+    {
+      "step": 600,
+      "loss": 0.01125
+    },
+    {
+      "step": 700,
+      "loss": 0.00652
+    },
+    {
+      "step": 800,
+      "loss": 0.00507
+    },
+    {
+      "step": 900,
+      "loss": 0.00431
+    },
+    {
+      "step": 1000,
+      "loss": 0.00347
+    },
+    {
+      "step": 1100,
+      "loss": 0.00203
+    }
+  ],
+  "train_depths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "train_arities": [
+    2,
+    3
+  ],
+  "statement": "training labels: synthetic source/target entity mapping and causal effect tags; no oracle at inference"
+}

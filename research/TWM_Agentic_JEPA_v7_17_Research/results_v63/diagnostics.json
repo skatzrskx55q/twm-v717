@@ -1,0 +1,21 @@
+{
+  "fresh_seed": 700001,
+  "counterfactual": {
+    "pairs": 60,
+    "both_exact": 56,
+    "gold_rule_changed_result_pairs": 44,
+    "correct_same_vs_different_decision": 59
+  },
+  "permutation": {
+    "cases": 40,
+    "equivariant": 40
+  },
+  "set_to_no_effect_mode_ablation": {
+    "worlds": 120,
+    "model_full_exact": 119,
+    "forced_mode_none_full_exact": 79,
+    "preserve_entire_state_baseline_exact": 52,
+    "truly_changed_relation_worlds": 41,
+    "changed_relation_full_exact": 40
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "n_per_category": 8,
+  "seed_range": [
+    5000,
+    5007
+  ],
+  "results": [
+    {
+      "relation_arity": 2,
+      "hops": [
+        1,
+        4
+      ],
+      "n": 8,
+      "exact_final": 8,
+      "complete": 8
+    },
+    {
+      "relation_arity": 3,
+      "hops": [
+        1,
+        4
+      ],
+      "n": 8,
+      "exact_final": 8,
+      "complete": 8
+    },
+    {
+      "relation_arity": 2,
+      "hops": [
+        5,
+        8
+      ],
+      "n": 8,
+      "exact_final": 8,
+      "complete": 8
+    },
+    {
+      "relation_arity": 3,
+      "hops": [
+        5,
+        8
+      ],
+      "n": 8,
+      "exact_final": 8,
+      "complete": 8
+    }
+  ],
+  "note": "These are synthetic generated relationships with a templated extra argument; not an arbitrary new formal logic."
+}

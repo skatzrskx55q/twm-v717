@@ -1,0 +1,73 @@
+{
+  "config": {
+    "worlds_per_law": 10,
+    "support_transitions_per_world": 24,
+    "heldout_queries_per_world": 12,
+    "gradient_steps_per_world": 35,
+    "noise_per_observed_bit": 0.05,
+    "first_world_seed": 901000,
+    "laws": [
+      "toggle",
+      "set",
+      "parity",
+      "clear"
+    ],
+    "base_weights": "checkpoints/jepa.pt",
+    "heldout_never_used_for_adaptation": true
+  },
+  "laws": {
+    "toggle": {
+      "full": {
+        "queries": 120,
+        "disagreements": 0,
+        "base_exact": 119,
+        "adapt_exact": 66,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 0,
+        "symbolic_exact": 108,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 12
+      }
+    },
+    "set": {
+      "full": {
+        "queries": 120,
+        "disagreements": 57,
+        "base_exact": 63,
+        "adapt_exact": 37,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 12,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      }
+    },
+    "parity": {
+      "full": {
+        "queries": 120,
+        "disagreements": 29,
+        "base_exact": 91,
+        "adapt_exact": 29,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 0,
+        "symbolic_exact": 96,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 24
+      }
+    },
+    "clear": {
+      "full": {
+        "queries": 120,
+        "disagreements": 59,
+        "base_exact": 61,
+        "adapt_exact": 37,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 14,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      }
+    }
+  },
+  "total": {}
+}

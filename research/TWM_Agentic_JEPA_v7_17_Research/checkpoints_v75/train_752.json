@@ -1,0 +1,58 @@
+{
+  "seed": 752,
+  "steps": 1800,
+  "worlds": 650,
+  "seconds": 10.63,
+  "logs": [
+    {
+      "step": 0,
+      "mean_case_loss": 0.47858,
+      "gate_loss": 1.68747
+    },
+    {
+      "step": 200,
+      "mean_case_loss": 0.35582,
+      "gate_loss": 0.09556
+    },
+    {
+      "step": 400,
+      "mean_case_loss": 0.06724,
+      "gate_loss": 0.028
+    },
+    {
+      "step": 600,
+      "mean_case_loss": 0.03634,
+      "gate_loss": 0.0112
+    },
+    {
+      "step": 800,
+      "mean_case_loss": 0.04104,
+      "gate_loss": 0.00603
+    },
+    {
+      "step": 1000,
+      "mean_case_loss": 0.0423,
+      "gate_loss": 0.0057
+    },
+    {
+      "step": 1200,
+      "mean_case_loss": 0.0497,
+      "gate_loss": 0.00334
+    },
+    {
+      "step": 1400,
+      "mean_case_loss": 0.03076,
+      "gate_loss": 0.00517
+    },
+    {
+      "step": 1600,
+      "mean_case_loss": 0.01407,
+      "gate_loss": 0.00311
+    },
+    {
+      "step": 1799,
+      "mean_case_loss": 0.03535,
+      "gate_loss": 0.00737
+    }
+  ]
+}

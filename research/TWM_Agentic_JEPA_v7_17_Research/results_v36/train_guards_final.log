@@ -1,0 +1,171 @@
+epoch 1 loss 0.102 val 1.0 threshold 0.5
+epoch 5 loss 0.007 val 1.0 threshold 0.5
+epoch 10 loss 0.001 val 1.0 threshold 0.5
+epoch 15 loss 0.0 val 1.0 threshold 0.5
+epoch 20 loss 0.003 val 1.0 threshold 0.5
+{
+  "trained_on_guard_counts": [
+    1,
+    2,
+    3
+  ],
+  "unseen_guard_count": 4,
+  "train_worlds": 800,
+  "validation_worlds": 120,
+  "threshold": 0.5,
+  "validation": {
+    "exact_guard_sets": 120,
+    "worlds": 120,
+    "accuracy": 1.0,
+    "per_condition_count": {
+      "1": [
+        40,
+        40
+      ],
+      "2": [
+        40,
+        40
+      ],
+      "3": [
+        40,
+        40
+      ]
+    }
+  },
+  "seconds": 12.15,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.1023,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0145,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.0085,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.0047,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.0067,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.0016,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.0102,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.0011,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.0033,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.0007,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.0022,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.0005,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.0121,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.0006,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.0004,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.014,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 17,
+      "train_loss": 0.0017,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 18,
+      "train_loss": 0.0007,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 19,
+      "train_loss": 0.0125,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 20,
+      "train_loss": 0.0029,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 21,
+      "train_loss": 0.0009,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    },
+    {
+      "epoch": 22,
+      "train_loss": 0.0111,
+      "validation_exact": 1.0,
+      "threshold": 0.5
+    }
+  ],
+  "seed": 316
+}

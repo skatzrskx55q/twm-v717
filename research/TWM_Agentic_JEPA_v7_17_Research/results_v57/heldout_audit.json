@@ -1,0 +1,640 @@
+{
+  "version": "v5.7",
+  "heldout_seed_start": 111000000,
+  "training_seed_range": "1000000..1000279, separate pretraining on synthetic matching",
+  "retrieval_budget": 6,
+  "runs": {
+    "60": {
+      "families": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 64,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "reversed_conditions": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 43,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "swapped": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 44,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 25,
+          "changed_exact": 25,
+          "no_ops": 5,
+          "noop_exact": 5,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "alias": {
+          "exact": 30,
+          "count": 30,
+          "changes": 27,
+          "changed_exact": 27,
+          "no_ops": 3,
+          "noop_exact": 3,
+          "tp": 79,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        }
+      },
+      "large_distractors": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 23,
+          "changed_exact": 23,
+          "no_ops": 7,
+          "noop_exact": 7,
+          "tp": 76,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 53,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 49,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        }
+      },
+      "law_flips": {
+        "both_exact": 26,
+        "discriminating_pairs": 26
+      },
+      "story": {
+        "exact": 24,
+        "total": 24,
+        "true_changes": 22,
+        "fully_correct": true
+      },
+      "crowded_underbudget": {
+        "exact": 0,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 0,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 280,
+        "fp": 0,
+        "fn": 166,
+        "all_partial_role_targets_recalled": 0,
+        "mean_proposed_bindings": 36,
+        "mean_entities": 25,
+        "first_failure": {
+          "seed": 113400000,
+          "missing_edits": [
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_7',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_8',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_7',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_8',))"
+          ],
+          "unexpected_edits": []
+        }
+      },
+      "crowded_budget12": {
+        "exact": 30,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 446,
+        "fp": 0,
+        "fn": 0,
+        "all_partial_role_targets_recalled": 30,
+        "mean_proposed_bindings": 144,
+        "mean_entities": 25,
+        "first_failure": null
+      },
+      "benchmarks": {
+        "11_entities_full": {
+          "median_ms": 15.656,
+          "world_entities": 11,
+          "predicted_exact": true,
+          "binding_count": 121,
+          "candidate_rows": 662
+        },
+        "11_entities_sparse": {
+          "median_ms": 7.804,
+          "world_entities": 11,
+          "predicted_exact": true,
+          "binding_count": 36,
+          "candidate_rows": 210
+        },
+        "11_entities_quad_full": {
+          "median_ms": 49.808,
+          "world_entities": 7,
+          "predicted_exact": true,
+          "binding_count": 49,
+          "candidate_rows": 5438
+        },
+        "11_entities_quad_sparse": {
+          "median_ms": 38.939,
+          "world_entities": 7,
+          "predicted_exact": true,
+          "binding_count": 36,
+          "candidate_rows": 3852
+        },
+        "sparse_11_entities": {
+          "median_ms": 5.612,
+          "binding_count": 36,
+          "candidate_rows": 200,
+          "predicted_exact": true
+        },
+        "sparse_31_entities": {
+          "median_ms": 6.113,
+          "binding_count": 36,
+          "candidate_rows": 200,
+          "predicted_exact": true
+        },
+        "sparse_51_entities": {
+          "median_ms": 5.742,
+          "binding_count": 36,
+          "candidate_rows": 200,
+          "predicted_exact": true
+        },
+        "sparse_101_entities": {
+          "median_ms": 7.714,
+          "binding_count": 36,
+          "candidate_rows": 200,
+          "predicted_exact": true
+        }
+      }
+    },
+    "61": {
+      "families": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 64,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "reversed_conditions": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 43,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "swapped": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 44,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 25,
+          "changed_exact": 25,
+          "no_ops": 5,
+          "noop_exact": 5,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "alias": {
+          "exact": 30,
+          "count": 30,
+          "changes": 27,
+          "changed_exact": 27,
+          "no_ops": 3,
+          "noop_exact": 3,
+          "tp": 79,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        }
+      },
+      "large_distractors": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 23,
+          "changed_exact": 23,
+          "no_ops": 7,
+          "noop_exact": 7,
+          "tp": 76,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 53,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 49,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        }
+      },
+      "law_flips": {
+        "both_exact": 26,
+        "discriminating_pairs": 26
+      },
+      "story": {
+        "exact": 24,
+        "total": 24,
+        "true_changes": 22,
+        "fully_correct": true
+      },
+      "crowded_underbudget": {
+        "exact": 0,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 0,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 272,
+        "fp": 0,
+        "fn": 174,
+        "all_partial_role_targets_recalled": 0,
+        "mean_proposed_bindings": 36,
+        "mean_entities": 25,
+        "first_failure": {
+          "seed": 113400000,
+          "missing_edits": [
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_2',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_3',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_7',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_2',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_3',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_7',))"
+          ],
+          "unexpected_edits": []
+        }
+      },
+      "crowded_budget12": {
+        "exact": 30,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 446,
+        "fp": 0,
+        "fn": 0,
+        "all_partial_role_targets_recalled": 30,
+        "mean_proposed_bindings": 144,
+        "mean_entities": 25,
+        "first_failure": null
+      }
+    },
+    "62": {
+      "families": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 64,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "reversed_conditions": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 43,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "swapped": {
+          "exact": 30,
+          "count": 30,
+          "changes": 20,
+          "changed_exact": 20,
+          "no_ops": 10,
+          "noop_exact": 10,
+          "tp": 44,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 25,
+          "changed_exact": 25,
+          "no_ops": 5,
+          "noop_exact": 5,
+          "tp": 58,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        },
+        "alias": {
+          "exact": 30,
+          "count": 30,
+          "changes": 27,
+          "changed_exact": 27,
+          "no_ops": 3,
+          "noop_exact": 3,
+          "tp": 79,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 7,
+          "first_failure": null
+        }
+      },
+      "large_distractors": {
+        "doors": {
+          "exact": 30,
+          "count": 30,
+          "changes": 23,
+          "changed_exact": 23,
+          "no_ops": 7,
+          "noop_exact": 7,
+          "tp": 76,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "pair": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 53,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        },
+        "quad": {
+          "exact": 30,
+          "count": 30,
+          "changes": 22,
+          "changed_exact": 22,
+          "no_ops": 8,
+          "noop_exact": 8,
+          "tp": 49,
+          "fp": 0,
+          "fn": 0,
+          "all_partial_role_targets_recalled": 30,
+          "mean_proposed_bindings": 36,
+          "mean_entities": 47,
+          "first_failure": null
+        }
+      },
+      "law_flips": {
+        "both_exact": 26,
+        "discriminating_pairs": 26
+      },
+      "story": {
+        "exact": 24,
+        "total": 24,
+        "true_changes": 22,
+        "fully_correct": true
+      },
+      "crowded_underbudget": {
+        "exact": 0,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 0,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 280,
+        "fp": 0,
+        "fn": 166,
+        "all_partial_role_targets_recalled": 0,
+        "mean_proposed_bindings": 36,
+        "mean_entities": 25,
+        "first_failure": {
+          "seed": 113400000,
+          "missing_edits": [
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_7',))",
+            "Atom(pred='pair113400000_rel_3', args=('pair113400000_mechanism_8',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_4',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_7',))",
+            "Atom(pred='pair113400000_rel_4', args=('pair113400000_mechanism_8',))"
+          ],
+          "unexpected_edits": []
+        }
+      },
+      "crowded_budget12": {
+        "exact": 30,
+        "count": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "noop_exact": 0,
+        "tp": 446,
+        "fp": 0,
+        "fn": 0,
+        "all_partial_role_targets_recalled": 30,
+        "mean_proposed_bindings": 144,
+        "mean_entities": 25,
+        "first_failure": null
+      }
+    }
+  }
+}

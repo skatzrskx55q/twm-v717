@@ -1,0 +1,22 @@
+{
+  "version": "6.0",
+  "date": "2026-10-24",
+  "groups": [
+    {
+      "description": "v5.0-v6.0, release, system, stress",
+      "passed": 467,
+      "xfailed": 1,
+      "log": "v60_recent_tests.log"
+    },
+    {
+      "description": "v2-v4.13",
+      "passed": 526,
+      "xfailed": 0,
+      "log": "v60_legacy_tests.log"
+    }
+  ],
+  "total_passed": 993,
+  "total_xfailed": 1,
+  "known_xfail": "v5.5 previous checkpoint conflict test",
+  "single_monolithic_run_claimed": false
+}

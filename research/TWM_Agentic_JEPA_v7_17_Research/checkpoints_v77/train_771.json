@@ -1,0 +1,82 @@
+{
+  "seed": 771,
+  "steps": 800,
+  "worlds": 850,
+  "seconds": 17.3,
+  "train_distribution": {
+    "worlds": 850,
+    "total_positive": 2005,
+    "retrieval_recall_numerator": 2005,
+    "scenario_distribution": {
+      "compatible": 142,
+      "resource_conflict": 142,
+      "relation_conflict": 142,
+      "mixed": 142,
+      "none": 141,
+      "ordinary": 141
+    },
+    "multi_edit": 674
+  },
+  "validation_distribution": {
+    "worlds": 240,
+    "total_positive": 553,
+    "retrieval_recall_numerator": 553,
+    "scenario_distribution": {
+      "compatible": 40,
+      "resource_conflict": 40,
+      "relation_conflict": 40,
+      "mixed": 40,
+      "none": 40,
+      "ordinary": 40
+    },
+    "multi_edit": 182
+  },
+  "logs": [
+    {
+      "step": 0,
+      "validation_set_exact": 14,
+      "total": 240
+    },
+    {
+      "step": 100,
+      "validation_set_exact": 110,
+      "total": 240
+    },
+    {
+      "step": 200,
+      "validation_set_exact": 137,
+      "total": 240
+    },
+    {
+      "step": 300,
+      "validation_set_exact": 136,
+      "total": 240
+    },
+    {
+      "step": 400,
+      "validation_set_exact": 129,
+      "total": 240
+    },
+    {
+      "step": 500,
+      "validation_set_exact": 152,
+      "total": 240
+    },
+    {
+      "step": 600,
+      "validation_set_exact": 146,
+      "total": 240
+    },
+    {
+      "step": 700,
+      "validation_set_exact": 135,
+      "total": 240
+    },
+    {
+      "step": 799,
+      "validation_set_exact": 142,
+      "total": 240
+    }
+  ],
+  "best_validation_set_exact": 152
+}

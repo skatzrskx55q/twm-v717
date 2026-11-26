@@ -1,0 +1,768 @@
+{
+  "benchmark": "TWM v3.7 confounded intervention design",
+  "seed": 370901,
+  "n_worlds": 160,
+  "error_rate": 0.0,
+  "ood_arities": 4,
+  "mechanism_catalog": [
+    "action",
+    "context",
+    "and",
+    "or"
+  ],
+  "all_strategies_except_symbolic_full_use_identical_frozen_neural_classifier": true,
+  "passive_design": "Only A=C, so four mechanisms are observationally indistinguishable",
+  "results": {
+    "neural_active": {
+      "exact_effect_mechanisms": 160,
+      "action_set_exact": 160,
+      "correct_effects": 1280,
+      "total_effects": 1280,
+      "abstentions": 0,
+      "worlds": 160,
+      "probe_budget": 2
+    },
+    "symbolic_active": {
+      "exact_effect_mechanisms": 160,
+      "action_set_exact": 160,
+      "correct_effects": 1280,
+      "total_effects": 1280,
+      "abstentions": 0,
+      "worlds": 160,
+      "probe_budget": 2
+    },
+    "symbolic_full": {
+      "exact_effect_mechanisms": 160,
+      "action_set_exact": 160,
+      "correct_effects": 1280,
+      "total_effects": 1280,
+      "abstentions": 0,
+      "worlds": 160,
+      "probe_budget": 2
+    },
+    "random": {
+      "exact_effect_mechanisms": 19,
+      "action_set_exact": 19,
+      "correct_effects": 152,
+      "total_effects": 1280,
+      "abstentions": 1128,
+      "worlds": 160,
+      "probe_budget": 2
+    },
+    "repeat": {
+      "exact_effect_mechanisms": 0,
+      "action_set_exact": 0,
+      "correct_effects": 0,
+      "total_effects": 1280,
+      "abstentions": 1280,
+      "worlds": 160,
+      "probe_budget": 2
+    }
+  },
+  "sample_trials": [
+    {
+      "world_seed": 370901,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370902,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370903,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370904,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370905,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370906,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370907,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "world_seed": 370908,
+      "neural_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "symbolic_active": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "symbolic_full": {
+        "exact": 1,
+        "action_set_exact": 1,
+        "correct_effects": 8,
+        "n_effects": 8,
+        "abstentions": 0,
+        "probes": [
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "random": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ]
+        ]
+      },
+      "repeat": {
+        "exact": 0,
+        "action_set_exact": 0,
+        "correct_effects": 0,
+        "n_effects": 8,
+        "abstentions": 8,
+        "probes": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ]
+      }
+    }
+  ]
+}

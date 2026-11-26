@@ -1,0 +1,31 @@
+{
+  "worlds": 500,
+  "seed": 870017,
+  "purpose": "development diagnosis used BEFORE v6.5 training",
+  "models": {
+    "joint_onpolicy_seed641": {
+      "exact": 486,
+      "gate_false_accept": 0,
+      "gate_false_reject": 2,
+      "numeric_errors": 3,
+      "relation_errors": 12,
+      "numeric_invalid": 0
+    },
+    "joint_mixed_seed654": {
+      "exact": 493,
+      "gate_false_accept": 1,
+      "gate_false_reject": 2,
+      "numeric_errors": 4,
+      "relation_errors": 4,
+      "numeric_invalid": 1
+    },
+    "joint_mixed_seed655": {
+      "exact": 492,
+      "gate_false_accept": 0,
+      "gate_false_reject": 2,
+      "numeric_errors": 3,
+      "relation_errors": 6,
+      "numeric_invalid": 0
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "seed": 683,
+  "parent": "checkpoints_v65/joint_mixed_seed654.pt",
+  "generated_cases": 3700,
+  "relational_error_worlds_mined": 40,
+  "anchors": 200,
+  "weighted_training_samples": 400,
+  "history": [
+    {
+      "epoch": 1,
+      "dev_exact": 156,
+      "dev_total": 160,
+      "counterfactual_exact": 176,
+      "counterfactual_total": 180,
+      "loss": 0.02388628199696541
+    },
+    {
+      "epoch": 2,
+      "dev_exact": 156,
+      "dev_total": 160,
+      "counterfactual_exact": 176,
+      "counterfactual_total": 180,
+      "loss": 0.023634873760434296
+    },
+    {
+      "epoch": 3,
+      "dev_exact": 156,
+      "dev_total": 160,
+      "counterfactual_exact": 176,
+      "counterfactual_total": 180,
+      "loss": 0.02319973879135572
+    },
+    {
+      "epoch": 4,
+      "dev_exact": 156,
+      "dev_total": 160,
+      "counterfactual_exact": 176,
+      "counterfactual_total": 180,
+      "loss": 0.022553733191811122
+    }
+  ],
+  "seconds": 13.3
+}

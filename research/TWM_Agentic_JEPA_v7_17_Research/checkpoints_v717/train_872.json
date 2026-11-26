@@ -1,0 +1,82 @@
+{
+  "seed": 872,
+  "parent_path": "checkpoints_v711/checkpoint_812.pt",
+  "use_edges": true,
+  "steps": 110,
+  "episodes": 42,
+  "training_anchor": 171,
+  "training_hard": 44,
+  "collection": {
+    "episodes": 42,
+    "errors": 22,
+    "omissions": 22,
+    "extras": 1,
+    "invalid_numeric": 0
+  },
+  "validation": {
+    "episodes": 10,
+    "errors": 3,
+    "omissions": 3,
+    "extras": 0,
+    "invalid_numeric": 0
+  },
+  "log": [
+    {
+      "step": 0,
+      "hard": 2,
+      "hard_n": 6,
+      "anchor": 41,
+      "anchor_n": 41,
+      "loss": 1.43393
+    },
+    {
+      "step": 20,
+      "hard": 2,
+      "hard_n": 6,
+      "anchor": 41,
+      "anchor_n": 41,
+      "loss": 2.18148
+    },
+    {
+      "step": 40,
+      "hard": 2,
+      "hard_n": 6,
+      "anchor": 41,
+      "anchor_n": 41,
+      "loss": 0.57843
+    },
+    {
+      "step": 60,
+      "hard": 3,
+      "hard_n": 6,
+      "anchor": 41,
+      "anchor_n": 41,
+      "loss": 1.83251
+    },
+    {
+      "step": 80,
+      "hard": 4,
+      "hard_n": 6,
+      "anchor": 40,
+      "anchor_n": 41,
+      "loss": 0.78237
+    },
+    {
+      "step": 100,
+      "hard": 5,
+      "hard_n": 6,
+      "anchor": 37,
+      "anchor_n": 41,
+      "loss": 0.71078
+    },
+    {
+      "step": 109,
+      "hard": 5,
+      "hard_n": 6,
+      "anchor": 40,
+      "anchor_n": 41,
+      "loss": 0.21896
+    }
+  ],
+  "elapsed_seconds": 14.01
+}

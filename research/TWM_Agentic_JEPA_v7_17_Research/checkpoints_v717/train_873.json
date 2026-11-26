@@ -1,0 +1,74 @@
+{
+  "seed": 873,
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "use_edges": false,
+  "steps": 90,
+  "episodes": 34,
+  "training_anchor": 109,
+  "training_hard": 52,
+  "collection": {
+    "episodes": 34,
+    "errors": 26,
+    "omissions": 11,
+    "extras": 15,
+    "invalid_numeric": 0
+  },
+  "validation": {
+    "episodes": 10,
+    "errors": 9,
+    "omissions": 2,
+    "extras": 7,
+    "invalid_numeric": 0
+  },
+  "log": [
+    {
+      "step": 0,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 0.53899
+    },
+    {
+      "step": 20,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 0.90181
+    },
+    {
+      "step": 40,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 1.04971
+    },
+    {
+      "step": 60,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 1.33999
+    },
+    {
+      "step": 80,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 0.71671
+    },
+    {
+      "step": 89,
+      "hard": 9,
+      "hard_n": 18,
+      "anchor": 31,
+      "anchor_n": 31,
+      "loss": 1.59496
+    }
+  ],
+  "elapsed_seconds": 8.8
+}

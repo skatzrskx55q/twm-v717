@@ -1,0 +1,12 @@
+1 True {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 0}
+1 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}
+2 True {'v23': 0, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 0}
+2 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}
+3 True {'v23': 0, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 0}
+3 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}
+4 True {'v23': 0, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 0}
+4 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}
+5 True {'v23': 0, 'v24': 0, 'symbolic_upper_bound': 80, 'noop': 0}
+5 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}
+6 True {'v23': 0, 'v24': 0, 'symbolic_upper_bound': 80, 'noop': 0}
+6 False {'v23': 80, 'v24': 80, 'symbolic_upper_bound': 80, 'noop': 80}

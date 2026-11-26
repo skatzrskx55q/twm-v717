@@ -1,0 +1,16 @@
+{
+  "upstream_repo": "https://github.com/franfj/agentic-jepa",
+  "upstream_commit_from_user_archive": "923fb75666ace7b66dbe30339772d2d46ff05ab1",
+  "verification": "Reported by uploaded Colab archive; not independently fetched from GitHub.",
+  "source_archive_sha256": "7f62bf4a423efc44b1b208f5ac0ac665aea31df76efa84fb1b1e53ca8a24dfe8",
+  "incoming_upload_sha256": "995ed1ba3b2cbbf47f23284cc8d1cf8a2c041793aa9c9c7b9c98f03b95f283ba",
+  "old_weights_sha256": "2f3a6ce067eef308f7317f9cb25c14c3ecdfac8db909e4220dc8379d6a11d302",
+  "v2_weights_sha256": "199a502c293e3fcc6210db003363c5d9a33508d9bf01cc9d2ba10316ff31a427",
+  "manifest_sha256": "ae379e7d5cd127c36fe218ed665abfba4483b8215a926ab5f3365b5289fca4ff",
+  "seed": 42,
+  "steps": 900,
+  "dim": 48,
+  "layers": 1,
+  "pair_ratio": 0.4,
+  "novel_ratio": 0.25
+}

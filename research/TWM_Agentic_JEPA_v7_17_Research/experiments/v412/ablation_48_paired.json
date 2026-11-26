@@ -1,0 +1,185 @@
+{
+  "version": "v4.12",
+  "seed": 41471,
+  "cases_per_category": 12,
+  "total_budget_both_worlds": 48,
+  "noise": 0.05,
+  "categories": {
+    "matched2": {
+      "worlds": 12,
+      "category": "matched",
+      "methods": {
+        "joint_neural": {
+          "correct": 10,
+          "predicted": 10,
+          "abstained": 2,
+          "source_probes": 314,
+          "target_probes": 262,
+          "source_distinct": 192,
+          "target_distinct": 168
+        },
+        "joint_symbolic": {
+          "correct": 10,
+          "predicted": 10,
+          "abstained": 2,
+          "source_probes": 314,
+          "target_probes": 262,
+          "source_distinct": 192,
+          "target_distinct": 168
+        },
+        "balanced_fixed": {
+          "correct": 10,
+          "predicted": 10,
+          "abstained": 2,
+          "source_probes": 192,
+          "target_probes": 168,
+          "source_distinct": 180,
+          "target_distinct": 168
+        },
+        "uniform_symbolic": {
+          "correct": 0,
+          "predicted": 0,
+          "abstained": 12,
+          "source_probes": 192,
+          "target_probes": 384,
+          "source_distinct": 192,
+          "target_distinct": 168
+        }
+      }
+    },
+    "matched3": {
+      "worlds": 12,
+      "category": "matched",
+      "methods": {
+        "joint_neural": {
+          "correct": 11,
+          "predicted": 11,
+          "abstained": 1,
+          "source_probes": 315,
+          "target_probes": 261,
+          "source_distinct": 279,
+          "target_distinct": 242
+        },
+        "joint_symbolic": {
+          "correct": 11,
+          "predicted": 11,
+          "abstained": 1,
+          "source_probes": 315,
+          "target_probes": 261,
+          "source_distinct": 279,
+          "target_distinct": 242
+        },
+        "balanced_fixed": {
+          "correct": 11,
+          "predicted": 11,
+          "abstained": 1,
+          "source_probes": 276,
+          "target_probes": 252,
+          "source_distinct": 264,
+          "target_distinct": 252
+        },
+        "uniform_symbolic": {
+          "correct": 0,
+          "predicted": 0,
+          "abstained": 12,
+          "source_probes": 288,
+          "target_probes": 288,
+          "source_distinct": 288,
+          "target_distinct": 252
+        }
+      }
+    },
+    "arity4": {
+      "worlds": 12,
+      "category": "matched",
+      "methods": {
+        "joint_neural": {
+          "correct": 9,
+          "predicted": 9,
+          "abstained": 3,
+          "source_probes": 316,
+          "target_probes": 260,
+          "source_distinct": 282,
+          "target_distinct": 244
+        },
+        "joint_symbolic": {
+          "correct": 9,
+          "predicted": 9,
+          "abstained": 3,
+          "source_probes": 316,
+          "target_probes": 260,
+          "source_distinct": 282,
+          "target_distinct": 244
+        },
+        "balanced_fixed": {
+          "correct": 7,
+          "predicted": 7,
+          "abstained": 5,
+          "source_probes": 276,
+          "target_probes": 252,
+          "source_distinct": 264,
+          "target_distinct": 252
+        },
+        "uniform_symbolic": {
+          "correct": 0,
+          "predicted": 0,
+          "abstained": 12,
+          "source_probes": 288,
+          "target_probes": 288,
+          "source_distinct": 288,
+          "target_distinct": 252
+        }
+      }
+    },
+    "novel3": {
+      "worlds": 12,
+      "category": "novel",
+      "methods": {
+        "joint_neural": {
+          "correct": 11,
+          "predicted": 1,
+          "abstained": 11,
+          "source_probes": 316,
+          "target_probes": 260,
+          "source_distinct": 236,
+          "target_distinct": 205,
+          "unsafe_novel_transfer": 1
+        },
+        "joint_symbolic": {
+          "correct": 11,
+          "predicted": 1,
+          "abstained": 11,
+          "source_probes": 316,
+          "target_probes": 260,
+          "source_distinct": 236,
+          "target_distinct": 205,
+          "unsafe_novel_transfer": 1
+        },
+        "balanced_fixed": {
+          "correct": 11,
+          "predicted": 1,
+          "abstained": 11,
+          "source_probes": 276,
+          "target_probes": 252,
+          "source_distinct": 264,
+          "target_distinct": 252,
+          "unsafe_novel_transfer": 1
+        },
+        "uniform_symbolic": {
+          "correct": 12,
+          "predicted": 0,
+          "abstained": 12,
+          "source_probes": 288,
+          "target_probes": 288,
+          "source_distinct": 288,
+          "target_distinct": 252
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 7.64,
+  "source_profiles_complete_at_start": false,
+  "source_truth_access_in_inference": false,
+  "target_heldout_experiment_forbidden": true,
+  "note": "neural gate versus same exact joint Bayesian posterior and experiment planner; source and target share single fixed budget"
+}

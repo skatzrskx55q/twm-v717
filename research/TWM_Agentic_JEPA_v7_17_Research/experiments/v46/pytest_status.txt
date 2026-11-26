@@ -1,0 +1,1 @@
+Последний завершённый прогон tests/test_v46.py: 10 пройдено, 1 не пройдено (test_relational_predicate_renaming_equivariant). Полный набор исторических тестов не запускался.

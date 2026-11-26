@@ -1,0 +1,69 @@
+{
+  "n_per_scenario": 40,
+  "seed": 355011,
+  "scenarios": {
+    "one_effect": {
+      "n": 40,
+      "representable": 40,
+      "set_neural_correct": 40,
+      "old_neural_correct": 36,
+      "mdl_correct": 36,
+      "set_neural_pred_correct": 80,
+      "old_neural_pred_correct": 78,
+      "mdl_pred_correct": 78,
+      "predictions_per_world": 2,
+      "average_candidates": 117.2
+    },
+    "two_effects": {
+      "n": 40,
+      "representable": 40,
+      "set_neural_correct": 40,
+      "old_neural_correct": 34,
+      "mdl_correct": 34,
+      "set_neural_pred_correct": 80,
+      "old_neural_pred_correct": 72,
+      "mdl_pred_correct": 72,
+      "predictions_per_world": 2,
+      "average_candidates": 216.4
+    },
+    "three_effects": {
+      "n": 40,
+      "representable": 40,
+      "set_neural_correct": 40,
+      "old_neural_correct": 9,
+      "mdl_correct": 32,
+      "set_neural_pred_correct": 80,
+      "old_neural_pred_correct": 50,
+      "mdl_pred_correct": 73,
+      "predictions_per_world": 2,
+      "average_candidates": 377.6
+    },
+    "four_effects_unseen_in_training": {
+      "n": 40,
+      "representable": 40,
+      "set_neural_correct": 0,
+      "old_neural_correct": 0,
+      "mdl_correct": 35,
+      "set_neural_pred_correct": 40,
+      "old_neural_pred_correct": 38,
+      "mdl_pred_correct": 75,
+      "predictions_per_world": 2,
+      "average_candidates": 468.0
+    },
+    "four_effects_with_correlated_noise": {
+      "n": 40,
+      "representable": 40,
+      "set_neural_correct": 0,
+      "old_neural_correct": 0,
+      "mdl_correct": 19,
+      "set_neural_pred_correct": 40,
+      "old_neural_pred_correct": 39,
+      "mdl_pred_correct": 61,
+      "predictions_per_world": 2,
+      "average_candidates": 480.0
+    }
+  },
+  "train_val_seed_overlap": false,
+  "candidate_pool_limit": 5,
+  "note": "All three methods score the identical candidate pool; heldout transitions predicted by frozen v3.0 neural transition."
+}

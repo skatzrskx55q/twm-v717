@@ -1,0 +1,44 @@
+{
+  "positive": {
+    "n": 1280,
+    "neural_correct": 1277,
+    "symbolic_correct": 1280
+  },
+  "negative": {
+    "n": 960,
+    "neural_correct": 960,
+    "symbolic_correct": 960
+  },
+  "overall": {
+    "n": 2240,
+    "neural_correct": 2237,
+    "symbolic_correct": 2240
+  },
+  "noise_5pct": {
+    "n": 240,
+    "neural_correct": 224,
+    "symbolic_correct": 224
+  },
+  "source_budget": {
+    "budget2": {
+      "n": 180,
+      "neural_correct": 92,
+      "symbolic_correct": 92
+    },
+    "budget4": {
+      "n": 180,
+      "neural_correct": 122,
+      "symbolic_correct": 122
+    },
+    "budget6": {
+      "n": 180,
+      "neural_correct": 160,
+      "symbolic_correct": 162
+    }
+  },
+  "outside_grammar_XOR": {
+    "n": 240,
+    "neural_correct": 60,
+    "symbolic_correct": 60
+  }
+}

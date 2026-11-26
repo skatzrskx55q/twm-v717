@@ -1,0 +1,44 @@
+{
+  "seed": 11,
+  "retriever_seed": 7,
+  "steps": 650,
+  "training_worlds": 190,
+  "validation_worlds": 45,
+  "history": [
+    {
+      "step": 130,
+      "loss": 0.00313,
+      "validation_tp": 453,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "step": 260,
+      "loss": 0.00074,
+      "validation_tp": 453,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "step": 390,
+      "loss": 0.00034,
+      "validation_tp": 453,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "step": 520,
+      "loss": 0.00019,
+      "validation_tp": 453,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "step": 650,
+      "loss": 0.00011,
+      "validation_tp": 453,
+      "fp": 0,
+      "fn": 0
+    }
+  ]
+}

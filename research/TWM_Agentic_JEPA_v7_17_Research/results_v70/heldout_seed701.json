@@ -1,0 +1,79 @@
+{
+  "groups": {
+    "rooms_seen_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 25,
+      "changed_correct": 25,
+      "noop_correct": 5
+    },
+    "factory_heldout_domain_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 27,
+      "changed_correct": 27,
+      "noop_correct": 3
+    },
+    "warehouse_heldout_domain_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 27,
+      "changed_correct": 27,
+      "noop_correct": 3
+    },
+    "magic_heldout_domain_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 26,
+      "changed_correct": 26,
+      "noop_correct": 4
+    },
+    "biology_unseen_names_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 25,
+      "changed_correct": 25,
+      "noop_correct": 5
+    },
+    "new_symbol_names_3": {
+      "exact": 30,
+      "total": 30,
+      "changed": 30,
+      "changed_correct": 30,
+      "noop_correct": 0
+    },
+    "rooms_unseen_4_conditions": {
+      "exact": 30,
+      "total": 30,
+      "changed": 24,
+      "changed_correct": 24,
+      "noop_correct": 6
+    },
+    "new_symbols_unseen_4_conditions": {
+      "exact": 30,
+      "total": 30,
+      "changed": 24,
+      "changed_correct": 24,
+      "noop_correct": 6
+    },
+    "rooms_15_objects": {
+      "exact": 30,
+      "total": 30,
+      "changed": 30,
+      "changed_correct": 30,
+      "noop_correct": 0
+    },
+    "identifier_permutation_equivariance": {
+      "exact": 30,
+      "total": 30,
+      "world_exact": 30
+    },
+    "counterfactual_effect_polarity": {
+      "both_correct": 30,
+      "total": 30,
+      "discriminating": 30
+    }
+  },
+  "failure_examples": {},
+  "design": "evaluation worlds generated independently; oracle never used in predict_world; training uses synthetic atom features"
+}

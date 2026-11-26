@@ -1,0 +1,132 @@
+{
+  "cases": 330,
+  "base_exact": 320,
+  "hard_exact": 320,
+  "changed_predictions": 1,
+  "corrected": 0,
+  "broken": 0,
+  "rollout45": [
+    {
+      "seed": 2730001,
+      "length": 45,
+      "steps_run": 27,
+      "exact_steps": 19,
+      "full": false,
+      "first_error": 20,
+      "invalid_halt": 27,
+      "changed_actions": 20
+    },
+    {
+      "seed": 2730002,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730003,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730004,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730005,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730006,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730007,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 45,
+      "full": true,
+      "first_error": null,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730008,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 9,
+      "full": false,
+      "first_error": 10,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730009,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 11,
+      "full": false,
+      "first_error": 12,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730010,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 35,
+      "full": false,
+      "first_error": 16,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730011,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 30,
+      "full": false,
+      "first_error": 31,
+      "invalid_halt": null,
+      "changed_actions": 33
+    },
+    {
+      "seed": 2730012,
+      "length": 45,
+      "steps_run": 45,
+      "exact_steps": 3,
+      "full": false,
+      "first_error": 4,
+      "invalid_halt": null,
+      "changed_actions": 33
+    }
+  ],
+  "full45": 6,
+  "exact45": 377
+}

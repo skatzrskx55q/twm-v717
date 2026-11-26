@@ -1,0 +1,58 @@
+epoch=1 loss=2.201 val=0.873
+epoch=2 loss=0.549 val=0.873
+epoch=3 loss=0.353 val=0.873
+epoch=4 loss=0.247 val=0.975
+epoch=5 loss=0.172 val=0.987
+epoch=6 loss=0.119 val=1.000
+epoch=7 loss=0.081 val=1.000
+epoch=8 loss=0.057 val=1.000
+epoch=9 loss=0.041 val=1.000
+epoch=10 loss=0.030 val=1.000
+epoch=11 loss=0.022 val=1.000
+epoch=12 loss=0.017 val=1.000
+epoch=13 loss=0.013 val=1.000
+epoch=14 loss=0.011 val=1.000
+epoch=15 loss=0.008 val=1.000
+epoch=16 loss=0.007 val=1.000
+epoch=17 loss=0.005 val=1.000
+epoch=18 loss=0.004 val=1.000
+{
+  "training_episodes": 267,
+  "training_unrepresentable": 3,
+  "training_effect_count": {
+    "1": 90,
+    "2": 88,
+    "3": 89
+  },
+  "validation_episodes": 79,
+  "validation_unrepresentable": 1,
+  "best_validation_accuracy": 1.0,
+  "validation_breakdown": {
+    "1": {
+      "correct": 26,
+      "n": 26,
+      "accuracy": 1.0
+    },
+    "2": {
+      "correct": 27,
+      "n": 27,
+      "accuracy": 1.0
+    },
+    "3": {
+      "correct": 26,
+      "n": 26,
+      "accuracy": 1.0
+    }
+  },
+  "seed": 35,
+  "epochs": 18,
+  "width": 32,
+  "wall_seconds": 10.7,
+  "training_effect_counts": [
+    1,
+    2,
+    3
+  ],
+  "held_out_effect_count": 4,
+  "notes": "true rule used only for supervised labels; independent benchmark seeds"
+}

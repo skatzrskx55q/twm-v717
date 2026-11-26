@@ -1,0 +1,47 @@
+{
+  "seed": 661,
+  "control": false,
+  "parent": "checkpoints_v65/joint_mixed_seed654.pt",
+  "cases": 1540,
+  "model_states": 400,
+  "boundary": 250,
+  "ordinary": 250,
+  "paired_base_worlds": 160,
+  "epochs": 2,
+  "physical_weight": 0.22,
+  "visited_stats": {
+    "episodes": 14,
+    "model_steps": 400,
+    "invalid_episodes": 1,
+    "changed_labels": 268,
+    "model_vs_teacher_errors": 9,
+    "initial_states": 14
+  },
+  "boundary_stats": {
+    "positive": 170,
+    "negative": 80,
+    "changed": 170
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.0708,
+      "ordinary": 100,
+      "boundary": 65,
+      "rollout_steps": 97,
+      "rollout_full": 0,
+      "rollout_invalid": 1
+    },
+    {
+      "epoch": 2,
+      "loss": 0.06628,
+      "ordinary": 100,
+      "boundary": 65,
+      "rollout_steps": 108,
+      "rollout_full": 0,
+      "rollout_invalid": 1
+    }
+  ],
+  "seconds": 6.71,
+  "reserved_holdout_seeds": "1800000+; no final holdout used for training/selection"
+}

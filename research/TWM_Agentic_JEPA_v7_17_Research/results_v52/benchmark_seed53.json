@@ -1,0 +1,95 @@
+{
+  "version": "v5.2-experiment",
+  "train_steps": 500,
+  "batch_size": 64,
+  "seed": 53,
+  "loss_trace": [
+    [
+      0,
+      0.67035
+    ],
+    [
+      50,
+      0.34044
+    ],
+    [
+      100,
+      0.05739
+    ],
+    [
+      150,
+      0.05111
+    ],
+    [
+      200,
+      0.03383
+    ],
+    [
+      250,
+      0.02232
+    ],
+    [
+      300,
+      0.01754
+    ],
+    [
+      350,
+      0.00831
+    ],
+    [
+      400,
+      0.01561
+    ],
+    [
+      450,
+      0.00574
+    ],
+    [
+      499,
+      0.00386
+    ]
+  ],
+  "heldout_generic": {
+    "exact": 187,
+    "total": 200,
+    "exact_rate": 0.935,
+    "fact_accuracy": 0.9909,
+    "noop_exact": "145/150",
+    "changes_exact": "42/50"
+  },
+  "heldout_renamed": {
+    "exact": 183,
+    "total": 200,
+    "exact_rate": 0.915,
+    "fact_accuracy": 0.9886,
+    "noop_exact": "134/141",
+    "changes_exact": "49/59"
+  },
+  "heldout_keys": {
+    "exact": 177,
+    "total": 200,
+    "exact_rate": 0.885,
+    "fact_accuracy": 0.9848,
+    "noop_exact": "130/136",
+    "changes_exact": "47/64"
+  },
+  "counterfactual": {
+    "rule_requires_fit": {
+      "correct": true,
+      "locked": true
+    },
+    "rule_without_fit": {
+      "correct": true,
+      "locked": false
+    },
+    "predictions_differ": true
+  },
+  "counterfactual_100_pairs": {
+    "pairs": 100,
+    "law_only_contrast_pairs": 100,
+    "both_exact": 80,
+    "original_exact": 100,
+    "changed_law_exact": 80,
+    "different_predictions": 100
+  }
+}

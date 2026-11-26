@@ -1,0 +1,9 @@
+{
+  "hypotheses_proposed": 682,
+  "top_candidate_effect_count": 4,
+  "candidate_count_used_for_next_probe": 5,
+  "experiment_status": "informative",
+  "proposed_experiment": "all_conditions",
+  "expected_information_bits": 2.3219,
+  "next_step": "Execute probe in an EXTERNAL world and call planner.observe(probe, observed_outcome)."
+}

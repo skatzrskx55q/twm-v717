@@ -1,0 +1,41 @@
+{
+  "seeds": [
+    780001,
+    780501,
+    780601
+  ],
+  "models": {
+    "joint_rollout_seed92": {
+      "counterfactual_pairs": 80,
+      "both_exact": 76,
+      "discriminating_gold_pairs": 63,
+      "same_or_different_correct": 79,
+      "permutation_equivariant": 50,
+      "permutation_cases": 50
+    },
+    "joint_onpolicy_seed641": {
+      "counterfactual_pairs": 80,
+      "both_exact": 78,
+      "discriminating_gold_pairs": 63,
+      "same_or_different_correct": 80,
+      "permutation_equivariant": 50,
+      "permutation_cases": 50
+    },
+    "joint_onpolicy_seed642": {
+      "counterfactual_pairs": 80,
+      "both_exact": 76,
+      "discriminating_gold_pairs": 63,
+      "same_or_different_correct": 80,
+      "permutation_equivariant": 50,
+      "permutation_cases": 50
+    },
+    "joint_onpolicy_seed643": {
+      "counterfactual_pairs": 80,
+      "both_exact": 74,
+      "discriminating_gold_pairs": 63,
+      "same_or_different_correct": 80,
+      "permutation_equivariant": 50,
+      "permutation_cases": 50
+    }
+  }
+}

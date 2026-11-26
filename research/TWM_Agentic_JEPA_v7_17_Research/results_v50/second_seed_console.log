@@ -1,0 +1,6 @@
+jepa_seed17 epoch 1 val_exact 204/280 thr 0.5 flip_F1 0.859
+jepa_seed17 epoch 2 val_exact 279/280 thr 0.35 flip_F1 0.9988
+jepa_seed17 epoch 3 val_exact 280/280 thr 0.35 flip_F1 1.0
+no_jepa_seed17 epoch 1 val_exact 251/280 thr 0.6 flip_F1 0.9464
+no_jepa_seed17 epoch 2 val_exact 244/280 thr 0.65 flip_F1 0.926
+no_jepa_seed17 epoch 3 val_exact 280/280 thr 0.35 flip_F1 1.0

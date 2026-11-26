@@ -1,0 +1,12 @@
+{
+  "release": "v7.1",
+  "previous": "v7.0",
+  "prior_files_sha256_unchanged": 1292,
+  "new_data_and_source_files": 18,
+  "count_files_excluding_v71_checksums": 1310,
+  "checksums_file": "SHA256SUMS_V71.txt",
+  "status": "bounded integrated neural transition with known address templates",
+  "current_primary_checkpoint": "checkpoints_v71/checkpoint_710.pt",
+  "alternate_checkpoint": "checkpoints_v71/checkpoint_711.pt",
+  "historical_regression": "v7.0 10/10 only, remaining historical suites not rerun"
+}

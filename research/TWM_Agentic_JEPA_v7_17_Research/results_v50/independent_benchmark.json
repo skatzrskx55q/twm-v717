@@ -1,0 +1,143 @@
+{
+  "config": {
+    "test_seed_starts": [
+      500000,
+      600000,
+      700000
+    ],
+    "test_world_count_per_condition": 250,
+    "test_larger_graphs": true,
+    "unseen_law": "set_lamps_on_not_toggle",
+    "horizon": 5
+  },
+  "methods": {
+    "baselines": {
+      "unchanged": {
+        "exact": 51,
+        "worlds": 250,
+        "exact_rate": 0.204,
+        "flip_f1": 0.0
+      },
+      "local": {
+        "exact": 145,
+        "worlds": 250,
+        "exact_rate": 0.58,
+        "flip_f1": 0.3768
+      },
+      "overreach": {
+        "exact": 159,
+        "worlds": 250,
+        "exact_rate": 0.636,
+        "flip_f1": 0.7887
+      },
+      "informed_oracle_ceiling": {
+        "exact": 250,
+        "worlds": 250,
+        "exact_rate": 1.0,
+        "flip_f1": 1.0
+      }
+    },
+    "jepa": {
+      "threshold_val_only": 0.35,
+      "best_train_epoch": 2,
+      "large_graph": {
+        "exact": 250,
+        "worlds": 250,
+        "exact_rate": 1.0,
+        "flip_precision": 1.0,
+        "flip_recall": 1.0,
+        "flip_f1": 1.0
+      },
+      "same_size_new_world": {
+        "exact": 250,
+        "worlds": 250,
+        "exact_rate": 1.0,
+        "flip_precision": 1.0,
+        "flip_recall": 1.0,
+        "flip_f1": 1.0
+      },
+      "unseen_set_law": {
+        "exact": 161,
+        "worlds": 250,
+        "exact_rate": 0.644,
+        "flip_precision": 0.6229,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7676
+      },
+      "rollout": {
+        "exact_rollouts": 120,
+        "rollouts": 120,
+        "per_step_exact": 600,
+        "steps": 600
+      }
+    },
+    "no_jepa": {
+      "threshold_val_only": 0.65,
+      "best_train_epoch": 2,
+      "large_graph": {
+        "exact": 243,
+        "worlds": 250,
+        "exact_rate": 0.972,
+        "flip_precision": 0.9806,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9902
+      },
+      "same_size_new_world": {
+        "exact": 246,
+        "worlds": 250,
+        "exact_rate": 0.984,
+        "flip_precision": 0.9855,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9927
+      },
+      "unseen_set_law": {
+        "exact": 160,
+        "worlds": 250,
+        "exact_rate": 0.64,
+        "flip_precision": 0.617,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7632
+      },
+      "rollout": {
+        "exact_rollouts": 112,
+        "rollouts": 120,
+        "per_step_exact": 573,
+        "steps": 600
+      }
+    },
+    "no_graph": {
+      "threshold_val_only": 0.35,
+      "best_train_epoch": 1,
+      "large_graph": {
+        "exact": 98,
+        "worlds": 250,
+        "exact_rate": 0.392,
+        "flip_precision": 0.3682,
+        "flip_recall": 1.0,
+        "flip_f1": 0.5382
+      },
+      "same_size_new_world": {
+        "exact": 117,
+        "worlds": 250,
+        "exact_rate": 0.468,
+        "flip_precision": 0.5,
+        "flip_recall": 1.0,
+        "flip_f1": 0.6667
+      },
+      "unseen_set_law": {
+        "exact": 96,
+        "worlds": 250,
+        "exact_rate": 0.384,
+        "flip_precision": 0.2373,
+        "flip_recall": 1.0,
+        "flip_f1": 0.3835
+      },
+      "rollout": {
+        "exact_rollouts": 2,
+        "rollouts": 120,
+        "per_step_exact": 193,
+        "steps": 600
+      }
+    }
+  }
+}

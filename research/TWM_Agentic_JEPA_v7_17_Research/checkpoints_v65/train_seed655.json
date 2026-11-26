@@ -1,0 +1,55 @@
+{
+  "seed": 655,
+  "parent": "checkpoints_v65/joint_relcontrast_seed652.pt",
+  "model_states": 450,
+  "paired_base_worlds": 320,
+  "ordinary": 350,
+  "epochs": 3,
+  "own_collection": {
+    "episodes": 38,
+    "model_steps": 450,
+    "invalid_episodes": 0,
+    "changed_labels": 284,
+    "model_vs_teacher_errors": 14,
+    "initial_states": 38
+  },
+  "dev_collection": {
+    "episodes": 7,
+    "model_steps": 75,
+    "invalid_episodes": 1,
+    "changed_labels": 52,
+    "model_vs_teacher_errors": 4,
+    "initial_states": 7
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "dev_ordinary": 74,
+      "dev_pair": 138,
+      "dev_own": 70,
+      "dev_rollout_exact_steps": 45,
+      "dev_rollout_full": 0,
+      "train_loss": 0.018384
+    },
+    {
+      "epoch": 2,
+      "dev_ordinary": 75,
+      "dev_pair": 138,
+      "dev_own": 71,
+      "dev_rollout_exact_steps": 34,
+      "dev_rollout_full": 0,
+      "train_loss": 0.016754
+    },
+    {
+      "epoch": 3,
+      "dev_ordinary": 75,
+      "dev_pair": 138,
+      "dev_own": 73,
+      "dev_rollout_exact_steps": 34,
+      "dev_rollout_full": 0,
+      "train_loss": 0.01627
+    }
+  ],
+  "elapsed_s": 8.19,
+  "reserved_fresh_audit": "990000+ (never in training, dev, model selection)"
+}

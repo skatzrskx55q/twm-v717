@@ -1,0 +1,569 @@
+{
+  "seed": 10981000,
+  "world_suites": {
+    "familiar_mix": {
+      "exact": 30,
+      "baseline_exact": 26,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 5,
+      "joint_reference": 26,
+      "joint_exact": 21,
+      "no_op_reference": 4,
+      "no_op_exact": 4,
+      "corrected_baseline_errors": 5,
+      "new_errors": 1,
+      "retrieval_correct": 81,
+      "retrieval_expected": 81,
+      "worlds": 35
+    },
+    "renamed_world": {
+      "exact": 32,
+      "baseline_exact": 28,
+      "invalid_numeric": 1,
+      "baseline_invalid_numeric": 1,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 4,
+      "joint_reference": 27,
+      "joint_exact": 24,
+      "no_op_reference": 7,
+      "no_op_exact": 7,
+      "corrected_baseline_errors": 4,
+      "new_errors": 0,
+      "retrieval_correct": 76,
+      "retrieval_expected": 76,
+      "worlds": 35
+    },
+    "large_twelve_entities": {
+      "exact": 32,
+      "baseline_exact": 30,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 0,
+      "joint_reference": 28,
+      "joint_exact": 25,
+      "no_op_reference": 3,
+      "no_op_exact": 3,
+      "corrected_baseline_errors": 2,
+      "new_errors": 0,
+      "retrieval_correct": 91,
+      "retrieval_expected": 91,
+      "worlds": 35
+    },
+    "five_laws_ood": {
+      "exact": 34,
+      "baseline_exact": 28,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 4,
+      "joint_reference": 28,
+      "joint_exact": 27,
+      "no_op_reference": 3,
+      "no_op_exact": 3,
+      "corrected_baseline_errors": 6,
+      "new_errors": 0,
+      "retrieval_correct": 96,
+      "retrieval_expected": 96,
+      "worlds": 35
+    },
+    "amounts_5_to_8_ood": {
+      "exact": 24,
+      "baseline_exact": 23,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 0,
+      "joint_reference": 22,
+      "joint_exact": 12,
+      "no_op_reference": 5,
+      "no_op_exact": 5,
+      "corrected_baseline_errors": 2,
+      "new_errors": 1,
+      "retrieval_correct": 72,
+      "retrieval_expected": 72,
+      "worlds": 35
+    },
+    "unseen_boolean_tables": {
+      "exact": 34,
+      "baseline_exact": 33,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 1,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 1,
+      "joint_reference": 10,
+      "joint_exact": 9,
+      "no_op_reference": 5,
+      "no_op_exact": 5,
+      "corrected_baseline_errors": 1,
+      "new_errors": 0,
+      "retrieval_correct": 42,
+      "retrieval_expected": 42,
+      "worlds": 35
+    },
+    "simultaneous_compatible": {
+      "exact": 35,
+      "baseline_exact": 35,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 0,
+      "joint_reference": 35,
+      "joint_exact": 35,
+      "no_op_reference": 0,
+      "no_op_exact": 0,
+      "corrected_baseline_errors": 0,
+      "new_errors": 0,
+      "retrieval_correct": 127,
+      "retrieval_expected": 127,
+      "worlds": 35
+    },
+    "competing_resource": {
+      "exact": 34,
+      "baseline_exact": 32,
+      "invalid_numeric": 0,
+      "baseline_invalid_numeric": 0,
+      "opposed_relations": 0,
+      "baseline_opposed_relations": 0,
+      "joint_reference": 30,
+      "joint_exact": 29,
+      "no_op_reference": 0,
+      "no_op_exact": 0,
+      "corrected_baseline_errors": 2,
+      "new_errors": 0,
+      "retrieval_correct": 86,
+      "retrieval_expected": 86,
+      "worlds": 35
+    },
+    "opposing_relations": {
+      "exact": 30,
+      "baseline_exact": 16,
+      "invalid_numeric": 1,
+      "baseline_invalid_numeric": 1,
+      "opposed_relations": 1,
+      "baseline_opposed_relations": 18,
+      "joint_reference": 35,
+      "joint_exact": 30,
+      "no_op_reference": 0,
+      "no_op_exact": 0,
+      "corrected_baseline_errors": 15,
+      "new_errors": 1,
+      "retrieval_correct": 92,
+      "retrieval_expected": 92,
+      "worlds": 35
+    }
+  },
+  "counterfactual": {
+    "discriminating": 25,
+    "both_exact": 19,
+    "prediction_changed": 25
+  },
+  "permutation": {
+    "total": 20,
+    "equivariant": 20
+  },
+  "autonomous": {
+    "45": {
+      "model": {
+        "episodes": 8,
+        "completed": 4,
+        "exact_steps": 197,
+        "teacher_state_change_steps": 26,
+        "exact_change_steps": 25,
+        "invalid_numeric_stops": 4,
+        "opposed_steps": 0,
+        "details": [
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 5,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 6,
+            "completed": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 3,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 4,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 8,
+        "completed": 4,
+        "exact_steps": 196,
+        "teacher_state_change_steps": 26,
+        "exact_change_steps": 24,
+        "invalid_numeric_stops": 4,
+        "opposed_steps": 0,
+        "details": [
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 2,
+            "exact_steps": 3,
+            "teacher_state_change_steps": 5,
+            "exact_change_steps": 3,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 6,
+            "completed": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 3,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 4,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 45,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          }
+        ]
+      }
+    },
+    "90": {
+      "model": {
+        "episodes": 8,
+        "completed": 4,
+        "exact_steps": 377,
+        "teacher_state_change_steps": 26,
+        "exact_change_steps": 25,
+        "invalid_numeric_stops": 4,
+        "opposed_steps": 0,
+        "details": [
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 5,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 6,
+            "completed": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 3,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 4,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 8,
+        "completed": 4,
+        "exact_steps": 376,
+        "teacher_state_change_steps": 26,
+        "exact_change_steps": 24,
+        "invalid_numeric_stops": 4,
+        "opposed_steps": 0,
+        "details": [
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 2,
+            "exact_steps": 3,
+            "teacher_state_change_steps": 5,
+            "exact_change_steps": 3,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 6,
+            "completed": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "teacher_state_change_steps": 4,
+            "exact_change_steps": 4,
+            "model_selected_effects": 8,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 3,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 5,
+            "completed": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": true,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 3,
+            "exact_change_steps": 3,
+            "model_selected_effects": 4,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          },
+          {
+            "executed": 90,
+            "completed": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "teacher_state_change_steps": 2,
+            "exact_change_steps": 2,
+            "model_selected_effects": 6,
+            "invalid_numeric_stop": false,
+            "relation_opposition_steps": 0
+          }
+        ]
+      }
+    }
+  }
+}

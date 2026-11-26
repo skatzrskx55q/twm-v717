@@ -1,0 +1,74 @@
+{
+  "seed": 861,
+  "parent": "checkpoints_v715/checkpoint_851.pt",
+  "mode": "hard",
+  "steps": 100,
+  "episodes": 38,
+  "training_rows": 214,
+  "hard_rows": 46,
+  "validation_rows": 133,
+  "reasons": {
+    "omission": 20,
+    "extra": 3,
+    "both": 0,
+    "correct": 0
+  },
+  "validation_reasons": {
+    "omission": 13,
+    "extra": 1,
+    "both": 0,
+    "correct": 0
+  },
+  "logs": [
+    {
+      "step": 0,
+      "valid_hard": 14,
+      "hard_total": 28,
+      "valid_anchor": 105,
+      "anchor_total": 105,
+      "loss": 0.06103
+    },
+    {
+      "step": 20,
+      "valid_hard": 15,
+      "hard_total": 28,
+      "valid_anchor": 105,
+      "anchor_total": 105,
+      "loss": 0.085285
+    },
+    {
+      "step": 40,
+      "valid_hard": 15,
+      "hard_total": 28,
+      "valid_anchor": 105,
+      "anchor_total": 105,
+      "loss": 0.330926
+    },
+    {
+      "step": 60,
+      "valid_hard": 20,
+      "hard_total": 28,
+      "valid_anchor": 105,
+      "anchor_total": 105,
+      "loss": 0.399377
+    },
+    {
+      "step": 80,
+      "valid_hard": 26,
+      "hard_total": 28,
+      "valid_anchor": 104,
+      "anchor_total": 105,
+      "loss": 1.567046
+    },
+    {
+      "step": 99,
+      "valid_hard": 26,
+      "hard_total": 28,
+      "valid_anchor": 100,
+      "anchor_total": 105,
+      "loss": 0.094861
+    }
+  ],
+  "best_validation_metric": 41.6,
+  "seconds": 22.51
+}

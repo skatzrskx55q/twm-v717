@@ -1,0 +1,141 @@
+{
+  "version": "v5.5 research",
+  "seed": 57,
+  "steps": 450,
+  "batch": 5,
+  "pointer_source": "checkpoints/v54_seed55_pretrained.pt",
+  "freeze_pointer": true,
+  "training_trace": [
+    [
+      0,
+      1.18159
+    ],
+    [
+      25,
+      0.93327
+    ],
+    [
+      50,
+      0.4637
+    ],
+    [
+      75,
+      0.17547
+    ],
+    [
+      100,
+      0.08406
+    ],
+    [
+      125,
+      0.06326
+    ],
+    [
+      150,
+      0.03427
+    ],
+    [
+      175,
+      0.01023
+    ],
+    [
+      200,
+      0.0199
+    ],
+    [
+      225,
+      0.00389
+    ],
+    [
+      250,
+      0.00463
+    ],
+    [
+      275,
+      0.00496
+    ],
+    [
+      300,
+      0.00232
+    ],
+    [
+      325,
+      0.00217
+    ],
+    [
+      350,
+      0.00123
+    ],
+    [
+      375,
+      0.00142
+    ],
+    [
+      400,
+      0.00061
+    ],
+    [
+      425,
+      0.00086
+    ],
+    [
+      449,
+      0.00129
+    ]
+  ],
+  "evaluation": {
+    "familiar": {
+      "exact": 80,
+      "total": 80,
+      "change_exact": 70,
+      "changes": 70,
+      "no_op_exact": 10,
+      "no_ops": 10,
+      "edit_tp": 219,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 444.8
+    },
+    "unseen_repeated": {
+      "exact": 80,
+      "total": 80,
+      "change_exact": 80,
+      "changes": 80,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 675,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "unseen_four": {
+      "exact": 80,
+      "total": 80,
+      "change_exact": 80,
+      "changes": 80,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 828,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "unseen_single": {
+      "exact": 80,
+      "total": 80,
+      "change_exact": 80,
+      "changes": 80,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 751,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "eight_step_rollout": {
+      "correct_steps": 3,
+      "steps": 8,
+      "all_exact": false
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "n_train": 880,
+  "n_val": 216,
+  "val_accuracy": 1.0,
+  "val_bce": 2.6764122594613582e-05,
+  "families": {
+    "binary": 220,
+    "ternary": 220,
+    "bridge_broken": 220,
+    "predicate_swap": 220
+  },
+  "seed": 29101,
+  "per_family": 110,
+  "epochs": 125
+}

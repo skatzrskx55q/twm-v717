@@ -1,0 +1,31 @@
+{
+  "version": "2.5",
+  "release_date": "2026-10-22",
+  "cpu_training": true,
+  "prior_v24_checkpoint_unmodified": true,
+  "original_agentic_jepa_source_zip_unmodified": true,
+  "twm_tests_passed": 73,
+  "source_hashes_sha256": {
+    "twm_v25/model.py": "bebb07575f51a054499df75eb7ea158c0db86f5121761bc7d0d1114f68d590c9",
+    "twm_v25/train.py": "a2e9fe3096327cd877e46a17e34d4bb2135b537d4b12324b3437c6ef6e6b22c1",
+    "twm_v25/data.py": "c960bef51e25df1587371a7389767ac466c38b2f6507545d8dc92acd0ebca9bb",
+    "twm_v25/baselines.py": "f4f4e78fa6cf861e720b611d969d9397002e9d771ea26353ebae7ed5d796b401",
+    "twm_v25/stress.py": "11f42ddc1223a6566abaa67e6af8fec4b81cd2e432430a6d24fc85bd87e28235",
+    "checkpoints/twm_v25_anytime.pt": "aa20b58b4bfddeaab6d6ce9cd3eb8ca0f7fcb4dc65887f4107bbfc9b0285f3f3",
+    "V25_LOCAL_DEVELOPMENT.md": "1f0827a74cafe9ce0c33f2a9917d14337373c1a40b086a7c3aa92515e79a5573",
+    "results_v25/benchmark_seed_a.json": "d4bd6b881f332625b31353d1dce927250182db85c4b430a7954a763e01041ef2",
+    "results_v25/benchmark_seed_b.json": "a04474741409fa8c06329c79a1276a146dcd8e00da8286540743b0b0c844e688",
+    "results_v25/neural_vs_symbolic.json": "23317ffab7f685bf8dddd502d968dd3a855c0c5c3f5b884cd4f15308c6da87b9",
+    "results_v25/ablation.json": "5cf51a732c54b666baf757d5019e6c8205774f93711bb63d4b28e8cf2c90a97c",
+    "results_v25/stress_seed_a.json": "1232ad79c960092beed1987f3c535a8a3e928f43b3658e1f35e59c64c6ef9f24",
+    "results_v25/stress_seed_b.json": "f8b184eb62621e5ba28abce8075f71d322279aae7db7e1d6e807cd266fa44232",
+    "results_v25/pytest_project.log": "3cd3055de0e574772689745764f5172d0a4fd1c893b8bcb50ab2e76c75d4cf78"
+  },
+  "upstream_note": "Contains archived source snapshot, not weights fine-tuned from Agentic-JEPA upstream.",
+  "limits": [
+    "same synthetic grammar",
+    "train depth 1-4; new depth 5-8",
+    "finite reasoning cap 10",
+    "symbolic baseline performs equally in evaluated tests"
+  ]
+}

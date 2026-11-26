@@ -1,0 +1,59 @@
+{
+  "release": "TWM v5.8 Research",
+  "date": "2026-10-24",
+  "status": "research, not universal world model",
+  "product_manifest": "docs/TWM_MANIFEST_CONCEPT_v1.0_RU.md (approved 2026-10-15)",
+  "previous_release": "TWM_Agentic_JEPA_v5_7_Research.zip",
+  "previous_archive_sha256": "cd1e2545008bae3a1310c9afb1f0c53c8947b83a9812e107c8aa737743a9d315",
+  "old_files_verified": 930,
+  "old_files_changed": 0,
+  "old_files_missing": 0,
+  "new_joint_models": [
+    11,
+    12,
+    13
+  ],
+  "frozen_retriever_seeds": [
+    7,
+    8,
+    9
+  ],
+  "frozen_transition_seeds": [
+    60,
+    61,
+    62
+  ],
+  "heldout": {
+    "models": 3,
+    "worlds_per_model": 140,
+    "exact_per_model": 140,
+    "true_pairs_per_model": 3602,
+    "missed_true_pairs_per_model": 0,
+    "superfluous_candidates_per_model": 30,
+    "ood_six_condition_worlds_per_model": 25,
+    "ood_six_condition_exact_per_model": 25,
+    "autonomous_steps_per_model": 32,
+    "autonomous_exact_per_model": 32
+  },
+  "regression": "955 passed, 1 xfailed (3 separately executed groups)",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pytest": "9.0.2"
+  },
+  "main_files": [
+    "V58_LOCAL_DEVELOPMENT.md",
+    "V58_README.md",
+    "results_v58/heldout_audit.json",
+    "results_v58/stress_ood.json",
+    "tests/test_v58.py"
+  ],
+  "negative_result": "Fully connected benchmark baseline 104.756 ms; v5.8 129.538 ms, unchanged 144 candidate pairs",
+  "limitations": [
+    "pair scoring still quadratic in proposed role sets",
+    "no calibrated completeness guarantee",
+    "frozen transition network",
+    "only structured explicit world state"
+  ]
+}

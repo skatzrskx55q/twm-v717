@@ -1,0 +1,201 @@
+{
+  "version": "7.7",
+  "verified_results": {
+    "audit_771": {
+      "worlds": 540,
+      "full_state": 284,
+      "independent_baseline": 191,
+      "single_winner_baseline": 85,
+      "multi_teacher_worlds": 408,
+      "correct_multi": 194,
+      "invalid_numeric": 133,
+      "opposing_relation_edits": 94,
+      "retrieval": "1270/1270",
+      "priority_counterfactual": {
+        "discriminating": 45,
+        "both_exact": 0,
+        "changed_predictions": 20,
+        "attempts": 58
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 10,
+          "completed": 1,
+          "exact_steps": 78,
+          "nontrivial_steps": 49,
+          "invalid_episodes": 8
+        },
+        "90": {
+          "episodes": 10,
+          "completed": 1,
+          "exact_steps": 123,
+          "nontrivial_steps": 49,
+          "invalid_episodes": 8
+        }
+      }
+    },
+    "audit_772": {
+      "worlds": 540,
+      "full_state": 270,
+      "independent_baseline": 191,
+      "single_winner_baseline": 85,
+      "multi_teacher_worlds": 408,
+      "correct_multi": 183,
+      "invalid_numeric": 163,
+      "opposing_relation_edits": 108,
+      "retrieval": "1270/1270",
+      "priority_counterfactual": {
+        "discriminating": 45,
+        "both_exact": 1,
+        "changed_predictions": 20,
+        "attempts": 58
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 34,
+          "nontrivial_steps": 45,
+          "invalid_episodes": 10
+        },
+        "90": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 34,
+          "nontrivial_steps": 45,
+          "invalid_episodes": 10
+        }
+      }
+    },
+    "audit_773": {
+      "worlds": 540,
+      "full_state": 316,
+      "independent_baseline": 191,
+      "single_winner_baseline": 85,
+      "multi_teacher_worlds": 408,
+      "correct_multi": 220,
+      "invalid_numeric": 76,
+      "opposing_relation_edits": 42,
+      "retrieval": "1270/1270",
+      "priority_counterfactual": {
+        "discriminating": 45,
+        "both_exact": 3,
+        "changed_predictions": 39,
+        "attempts": 58
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 25,
+          "nontrivial_steps": 34,
+          "invalid_episodes": 10
+        },
+        "90": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 25,
+          "nontrivial_steps": 34,
+          "invalid_episodes": 10
+        }
+      }
+    },
+    "audit_774": {
+      "worlds": 540,
+      "full_state": 304,
+      "independent_baseline": 191,
+      "single_winner_baseline": 85,
+      "multi_teacher_worlds": 408,
+      "correct_multi": 214,
+      "invalid_numeric": 97,
+      "opposing_relation_edits": 96,
+      "retrieval": "1270/1270",
+      "priority_counterfactual": {
+        "discriminating": 45,
+        "both_exact": 3,
+        "changed_predictions": 26,
+        "attempts": 58
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 22,
+          "nontrivial_steps": 33,
+          "invalid_episodes": 10
+        },
+        "90": {
+          "episodes": 10,
+          "completed": 0,
+          "exact_steps": 22,
+          "nontrivial_steps": 33,
+          "invalid_episodes": 10
+        }
+      }
+    },
+    "independent_773": {
+      "worlds": 360,
+      "full_state": 213,
+      "independent_baseline": 134,
+      "single_winner_baseline": 56,
+      "multi_teacher_worlds": 277,
+      "correct_multi": 149,
+      "invalid_numeric": 43,
+      "opposing_relation_edits": 28,
+      "retrieval": "870/870",
+      "priority_counterfactual": {
+        "discriminating": 45,
+        "both_exact": 2,
+        "changed_predictions": 41,
+        "attempts": 65
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 12,
+          "completed": 1,
+          "exact_steps": 67,
+          "nontrivial_steps": 33,
+          "invalid_episodes": 11
+        },
+        "90": {
+          "episodes": 12,
+          "completed": 1,
+          "exact_steps": 112,
+          "nontrivial_steps": 33,
+          "invalid_episodes": 11
+        }
+      }
+    }
+  },
+  "test_status": {
+    "groups": [
+      "483 passed, 1 xfailed",
+      "118 passed",
+      "562 passed",
+      "9 passed"
+    ],
+    "total_passed": 1172,
+    "xfail": 1
+  },
+  "caveat": "Within a restricted law syntax. Numeric effect signs, amounts and fact addresses are typed declarative write-back; conflict decision is neural."
+}

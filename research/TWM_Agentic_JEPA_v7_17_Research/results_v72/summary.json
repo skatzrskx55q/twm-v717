@@ -1,0 +1,117 @@
+{
+  "release": "7.2",
+  "definition": "Exact full state and event on isolated synthetic samples",
+  "models": {
+    "720": {
+      "base_4_groups_exact": 343,
+      "base_total": 480,
+      "amount6_exact": 76,
+      "amount9_exact": 74,
+      "amount_total": 120,
+      "counterfactual": {
+        "pairs": 60,
+        "both_exact": 58
+      },
+      "renaming": {
+        "cases": 80,
+        "equivariant": 80
+      },
+      "rollout": {
+        "1_active_pairs": {
+          "episodes": 12,
+          "full": 0,
+          "exact_steps": 46,
+          "prefix_mean": 3.83,
+          "oracle_nontrivial": 46,
+          "invalid_states": 12
+        },
+        "2_active_pairs": {
+          "episodes": 12,
+          "full": 0,
+          "exact_steps": 46,
+          "prefix_mean": 3.83,
+          "oracle_nontrivial": 46,
+          "invalid_states": 12
+        }
+      }
+    },
+    "721": {
+      "base_4_groups_exact": 472,
+      "base_total": 480,
+      "amount6_exact": 108,
+      "amount9_exact": 108,
+      "amount_total": 120,
+      "counterfactual": {
+        "pairs": 60,
+        "both_exact": 54
+      },
+      "renaming": {
+        "cases": 80,
+        "equivariant": 80
+      },
+      "rollout": {
+        "1_active_pairs": {
+          "episodes": 12,
+          "full": 2,
+          "exact_steps": 204,
+          "prefix_mean": 17.0,
+          "oracle_nontrivial": 71,
+          "invalid_states": 3
+        },
+        "2_active_pairs": {
+          "episodes": 12,
+          "full": 2,
+          "exact_steps": 204,
+          "prefix_mean": 17.0,
+          "oracle_nontrivial": 71,
+          "invalid_states": 3
+        }
+      }
+    },
+    "722": {
+      "base_4_groups_exact": 474,
+      "base_total": 480,
+      "amount6_exact": 115,
+      "amount9_exact": 110,
+      "amount_total": 120,
+      "counterfactual": {
+        "pairs": 60,
+        "both_exact": 60
+      },
+      "renaming": {
+        "cases": 80,
+        "equivariant": 80
+      },
+      "rollout": {
+        "1_active_pairs": {
+          "episodes": 12,
+          "full": 8,
+          "exact_steps": 297,
+          "prefix_mean": 24.75,
+          "oracle_nontrivial": 73,
+          "invalid_states": 2
+        },
+        "2_active_pairs": {
+          "episodes": 12,
+          "full": 8,
+          "exact_steps": 297,
+          "prefix_mean": 24.75,
+          "oracle_nontrivial": 73,
+          "invalid_states": 2
+        }
+      }
+    }
+  },
+  "ablation": {
+    "heldout_worlds": 120,
+    "positive_candidate_bindings": 60,
+    "normal": {
+      "TP": 60,
+      "FP": 0
+    },
+    "without_fact_presence": {
+      "TP": 0,
+      "FP": 0
+    }
+  }
+}

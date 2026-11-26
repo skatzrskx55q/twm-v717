@@ -1,0 +1,228 @@
+{
+  "release": "7.14",
+  "status": "negative result on OOD schedule transfer; useful first-error attribution and targeted loss",
+  "verified_architecture": "Frozen v7.11 plus neural residual scoring complete subsets; first-error mined contrastive training",
+  "oracle_boundary": "Teacher labels only in train and evaluate; no symbolic semantic legality or correction at inference",
+  "models": [
+    {
+      "seed": 841,
+      "mode": "first_error",
+      "parent": "checkpoints_v711/checkpoint_811.pt",
+      "steps": 75,
+      "episodes": 24,
+      "first_error_training_states": 32,
+      "anchor_training_states": 67,
+      "audit_A": {
+        "episodes": 6,
+        "static_exact": 90,
+        "static_parent_exact": 90,
+        "static_total": 96,
+        "schedule_full": {
+          "standard": {
+            "model": 6,
+            "parent": 6,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": null,
+            "parent_first_error_mean_among_failures": null
+          },
+          "scrambled_ood": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 16.17,
+            "parent_first_error_mean_among_failures": 9.5
+          },
+          "blockmix": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 13.0,
+            "parent_first_error_mean_among_failures": 10.83
+          },
+          "alternate": {
+            "model": 3,
+            "parent": 2,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 20.0,
+            "parent_first_error_mean_among_failures": 15.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 842,
+      "mode": "first_error",
+      "parent": "checkpoints_v711/checkpoint_811.pt",
+      "steps": 260,
+      "episodes": 140,
+      "first_error_training_states": 169,
+      "anchor_training_states": 425,
+      "audit_A": {
+        "episodes": 6,
+        "static_exact": 86,
+        "static_parent_exact": 90,
+        "static_total": 96,
+        "schedule_full": {
+          "standard": {
+            "model": 6,
+            "parent": 6,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": null,
+            "parent_first_error_mean_among_failures": null
+          },
+          "scrambled_ood": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 17.67,
+            "parent_first_error_mean_among_failures": 9.5
+          },
+          "blockmix": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 20.17,
+            "parent_first_error_mean_among_failures": 10.83
+          },
+          "alternate": {
+            "model": 4,
+            "parent": 2,
+            "episodes": 6,
+            "model_first_error_mean_among_failures": 3.0,
+            "parent_first_error_mean_among_failures": 15.0
+          }
+        }
+      },
+      "audit_B": {
+        "static_exact": 64,
+        "static_parent_exact": 66,
+        "static_total": 72,
+        "schedule_full": {
+          "standard": {
+            "model": 4,
+            "parent": 4,
+            "episodes": 4
+          },
+          "scrambled_ood": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4
+          },
+          "blockmix": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4
+          },
+          "alternate": {
+            "model": 3,
+            "parent": 3,
+            "episodes": 4
+          }
+        }
+      }
+    },
+    {
+      "seed": 843,
+      "mode": "control",
+      "parent": "checkpoints_v711/checkpoint_811.pt",
+      "steps": 260,
+      "episodes": 140,
+      "first_error_training_states": 168,
+      "anchor_training_states": 415,
+      "audit_A": {
+        "episodes": 4,
+        "static_exact": 69,
+        "static_parent_exact": 69,
+        "static_total": 72,
+        "schedule_full": {
+          "standard": {
+            "model": 4,
+            "parent": 4,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": null,
+            "parent_first_error_mean_among_failures": null
+          },
+          "scrambled_ood": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 12.0,
+            "parent_first_error_mean_among_failures": 12.0
+          },
+          "blockmix": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 13.5,
+            "parent_first_error_mean_among_failures": 13.5
+          },
+          "alternate": {
+            "model": 2,
+            "parent": 2,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 10.5,
+            "parent_first_error_mean_among_failures": 10.5
+          }
+        }
+      }
+    },
+    {
+      "seed": 844,
+      "mode": "first_error",
+      "parent": "checkpoints_v711/checkpoint_812.pt",
+      "steps": 140,
+      "episodes": 110,
+      "first_error_training_states": 143,
+      "anchor_training_states": 299,
+      "audit_A": {
+        "episodes": 4,
+        "static_exact": 55,
+        "static_parent_exact": 64,
+        "static_total": 72,
+        "schedule_full": {
+          "standard": {
+            "model": 3,
+            "parent": 4,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 9.0,
+            "parent_first_error_mean_among_failures": null
+          },
+          "scrambled_ood": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 16.75,
+            "parent_first_error_mean_among_failures": 9.5
+          },
+          "blockmix": {
+            "model": 0,
+            "parent": 0,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 14.5,
+            "parent_first_error_mean_among_failures": 18.25
+          },
+          "alternate": {
+            "model": 2,
+            "parent": 2,
+            "episodes": 4,
+            "model_first_error_mean_among_failures": 2.5,
+            "parent_first_error_mean_among_failures": 3.0
+          }
+        }
+      }
+    }
+  ],
+  "important_limitation": "Training control uses same number of steps and episodes, but differs in example selection and proportions; train data not perfectly matched.",
+  "same_test_worlds": true,
+  "main_failure": "No trained v7.14 checkpoint completed any evaluated 90-step scrambled_ood or blockmix episode",
+  "tests": {
+    "early": 537,
+    "v5_except_v57": 318,
+    "v57": 118,
+    "recent": 305,
+    "total_passed": 1278,
+    "expected_xfail": 1
+  },
+  "dataset": "synthetic joint multi-law numeric and relation worlds; no free-form language",
+  "preserved_parent_release": "v7.13"
+}

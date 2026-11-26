@@ -1,0 +1,61 @@
+{
+  "task": "two observable binary context factors + action, fixed 17 monotone mechanisms",
+  "seed": 382005,
+  "worlds": 65,
+  "budget": 6,
+  "n_effects": 6,
+  "noise": 0.05,
+  "remote_effects": "effect atoms attached to distal object; no across-world graph alignment benchmark",
+  "model": "v3.8 trained neural classifier, not end-to-end JEPA",
+  "baselines": {
+    "active": {
+      "world_exact": 18,
+      "effects_correct": 314,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 0.27692307692307694,
+      "effect_accuracy": 0.8051282051282052
+    },
+    "symbolic": {
+      "world_exact": 13,
+      "effects_correct": 302,
+      "total_effects": 390,
+      "candidate_recall": 0.9948717948717948,
+      "world_accuracy": 0.2,
+      "effect_accuracy": 0.7743589743589744
+    },
+    "random_unique": {
+      "world_exact": 23,
+      "effects_correct": 319,
+      "total_effects": 390,
+      "candidate_recall": 0.9974358974358973,
+      "world_accuracy": 0.35384615384615387,
+      "effect_accuracy": 0.8179487179487179
+    },
+    "fixed_unique": {
+      "world_exact": 22,
+      "effects_correct": 325,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 0.3384615384615385,
+      "effect_accuracy": 0.8333333333333334
+    },
+    "random": {
+      "world_exact": 0,
+      "effects_correct": 128,
+      "total_effects": 390,
+      "candidate_recall": 0.9948717948717948,
+      "world_accuracy": 0.0,
+      "effect_accuracy": 0.3282051282051282
+    },
+    "repeat": {
+      "world_exact": 0,
+      "effects_correct": 18,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 0.0,
+      "effect_accuracy": 0.046153846153846156
+    }
+  },
+  "warning": "Symbolic baseline has the same hypothesis grammar; comparisons do not establish neural advantage."
+}

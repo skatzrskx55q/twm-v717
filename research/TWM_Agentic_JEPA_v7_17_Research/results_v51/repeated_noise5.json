@@ -1,0 +1,36 @@
+{
+  "config": {
+    "seed": 960000,
+    "worlds_per_law": 8,
+    "noise_per_bit": 0.05,
+    "replicates_per_support_configuration": 3,
+    "unique_support": 24,
+    "sensor_calls_per_world": 72
+  },
+  "laws": {
+    "toggle": {
+      "frozen": 96,
+      "single_noisy": 41,
+      "majority_repeated": 82,
+      "queries": 96
+    },
+    "set": {
+      "frozen": 46,
+      "single_noisy": 28,
+      "majority_repeated": 80,
+      "queries": 96
+    },
+    "parity": {
+      "frozen": 81,
+      "single_noisy": 31,
+      "majority_repeated": 70,
+      "queries": 96
+    },
+    "clear": {
+      "frozen": 43,
+      "single_noisy": 20,
+      "majority_repeated": 67,
+      "queries": 96
+    }
+  }
+}

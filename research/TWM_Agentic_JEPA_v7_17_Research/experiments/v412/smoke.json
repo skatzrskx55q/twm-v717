@@ -1,0 +1,16 @@
+{
+  "version": "v4.12",
+  "seed": 41223,
+  "budget": 48,
+  "source_total": 26,
+  "target_total": 22,
+  "target_heldout_probed": false,
+  "status": "predicted",
+  "exact_state": true,
+  "decision": {
+    "source_activation_probability": 0.9959422903516681,
+    "novel_probability": 0.004021981147407828,
+    "neural_support": 0.8937662243843079
+  },
+  "note": "Outcome oracle lives in external synthetic laboratory; no source or target profiles passed to inference"
+}

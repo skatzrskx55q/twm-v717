@@ -1,0 +1,65 @@
+{
+  "new_generic_200": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "62/62",
+    "noop_exact": "138/138",
+    "edit_tp": 77,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 26,
+    "candidate_max": 52,
+    "candidate_avg": 46.09
+  },
+  "new_keys_200": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "54/54",
+    "noop_exact": "146/146",
+    "edit_tp": 77,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 23,
+    "candidate_max": 46,
+    "candidate_avg": 39.85
+  },
+  "new_stress2_200": {
+    "exact": 200,
+    "total": 200,
+    "changes_exact": "51/51",
+    "noop_exact": "149/149",
+    "tp": 73,
+    "fp": 0,
+    "fn": 0,
+    "candidates_avg": 51.3,
+    "candidates_max": 74,
+    "max_arity": 2,
+    "variable_count": 3
+  },
+  "new_stress4_200": {
+    "exact": 200,
+    "total": 200,
+    "changes_exact": "70/70",
+    "noop_exact": "130/130",
+    "tp": 109,
+    "fp": 0,
+    "fn": 0,
+    "candidates_avg": 595.8,
+    "candidates_max": 1421,
+    "max_arity": 4,
+    "variable_count": 4
+  },
+  "address_counterfactuals_100": {
+    "pairs": 100,
+    "both_exact": 100,
+    "original_exact": 100,
+    "changed_address_exact": 100,
+    "different_predictions": 100
+  }
+}

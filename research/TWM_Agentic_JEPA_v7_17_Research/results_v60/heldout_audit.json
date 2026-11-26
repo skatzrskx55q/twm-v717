@@ -1,0 +1,291 @@
+{
+  "version": "6.0",
+  "purpose": "independent-positive-role structural seeds",
+  "frozen_models": true,
+  "models": {
+    "11": {
+      "families": {
+        "basic": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 581,
+          "structural_fn": 0,
+          "neural_tp": 581,
+          "neural_fn": 0,
+          "screened": 2454,
+          "retained": 581,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "reverse": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 458,
+          "structural_fn": 0,
+          "neural_tp": 458,
+          "neural_fn": 0,
+          "screened": 463,
+          "retained": 458,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "quad": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 555,
+          "structural_fn": 0,
+          "neural_tp": 555,
+          "neural_fn": 0,
+          "screened": 555,
+          "retained": 555,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "pair_effect": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 531,
+          "structural_fn": 0,
+          "neural_tp": 531,
+          "neural_fn": 0,
+          "screened": 822,
+          "retained": 531,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        }
+      },
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 30,
+        "reference_different": 30,
+        "bad_seeds": []
+      },
+      "autonomous": {
+        "steps": 32,
+        "exact_steps": 32,
+        "real_changes": 32,
+        "first_failure": null
+      },
+      "benchmarks": {
+        "basic": {
+          "factorized": {
+            "screened_pairs": 144,
+            "median_cpu_ms": 5.168,
+            "exact": true
+          },
+          "v58_role_product": {
+            "screened_pairs": 36,
+            "median_cpu_ms": 4.82,
+            "exact": true
+          },
+          "full_square": {
+            "screened_pairs": 169,
+            "median_cpu_ms": 5.443,
+            "exact": true
+          }
+        },
+        "reverse": {
+          "factorized": {
+            "screened_pairs": 144,
+            "median_cpu_ms": 19.917,
+            "exact": true
+          },
+          "v58_role_product": {
+            "screened_pairs": 144,
+            "median_cpu_ms": 20.588,
+            "exact": true
+          },
+          "full_square": {
+            "screened_pairs": 625,
+            "median_cpu_ms": 30.882,
+            "exact": true
+          }
+        }
+      }
+    },
+    "12": {
+      "families": {
+        "basic": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 581,
+          "structural_fn": 0,
+          "neural_tp": 581,
+          "neural_fn": 0,
+          "screened": 2454,
+          "retained": 581,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "reverse": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 458,
+          "structural_fn": 0,
+          "neural_tp": 458,
+          "neural_fn": 0,
+          "screened": 463,
+          "retained": 458,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "quad": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 555,
+          "structural_fn": 0,
+          "neural_tp": 555,
+          "neural_fn": 0,
+          "screened": 555,
+          "retained": 555,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "pair_effect": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 531,
+          "structural_fn": 0,
+          "neural_tp": 531,
+          "neural_fn": 0,
+          "screened": 822,
+          "retained": 531,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        }
+      },
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 30,
+        "reference_different": 30,
+        "bad_seeds": []
+      },
+      "autonomous": {
+        "steps": 32,
+        "exact_steps": 32,
+        "real_changes": 32,
+        "first_failure": null
+      }
+    },
+    "13": {
+      "families": {
+        "basic": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 581,
+          "structural_fn": 0,
+          "neural_tp": 581,
+          "neural_fn": 0,
+          "screened": 2454,
+          "retained": 581,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "reverse": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 458,
+          "structural_fn": 0,
+          "neural_tp": 458,
+          "neural_fn": 0,
+          "screened": 463,
+          "retained": 458,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "quad": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 555,
+          "structural_fn": 0,
+          "neural_tp": 555,
+          "neural_fn": 0,
+          "screened": 555,
+          "retained": 555,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        },
+        "pair_effect": {
+          "total": 30,
+          "exact": 30,
+          "changed": 30,
+          "changed_exact": 30,
+          "structural_tp": 531,
+          "structural_fn": 0,
+          "neural_tp": 531,
+          "neural_fn": 0,
+          "screened": 822,
+          "retained": 531,
+          "entity_square_baseline": 5880,
+          "fallbacks": 0,
+          "v59_refusals": 30,
+          "errors": []
+        }
+      },
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 30,
+        "reference_different": 30,
+        "bad_seeds": []
+      },
+      "autonomous": {
+        "steps": 32,
+        "exact_steps": 32,
+        "real_changes": 32,
+        "first_failure": null
+      }
+    }
+  },
+  "training_scope": "no new training, v5.8 and v5.6 frozen",
+  "heldout_seed_start": 138000000,
+  "limitations": [
+    "does not support existential third variable",
+    "does not generalize arbitrary negation or arithmetic",
+    "product of independent role domains can be quadratic",
+    "syntactic candidate completeness is not neural recall guarantee"
+  ]
+}

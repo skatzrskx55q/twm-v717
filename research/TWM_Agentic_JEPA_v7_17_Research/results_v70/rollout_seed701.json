@@ -1,0 +1,28 @@
+{
+  "complete_episodes": 16,
+  "episodes": 16,
+  "horizon": 35,
+  "exact_states": 560,
+  "total_states": 560,
+  "oracle_changed_steps": 410,
+  "first_error_step": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "teacher_forcing": false,
+  "supports_only_bounded_binary_relational_rules": true
+}

@@ -1,0 +1,303 @@
+{
+  "version": "7.11",
+  "parent_versions": [
+    "v7.10 checkpoint 801",
+    "v7.10 checkpoint 802"
+  ],
+  "models": {
+    "811": {
+      "mode": "dense",
+      "parent": "checkpoints_v710/checkpoint_801.pt",
+      "training_count": 1558,
+      "best_validation_score": 227.4
+    },
+    "812": {
+      "mode": "dense",
+      "parent": "checkpoints_v710/checkpoint_802.pt",
+      "training_count": 1558,
+      "best_validation_score": 226.3
+    },
+    "813": {
+      "mode": "control",
+      "parent": "checkpoints_v710/checkpoint_801.pt",
+      "training_count": 264,
+      "best_validation_score": 219.6
+    }
+  },
+  "audits": {
+    "a_811": {
+      "45": {
+        "model": {
+          "completed": 23,
+          "episodes": 24,
+          "exact_steps": 1043,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 4,
+          "episodes": 24,
+          "exact_steps": 539,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        }
+      },
+      "90": {
+        "model": {
+          "completed": 23,
+          "episodes": 24,
+          "exact_steps": 2078,
+          "teacher_change_steps": 2160,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 2,
+          "episodes": 24,
+          "exact_steps": 705,
+          "teacher_change_steps": 2160,
+          "invalid_stops": 0
+        }
+      },
+      "one_step": {
+        "exact": 96,
+        "baseline": 95,
+        "total": 108
+      }
+    },
+    "b_811": {
+      "45": {
+        "model": {
+          "completed": 18,
+          "episodes": 18,
+          "exact_steps": 810,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 2,
+          "episodes": 18,
+          "exact_steps": 336,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        }
+      },
+      "90": {
+        "model": {
+          "completed": 18,
+          "episodes": 18,
+          "exact_steps": 1620,
+          "teacher_change_steps": 1620,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 0,
+          "episodes": 18,
+          "exact_steps": 374,
+          "teacher_change_steps": 1620,
+          "invalid_stops": 0
+        }
+      },
+      "one_step": {
+        "exact": 97,
+        "baseline": 96,
+        "total": 108
+      }
+    },
+    "a_812": {
+      "45": {
+        "model": {
+          "completed": 21,
+          "episodes": 24,
+          "exact_steps": 991,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 18,
+          "episodes": 24,
+          "exact_steps": 870,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        }
+      },
+      "90": {
+        "model": {
+          "completed": 20,
+          "episodes": 24,
+          "exact_steps": 1914,
+          "teacher_change_steps": 2160,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 18,
+          "episodes": 24,
+          "exact_steps": 1730,
+          "teacher_change_steps": 2160,
+          "invalid_stops": 0
+        }
+      },
+      "one_step": {
+        "exact": 86,
+        "baseline": 89,
+        "total": 108
+      }
+    },
+    "b_812": {
+      "45": {
+        "model": {
+          "completed": 11,
+          "episodes": 12,
+          "exact_steps": 521,
+          "teacher_change_steps": 540,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 10,
+          "episodes": 12,
+          "exact_steps": 480,
+          "teacher_change_steps": 540,
+          "invalid_stops": 0
+        }
+      },
+      "90": {
+        "model": {
+          "completed": 11,
+          "episodes": 12,
+          "exact_steps": 1016,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 10,
+          "episodes": 12,
+          "exact_steps": 930,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        }
+      },
+      "one_step": {
+        "exact": 92,
+        "baseline": 92,
+        "total": 108
+      }
+    },
+    "a_813": {
+      "45": {
+        "model": {
+          "completed": 0,
+          "episodes": 18,
+          "exact_steps": 427,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 3,
+          "episodes": 18,
+          "exact_steps": 389,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        }
+      },
+      "90": {
+        "model": {
+          "completed": 0,
+          "episodes": 18,
+          "exact_steps": 601,
+          "teacher_change_steps": 1620,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "completed": 1,
+          "episodes": 18,
+          "exact_steps": 510,
+          "teacher_change_steps": 1620,
+          "invalid_stops": 0
+        }
+      },
+      "one_step": {
+        "exact": 95,
+        "baseline": 95,
+        "total": 108
+      }
+    },
+    "schedule_ood_811": {
+      "phase": {
+        "model": {
+          "episodes": 12,
+          "completed": 10,
+          "exact_steps": 935,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "episodes": 12,
+          "completed": 2,
+          "exact_steps": 353,
+          "teacher_change_steps": 1080,
+          "invalid_stops": 0
+        }
+      },
+      "scrambled": {
+        "model": {
+          "episodes": 12,
+          "completed": 1,
+          "exact_steps": 517,
+          "teacher_change_steps": 973,
+          "invalid_stops": 1
+        },
+        "baseline": {
+          "episodes": 12,
+          "completed": 0,
+          "exact_steps": 409,
+          "teacher_change_steps": 1000,
+          "invalid_stops": 1
+        }
+      }
+    },
+    "schedule_ood_812": {
+      "phase": {
+        "model": {
+          "episodes": 9,
+          "completed": 6,
+          "exact_steps": 554,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        },
+        "baseline": {
+          "episodes": 9,
+          "completed": 6,
+          "exact_steps": 554,
+          "teacher_change_steps": 810,
+          "invalid_stops": 0
+        }
+      },
+      "scrambled": {
+        "model": {
+          "episodes": 9,
+          "completed": 0,
+          "exact_steps": 214,
+          "teacher_change_steps": 641,
+          "invalid_stops": 3
+        },
+        "baseline": {
+          "episodes": 9,
+          "completed": 0,
+          "exact_steps": 170,
+          "teacher_change_steps": 789,
+          "invalid_stops": 0
+        }
+      }
+    }
+  },
+  "test_status": {
+    "success": 1231,
+    "xfail": 1,
+    "groups": {
+      "early": 537,
+      "v5_no_v57": 318,
+      "v57": 118,
+      "v6_v7": 258
+    }
+  },
+  "limit": "scripted dense family, binary fixed facts and known effect grammar; no free-form laws; scrambled OOD weak"
+}

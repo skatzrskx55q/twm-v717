@@ -1,0 +1,105 @@
+{
+  "seed": 32001,
+  "epochs_completed": 140,
+  "train": {
+    "n": 1380,
+    "accuracy": 1.0,
+    "by_kind": {
+      "matched": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 0,
+        "merged": 230,
+        "rule_only": 0
+      },
+      "stable": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 0,
+        "merged": 0,
+        "rule_only": 230
+      },
+      "foreign": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 230,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "without_tag": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 230,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "mixed_sources": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 230,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "no_control": {
+        "n": 230,
+        "correct": 230,
+        "abstained": 230,
+        "merged": 0,
+        "rule_only": 0
+      }
+    },
+    "false_merge_when_abstain_required": 0
+  },
+  "heldout_validation": {
+    "n": 342,
+    "accuracy": 1.0,
+    "by_kind": {
+      "matched": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 0,
+        "merged": 57,
+        "rule_only": 0
+      },
+      "stable": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 0,
+        "merged": 0,
+        "rule_only": 57
+      },
+      "foreign": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 57,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "without_tag": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 57,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "mixed_sources": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 57,
+        "merged": 0,
+        "rule_only": 0
+      },
+      "no_control": {
+        "n": 57,
+        "correct": 57,
+        "abstained": 57,
+        "merged": 0,
+        "rule_only": 0
+      }
+    },
+    "false_merge_when_abstain_required": 0
+  },
+  "val_seed": 113002,
+  "seconds": 3.02,
+  "method": "Supervised selection of source-evidence routing; NO joint retraining of other modules; synthetic regime markers; no completeness inference."
+}

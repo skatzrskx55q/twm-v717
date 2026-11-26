@@ -1,0 +1,497 @@
+{
+  "version": "7.17",
+  "hypothesis": "Neural scoring of explicit effect dependency graph improves unseen multi-law sequence transfer",
+  "hypothesis_supported": false,
+  "architecture": "EffectDependencyEnergy: node and edge neural representations conditioned on structurally indexed, declared effect addresses",
+  "baselines": [
+    "v7.11 811",
+    "v7.11 812"
+  ],
+  "models": {
+    "871": {
+      "parent": "811",
+      "edges": true,
+      "preserve": 0.0
+    },
+    "872": {
+      "parent": "812",
+      "edges": true,
+      "preserve": 0.0
+    },
+    "873": {
+      "parent": "811",
+      "edges": false,
+      "preserve": 0.0
+    },
+    "874": {
+      "parent": "811",
+      "edges": true,
+      "preserve": 2.0
+    }
+  },
+  "inference": {
+    "teacher_invocation": false,
+    "symbolic_legality_filter": false,
+    "numeric_repair": false,
+    "typed_writes": true,
+    "exhaustive_subset_search": true,
+    "max_candidates": 8
+  },
+  "audits": {
+    "A": {
+      "seed": 9171000,
+      "per_schedule": {
+        "standard": {
+          "density": 1.0,
+          "changed": 450,
+          "models": {
+            "parent811": {
+              "complete": 5,
+              "episodes": 5,
+              "mean_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0
+            },
+            "parent812": {
+              "complete": 4,
+              "episodes": 5,
+              "mean_prefix": 73.6,
+              "omissions": 1,
+              "extras": 0
+            },
+            "v717_871": {
+              "complete": 2,
+              "episodes": 5,
+              "mean_prefix": 48.6,
+              "omissions": 0,
+              "extras": 3
+            },
+            "v717_872": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 7.0,
+              "omissions": 0,
+              "extras": 5
+            },
+            "v717_873": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 23.2,
+              "omissions": 0,
+              "extras": 4
+            },
+            "v717_874": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 74.0,
+              "omissions": 0,
+              "extras": 2
+            }
+          }
+        },
+        "scrambled_ood": {
+          "density": 0.9844,
+          "changed": 443,
+          "models": {
+            "parent811": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 17.6,
+              "omissions": 5,
+              "extras": 0
+            },
+            "parent812": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 19.2,
+              "omissions": 5,
+              "extras": 0
+            },
+            "v717_871": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 17.6,
+              "omissions": 5,
+              "extras": 0
+            },
+            "v717_872": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 16.2,
+              "omissions": 2,
+              "extras": 3
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 13.0,
+              "omissions": 3,
+              "extras": 2
+            },
+            "v717_874": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 17.6,
+              "omissions": 5,
+              "extras": 0
+            }
+          }
+        },
+        "blockmix": {
+          "density": 0.6133,
+          "changed": 276,
+          "models": {
+            "parent811": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 30.2,
+              "omissions": 2,
+              "extras": 2
+            },
+            "parent812": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 27.2,
+              "omissions": 2,
+              "extras": 2
+            },
+            "v717_871": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 31.2,
+              "omissions": 3,
+              "extras": 1
+            },
+            "v717_872": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 19.4,
+              "omissions": 1,
+              "extras": 3
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 18.4,
+              "omissions": 4,
+              "extras": 1
+            },
+            "v717_874": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 31.2,
+              "omissions": 3,
+              "extras": 1
+            }
+          }
+        },
+        "alternate": {
+          "density": 0.9978,
+          "changed": 449,
+          "models": {
+            "parent811": {
+              "complete": 4,
+              "episodes": 5,
+              "mean_prefix": 76.0,
+              "omissions": 1,
+              "extras": 0
+            },
+            "parent812": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 55.8,
+              "omissions": 2,
+              "extras": 0
+            },
+            "v717_871": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 36.4,
+              "omissions": 2,
+              "extras": 2
+            },
+            "v717_872": {
+              "complete": 2,
+              "episodes": 5,
+              "mean_prefix": 42.4,
+              "omissions": 1,
+              "extras": 2
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 6.0,
+              "omissions": 1,
+              "extras": 4
+            },
+            "v717_874": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 47.2,
+              "omissions": 2,
+              "extras": 2
+            }
+          }
+        }
+      },
+      "static": {
+        "parent811": {
+          "exact": 65,
+          "total": 72
+        },
+        "parent812": {
+          "exact": 60,
+          "total": 72
+        },
+        "v717_871": {
+          "exact": 64,
+          "total": 72
+        },
+        "v717_872": {
+          "exact": 65,
+          "total": 72
+        },
+        "v717_873": {
+          "exact": 65,
+          "total": 72
+        },
+        "v717_874": {
+          "exact": 64,
+          "total": 72
+        }
+      }
+    },
+    "B": {
+      "seed": 9271000,
+      "per_schedule": {
+        "standard": {
+          "density": 1.0,
+          "changed": 450,
+          "models": {
+            "parent811": {
+              "complete": 5,
+              "episodes": 5,
+              "mean_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0
+            },
+            "parent812": {
+              "complete": 5,
+              "episodes": 5,
+              "mean_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0
+            },
+            "v717_871": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 62.4,
+              "omissions": 0,
+              "extras": 2
+            },
+            "v717_872": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 7.0,
+              "omissions": 0,
+              "extras": 5
+            },
+            "v717_873": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 30.6,
+              "omissions": 0,
+              "extras": 4
+            },
+            "v717_874": {
+              "complete": 4,
+              "episodes": 5,
+              "mean_prefix": 87.8,
+              "omissions": 0,
+              "extras": 1
+            }
+          }
+        },
+        "scrambled_ood": {
+          "density": 0.98,
+          "changed": 441,
+          "models": {
+            "parent811": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 25.0,
+              "omissions": 3,
+              "extras": 2
+            },
+            "parent812": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 20.8,
+              "omissions": 4,
+              "extras": 1
+            },
+            "v717_871": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 21.0,
+              "omissions": 4,
+              "extras": 1
+            },
+            "v717_872": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 12.4,
+              "omissions": 1,
+              "extras": 4
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 10.4,
+              "omissions": 2,
+              "extras": 3
+            },
+            "v717_874": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 21.0,
+              "omissions": 4,
+              "extras": 1
+            }
+          }
+        },
+        "blockmix": {
+          "density": 0.6133,
+          "changed": 276,
+          "models": {
+            "parent811": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 19.0,
+              "omissions": 1,
+              "extras": 4
+            },
+            "parent812": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 11.0,
+              "omissions": 4,
+              "extras": 1
+            },
+            "v717_871": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 14.6,
+              "omissions": 5,
+              "extras": 0
+            },
+            "v717_872": {
+              "complete": 1,
+              "episodes": 5,
+              "mean_prefix": 20.6,
+              "omissions": 2,
+              "extras": 2
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 14.6,
+              "omissions": 5,
+              "extras": 0
+            },
+            "v717_874": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 14.6,
+              "omissions": 5,
+              "extras": 0
+            }
+          }
+        },
+        "alternate": {
+          "density": 0.9978,
+          "changed": 449,
+          "models": {
+            "parent811": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 62.0,
+              "omissions": 2,
+              "extras": 1
+            },
+            "parent812": {
+              "complete": 2,
+              "episodes": 5,
+              "mean_prefix": 38.4,
+              "omissions": 3,
+              "extras": 0
+            },
+            "v717_871": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 61.2,
+              "omissions": 1,
+              "extras": 1
+            },
+            "v717_872": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 6.4,
+              "omissions": 2,
+              "extras": 3
+            },
+            "v717_873": {
+              "complete": 0,
+              "episodes": 5,
+              "mean_prefix": 27.4,
+              "omissions": 1,
+              "extras": 4
+            },
+            "v717_874": {
+              "complete": 3,
+              "episodes": 5,
+              "mean_prefix": 61.2,
+              "omissions": 1,
+              "extras": 1
+            }
+          }
+        }
+      },
+      "static": {
+        "parent811": {
+          "exact": 65,
+          "total": 72
+        },
+        "parent812": {
+          "exact": 66,
+          "total": 72
+        },
+        "v717_871": {
+          "exact": 64,
+          "total": 72
+        },
+        "v717_872": {
+          "exact": 63,
+          "total": 72
+        },
+        "v717_873": {
+          "exact": 67,
+          "total": 72
+        },
+        "v717_874": {
+          "exact": 66,
+          "total": 72
+        }
+      }
+    }
+  },
+  "regression": {
+    "main_tests_passed": 1308,
+    "historical_expected_xfail": 1,
+    "test_groups": {
+      "tests/test_v7*.py": 234,
+      "tests/test_v57.py": 118,
+      "other_root_tests": 956
+    }
+  }
+}

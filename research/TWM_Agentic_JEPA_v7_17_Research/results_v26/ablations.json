@@ -1,0 +1,48 @@
+{
+  "seed": 26412,
+  "n_per_link_arity": 12,
+  "categories": {
+    "binary": {
+      "original": 12,
+      "wrong_demo": 0,
+      "trigger_removed_second_invalid": 12
+    },
+    "ternary": {
+      "original": 12,
+      "wrong_demo": 0,
+      "trigger_removed_second_invalid": 12
+    }
+  },
+  "strong_symbolic_small_control": [
+    {
+      "length": 4,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 4,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 6,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 6,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    }
+  ],
+  "warnings": [
+    "Symbolic control uses a hand-coded path search and neural legality, and runs on only 4 episodes.",
+    "Wrong-demonstration ablation deliberately violates the causal support matching assumption.",
+    "All tasks share generator family; predicates and IDs vary, but not arbitrary rule semantics.",
+    "These tests do not establish neural superiority to symbolic graph search."
+  ]
+}

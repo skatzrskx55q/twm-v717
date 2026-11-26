@@ -1,0 +1,4 @@
+v65_seed654 {'episodes': 30, 'no_first_error': 11, 'numeric_only': 1, 'relation_only': 13, 'numeric_and_relation': 5, 'event_mismatch': 6, 'first_error_accepted_gold': 15, 'first_error_rejected_gold': 4, 'early_first_error_le_10': 3}
+v65_seed655 {'episodes': 30, 'no_first_error': 6, 'numeric_only': 0, 'relation_only': 20, 'numeric_and_relation': 4, 'event_mismatch': 4, 'first_error_accepted_gold': 21, 'first_error_rejected_gold': 3, 'early_first_error_le_10': 5}
+coupled_seed671 {'episodes': 30, 'no_first_error': 8, 'numeric_only': 1, 'relation_only': 18, 'numeric_and_relation': 3, 'event_mismatch': 4, 'first_error_accepted_gold': 19, 'first_error_rejected_gold': 3, 'early_first_error_le_10': 5}
+coupled_seed672 {'episodes': 30, 'no_first_error': 0, 'numeric_only': 0, 'relation_only': 27, 'numeric_and_relation': 3, 'event_mismatch': 3, 'first_error_accepted_gold': 27, 'first_error_rejected_gold': 3, 'early_first_error_le_10': 12}

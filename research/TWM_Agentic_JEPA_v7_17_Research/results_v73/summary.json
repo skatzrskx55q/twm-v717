@@ -1,0 +1,684 @@
+{
+  "version": "7.3",
+  "evaluation_1": {
+    "seed": 97300,
+    "group_size": 100,
+    "episodes_per_setting": 12
+  },
+  "evaluation_2": {
+    "seed": 98421,
+    "group_size": 80,
+    "episodes_per_setting": 8
+  },
+  "models": {
+    "parent721": {
+      "evaluation_1": {
+        "correct_states": 673,
+        "total_states": 700,
+        "invalid_one_step_states": 21,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 29
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 2,
+            "total_exact_steps": 149,
+            "mean_prefix": 11.83,
+            "invalid_states": 6
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 2,
+            "total_exact_steps": 149,
+            "mean_prefix": 11.83,
+            "invalid_states": 6
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 2,
+            "total_exact_steps": 314,
+            "mean_prefix": 21.0,
+            "invalid_states": 6
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 2,
+            "total_exact_steps": 314,
+            "mean_prefix": 21.0,
+            "invalid_states": 6
+          }
+        }
+      }
+    },
+    "parent722": {
+      "evaluation_1": {
+        "correct_states": 684,
+        "total_states": 700,
+        "invalid_one_step_states": 2,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 28
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 5,
+            "total_exact_steps": 220,
+            "mean_prefix": 18.33,
+            "invalid_states": 5
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 5,
+            "total_exact_steps": 220,
+            "mean_prefix": 18.33,
+            "invalid_states": 5
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 5,
+            "total_exact_steps": 495,
+            "mean_prefix": 41.25,
+            "invalid_states": 5
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 5,
+            "total_exact_steps": 495,
+            "mean_prefix": 41.25,
+            "invalid_states": 5
+          }
+        }
+      },
+      "evaluation_2": {
+        "correct_states": 546,
+        "total_states": 560,
+        "invalid_one_step_states": 8,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 30
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "35_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "90_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          },
+          "90_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          }
+        }
+      }
+    },
+    "731": {
+      "evaluation_1": {
+        "correct_states": 686,
+        "total_states": 700,
+        "invalid_one_step_states": 2,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 28
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 242,
+            "mean_prefix": 20.17,
+            "invalid_states": 6
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 242,
+            "mean_prefix": 20.17,
+            "invalid_states": 6
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 572,
+            "mean_prefix": 47.67,
+            "invalid_states": 6
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 572,
+            "mean_prefix": 47.67,
+            "invalid_states": 6
+          }
+        }
+      },
+      "evaluation_2": {
+        "correct_states": 545,
+        "total_states": 560,
+        "invalid_one_step_states": 11,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 30
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "35_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "90_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          },
+          "90_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          }
+        }
+      },
+      "no_message_ablation": {
+        "evaluation_1": {
+          "correct_states": 685,
+          "total_states": 700,
+          "histories": {
+            "35_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 5,
+              "total_exact_steps": 238,
+              "mean_prefix": 18.33,
+              "invalid_states": 6
+            },
+            "35_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 5,
+              "total_exact_steps": 238,
+              "mean_prefix": 18.33,
+              "invalid_states": 6
+            },
+            "90_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 5,
+              "total_exact_steps": 568,
+              "mean_prefix": 41.25,
+              "invalid_states": 6
+            },
+            "90_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 5,
+              "total_exact_steps": 568,
+              "mean_prefix": 41.25,
+              "invalid_states": 6
+            }
+          }
+        },
+        "evaluation_2": {
+          "correct_states": 546,
+          "total_states": 560,
+          "histories": {
+            "35_steps_1_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 215,
+              "mean_prefix": 26.88,
+              "invalid_states": 1
+            },
+            "35_steps_2_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 215,
+              "mean_prefix": 26.88,
+              "invalid_states": 1
+            },
+            "90_steps_1_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 545,
+              "mean_prefix": 68.12,
+              "invalid_states": 1
+            },
+            "90_steps_2_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 545,
+              "mean_prefix": 68.12,
+              "invalid_states": 1
+            }
+          }
+        }
+      }
+    },
+    "732": {
+      "evaluation_1": {
+        "correct_states": 628,
+        "total_states": 700,
+        "invalid_one_step_states": 65,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 28
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 1,
+            "total_exact_steps": 118,
+            "mean_prefix": 9.83,
+            "invalid_states": 9
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 1,
+            "total_exact_steps": 118,
+            "mean_prefix": 9.83,
+            "invalid_states": 9
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 1,
+            "total_exact_steps": 173,
+            "mean_prefix": 14.42,
+            "invalid_states": 9
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 1,
+            "total_exact_steps": 173,
+            "mean_prefix": 14.42,
+            "invalid_states": 9
+          }
+        }
+      },
+      "evaluation_2": {
+        "correct_states": 497,
+        "total_states": 560,
+        "invalid_one_step_states": 61,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 30
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 2,
+            "total_exact_steps": 126,
+            "mean_prefix": 15.75,
+            "invalid_states": 6
+          },
+          "35_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 2,
+            "total_exact_steps": 126,
+            "mean_prefix": 15.75,
+            "invalid_states": 6
+          },
+          "90_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 2,
+            "total_exact_steps": 236,
+            "mean_prefix": 29.5,
+            "invalid_states": 6
+          },
+          "90_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 2,
+            "total_exact_steps": 236,
+            "mean_prefix": 29.5,
+            "invalid_states": 6
+          }
+        }
+      },
+      "no_message_ablation": {
+        "evaluation_1": {
+          "correct_states": 645,
+          "total_states": 700,
+          "histories": {
+            "35_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 6,
+              "total_exact_steps": 242,
+              "mean_prefix": 20.17,
+              "invalid_states": 6
+            },
+            "35_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 6,
+              "total_exact_steps": 242,
+              "mean_prefix": 20.17,
+              "invalid_states": 6
+            },
+            "90_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 6,
+              "total_exact_steps": 572,
+              "mean_prefix": 47.67,
+              "invalid_states": 6
+            },
+            "90_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 6,
+              "total_exact_steps": 572,
+              "mean_prefix": 47.67,
+              "invalid_states": 6
+            }
+          }
+        },
+        "evaluation_2": {
+          "correct_states": 513,
+          "total_states": 560,
+          "histories": {
+            "35_steps_1_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 215,
+              "mean_prefix": 26.88,
+              "invalid_states": 2
+            },
+            "35_steps_2_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 215,
+              "mean_prefix": 26.88,
+              "invalid_states": 2
+            },
+            "90_steps_1_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 545,
+              "mean_prefix": 68.12,
+              "invalid_states": 2
+            },
+            "90_steps_2_pairs": {
+              "episodes": 8,
+              "fully_correct": 6,
+              "total_exact_steps": 545,
+              "mean_prefix": 68.12,
+              "invalid_states": 2
+            }
+          }
+        }
+      }
+    },
+    "733": {
+      "evaluation_1": {
+        "correct_states": 687,
+        "total_states": 700,
+        "invalid_one_step_states": 4,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 29
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 242,
+            "mean_prefix": 20.17,
+            "invalid_states": 6
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 242,
+            "mean_prefix": 20.17,
+            "invalid_states": 6
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 572,
+            "mean_prefix": 47.67,
+            "invalid_states": 6
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 6,
+            "total_exact_steps": 572,
+            "mean_prefix": 47.67,
+            "invalid_states": 6
+          }
+        }
+      },
+      "evaluation_2": {
+        "correct_states": 546,
+        "total_states": 560,
+        "invalid_one_step_states": 12,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 30
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "35_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 215,
+            "mean_prefix": 26.88,
+            "invalid_states": 1
+          },
+          "90_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          },
+          "90_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 6,
+            "total_exact_steps": 545,
+            "mean_prefix": 68.12,
+            "invalid_states": 1
+          }
+        }
+      }
+    },
+    "734": {
+      "evaluation_1": {
+        "correct_states": 488,
+        "total_states": 700,
+        "invalid_one_step_states": 127,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 22
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 0,
+            "total_exact_steps": 39,
+            "mean_prefix": 3.17,
+            "invalid_states": 12
+          },
+          "35_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 0,
+            "total_exact_steps": 39,
+            "mean_prefix": 3.17,
+            "invalid_states": 12
+          },
+          "90_steps_1_pairs": {
+            "episodes": 12,
+            "fully_correct": 0,
+            "total_exact_steps": 39,
+            "mean_prefix": 3.17,
+            "invalid_states": 12
+          },
+          "90_steps_2_pairs": {
+            "episodes": 12,
+            "fully_correct": 0,
+            "total_exact_steps": 39,
+            "mean_prefix": 3.17,
+            "invalid_states": 12
+          }
+        }
+      },
+      "evaluation_2": {
+        "correct_states": 384,
+        "total_states": 560,
+        "invalid_one_step_states": 115,
+        "counterfactual": {
+          "pairs": 30,
+          "both_correct": 26
+        },
+        "renaming": {
+          "cases": 30,
+          "equivariant": 30
+        },
+        "histories": {
+          "35_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 0,
+            "total_exact_steps": 24,
+            "mean_prefix": 2.88,
+            "invalid_states": 8
+          },
+          "35_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 0,
+            "total_exact_steps": 24,
+            "mean_prefix": 2.88,
+            "invalid_states": 8
+          },
+          "90_steps_1_pairs": {
+            "episodes": 8,
+            "fully_correct": 0,
+            "total_exact_steps": 24,
+            "mean_prefix": 2.88,
+            "invalid_states": 8
+          },
+          "90_steps_2_pairs": {
+            "episodes": 8,
+            "fully_correct": 0,
+            "total_exact_steps": 24,
+            "mean_prefix": 2.88,
+            "invalid_states": 8
+          }
+        }
+      },
+      "no_message_ablation": {
+        "evaluation_1": {
+          "correct_states": 495,
+          "total_states": 700,
+          "histories": {
+            "35_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 0,
+              "total_exact_steps": 39,
+              "mean_prefix": 3.25,
+              "invalid_states": 12
+            },
+            "35_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 0,
+              "total_exact_steps": 39,
+              "mean_prefix": 3.25,
+              "invalid_states": 12
+            },
+            "90_steps_1_pairs": {
+              "episodes": 12,
+              "fully_correct": 0,
+              "total_exact_steps": 39,
+              "mean_prefix": 3.25,
+              "invalid_states": 12
+            },
+            "90_steps_2_pairs": {
+              "episodes": 12,
+              "fully_correct": 0,
+              "total_exact_steps": 39,
+              "mean_prefix": 3.25,
+              "invalid_states": 12
+            }
+          }
+        }
+      }
+    }
+  },
+  "architecture_limits": [
+    "law syntax and binary fact membership are indexed by deterministic adapter",
+    "neural message passing does not establish a persistent latent world memory",
+    "N*N dense edge scores inside the neural model, O(N^2) complexity",
+    "typed output decoder applies known amount; no neural general arithmetic",
+    "only 2 free effect roles, 2-4 Boolean conjunctions, three quantity modes",
+    "no proof of transfer to unseen operators or real-world domains"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "task": "two observable binary context factors + action, fixed 17 monotone mechanisms",
+  "seed": 380900,
+  "worlds": 65,
+  "budget": 6,
+  "n_effects": 6,
+  "noise": 0.0,
+  "remote_effects": "effect atoms attached to distal object; no across-world graph alignment benchmark",
+  "model": "v3.8 trained neural classifier, not end-to-end JEPA",
+  "baselines": {
+    "active": {
+      "world_exact": 65,
+      "effects_correct": 390,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 1.0,
+      "effect_accuracy": 1.0
+    },
+    "symbolic": {
+      "world_exact": 65,
+      "effects_correct": 390,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 1.0,
+      "effect_accuracy": 1.0
+    },
+    "random": {
+      "world_exact": 0,
+      "effects_correct": 137,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 0.0,
+      "effect_accuracy": 0.35128205128205126
+    },
+    "repeat": {
+      "world_exact": 0,
+      "effects_correct": 31,
+      "total_effects": 390,
+      "candidate_recall": 1.0,
+      "world_accuracy": 0.0,
+      "effect_accuracy": 0.07948717948717948
+    }
+  },
+  "warning": "Symbolic baseline has the same hypothesis grammar; comparisons do not establish neural advantage."
+}

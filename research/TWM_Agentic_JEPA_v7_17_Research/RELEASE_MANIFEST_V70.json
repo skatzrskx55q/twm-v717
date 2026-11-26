@@ -1,0 +1,19 @@
+{
+  "version": "v7.0 Research",
+  "status": "separate bounded relational-rule generalization experiment; v6.5 remains primary mixed state baseline",
+  "created_utc": "2026-10-24T18:34:41Z",
+  "previous_release": "TWM_Agentic_JEPA_v6_9_Research.zip",
+  "previous_files_unchanged_sha256": 1264,
+  "added_experiment_files": 26,
+  "files_in_content_manifest": 1290,
+  "limitations": [
+    "only binary relations",
+    "one structural effect address per binding",
+    "two free variables",
+    "atomic fact lookup is performed by syntax adapter",
+    "no open natural language",
+    "not numerically comparable with v6.9"
+  ],
+  "research_sources": "V70_LOCAL_DEVELOPMENT.md",
+  "metrics": "results_v70/aggregate.json"
+}

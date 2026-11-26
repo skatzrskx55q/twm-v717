@@ -1,0 +1,313 @@
+{
+  "seed": 9970000,
+  "suites": {
+    "familiar_mix": {
+      "worlds": 30,
+      "exact": 26,
+      "selection_exact": 26,
+      "invalid_numeric": 2,
+      "opposed_relations": 1,
+      "actual_joint": 23,
+      "correct_joint": 19,
+      "correct_nontrivial": 23,
+      "reference_noop": 3,
+      "correct_noop": 3,
+      "base_exact": 23,
+      "base_invalid_numeric": 5,
+      "base_opposed_relations": 1,
+      "corrected_baseline_errors": 3,
+      "new_errors": 0,
+      "retrieval_positive": 65,
+      "retrieval_reached": 65
+    },
+    "renamed_world": {
+      "worlds": 30,
+      "exact": 25,
+      "selection_exact": 25,
+      "invalid_numeric": 0,
+      "opposed_relations": 1,
+      "actual_joint": 21,
+      "correct_joint": 17,
+      "correct_nontrivial": 21,
+      "reference_noop": 4,
+      "correct_noop": 4,
+      "base_exact": 20,
+      "base_invalid_numeric": 3,
+      "base_opposed_relations": 0,
+      "corrected_baseline_errors": 5,
+      "new_errors": 0,
+      "retrieval_positive": 68,
+      "retrieval_reached": 68
+    },
+    "large_twelve_entities": {
+      "worlds": 30,
+      "exact": 26,
+      "selection_exact": 26,
+      "invalid_numeric": 1,
+      "opposed_relations": 2,
+      "actual_joint": 23,
+      "correct_joint": 20,
+      "correct_nontrivial": 22,
+      "reference_noop": 4,
+      "correct_noop": 4,
+      "base_exact": 24,
+      "base_invalid_numeric": 3,
+      "base_opposed_relations": 1,
+      "corrected_baseline_errors": 3,
+      "new_errors": 1,
+      "retrieval_positive": 67,
+      "retrieval_reached": 67
+    },
+    "five_laws_ood": {
+      "worlds": 30,
+      "exact": 25,
+      "selection_exact": 25,
+      "invalid_numeric": 1,
+      "opposed_relations": 3,
+      "actual_joint": 24,
+      "correct_joint": 19,
+      "correct_nontrivial": 24,
+      "reference_noop": 1,
+      "correct_noop": 1,
+      "base_exact": 19,
+      "base_invalid_numeric": 6,
+      "base_opposed_relations": 0,
+      "corrected_baseline_errors": 8,
+      "new_errors": 2,
+      "retrieval_positive": 80,
+      "retrieval_reached": 80
+    },
+    "amounts_5_to_8_ood": {
+      "worlds": 30,
+      "exact": 18,
+      "selection_exact": 18,
+      "invalid_numeric": 2,
+      "opposed_relations": 1,
+      "actual_joint": 20,
+      "correct_joint": 9,
+      "correct_nontrivial": 12,
+      "reference_noop": 7,
+      "correct_noop": 6,
+      "base_exact": 12,
+      "base_invalid_numeric": 3,
+      "base_opposed_relations": 1,
+      "corrected_baseline_errors": 7,
+      "new_errors": 1,
+      "retrieval_positive": 60,
+      "retrieval_reached": 60
+    },
+    "unseen_boolean_tables": {
+      "worlds": 30,
+      "exact": 27,
+      "selection_exact": 27,
+      "invalid_numeric": 0,
+      "opposed_relations": 0,
+      "actual_joint": 13,
+      "correct_joint": 10,
+      "correct_nontrivial": 19,
+      "reference_noop": 8,
+      "correct_noop": 8,
+      "base_exact": 29,
+      "base_invalid_numeric": 0,
+      "base_opposed_relations": 0,
+      "corrected_baseline_errors": 0,
+      "new_errors": 2,
+      "retrieval_positive": 40,
+      "retrieval_reached": 40
+    },
+    "simultaneous_compatible": {
+      "worlds": 30,
+      "exact": 29,
+      "selection_exact": 29,
+      "invalid_numeric": 0,
+      "opposed_relations": 0,
+      "actual_joint": 30,
+      "correct_joint": 29,
+      "correct_nontrivial": 29,
+      "reference_noop": 0,
+      "correct_noop": 0,
+      "base_exact": 26,
+      "base_invalid_numeric": 0,
+      "base_opposed_relations": 0,
+      "corrected_baseline_errors": 3,
+      "new_errors": 0,
+      "retrieval_positive": 104,
+      "retrieval_reached": 104
+    },
+    "competing_resource": {
+      "worlds": 30,
+      "exact": 17,
+      "selection_exact": 17,
+      "invalid_numeric": 8,
+      "opposed_relations": 0,
+      "actual_joint": 24,
+      "correct_joint": 14,
+      "correct_nontrivial": 17,
+      "reference_noop": 0,
+      "correct_noop": 0,
+      "base_exact": 13,
+      "base_invalid_numeric": 10,
+      "base_opposed_relations": 0,
+      "corrected_baseline_errors": 4,
+      "new_errors": 0,
+      "retrieval_positive": 67,
+      "retrieval_reached": 67
+    },
+    "opposing_relations": {
+      "worlds": 30,
+      "exact": 18,
+      "selection_exact": 18,
+      "invalid_numeric": 0,
+      "opposed_relations": 10,
+      "actual_joint": 29,
+      "correct_joint": 18,
+      "correct_nontrivial": 18,
+      "reference_noop": 0,
+      "correct_noop": 0,
+      "base_exact": 18,
+      "base_invalid_numeric": 1,
+      "base_opposed_relations": 7,
+      "corrected_baseline_errors": 1,
+      "new_errors": 1,
+      "retrieval_positive": 77,
+      "retrieval_reached": 77
+    }
+  },
+  "counterfactual": {
+    "discriminating": 40,
+    "both_exact": 14,
+    "prediction_changed": 37
+  },
+  "permutation": {
+    "total": 35,
+    "equivariant": 35
+  },
+  "autonomous": {
+    "45": {
+      "completed": 1,
+      "episodes": 6,
+      "exact_steps": 61,
+      "nontrivial_steps": 25,
+      "invalid_episodes": 5,
+      "details": [
+        {
+          "executed": 4,
+          "full": false,
+          "first_error": 4,
+          "exact_steps": 3,
+          "nontrivial_steps": 4,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 3,
+          "full": false,
+          "first_error": 3,
+          "exact_steps": 2,
+          "nontrivial_steps": 3,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 45,
+          "full": true,
+          "first_error": null,
+          "exact_steps": 45,
+          "nontrivial_steps": 6,
+          "invalid": false,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 6,
+          "full": false,
+          "first_error": 6,
+          "exact_steps": 5,
+          "nontrivial_steps": 5,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 2,
+          "full": false,
+          "first_error": 2,
+          "exact_steps": 1,
+          "nontrivial_steps": 2,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 6,
+          "full": false,
+          "first_error": 6,
+          "exact_steps": 5,
+          "nontrivial_steps": 5,
+          "invalid": true,
+          "opposed_steps": 0
+        }
+      ]
+    },
+    "90": {
+      "completed": 1,
+      "episodes": 6,
+      "exact_steps": 106,
+      "nontrivial_steps": 25,
+      "invalid_episodes": 5,
+      "details": [
+        {
+          "executed": 4,
+          "full": false,
+          "first_error": 4,
+          "exact_steps": 3,
+          "nontrivial_steps": 4,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 3,
+          "full": false,
+          "first_error": 3,
+          "exact_steps": 2,
+          "nontrivial_steps": 3,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 90,
+          "full": true,
+          "first_error": null,
+          "exact_steps": 90,
+          "nontrivial_steps": 6,
+          "invalid": false,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 6,
+          "full": false,
+          "first_error": 6,
+          "exact_steps": 5,
+          "nontrivial_steps": 5,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 2,
+          "full": false,
+          "first_error": 2,
+          "exact_steps": 1,
+          "nontrivial_steps": 2,
+          "invalid": true,
+          "opposed_steps": 0
+        },
+        {
+          "executed": 6,
+          "full": false,
+          "first_error": 6,
+          "exact_steps": 5,
+          "nontrivial_steps": 5,
+          "invalid": true,
+          "opposed_steps": 0
+        }
+      ]
+    }
+  }
+}

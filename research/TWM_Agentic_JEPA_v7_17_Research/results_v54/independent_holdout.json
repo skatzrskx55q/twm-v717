@@ -1,0 +1,172 @@
+{
+  "seed54": {
+    "repeated": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 328,
+      "fp": 0,
+      "fn": 0
+    },
+    "four": {
+      "exact": 124,
+      "total": 125,
+      "pointer_exact": 124,
+      "changed_exact": 124,
+      "changed_total": 125,
+      "tp": 424,
+      "fp": 1,
+      "fn": 0
+    },
+    "single": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 380,
+      "fp": 0,
+      "fn": 0
+    },
+    "counterfactual": {
+      "both_exact": 100,
+      "changed_predictions": 100,
+      "total": 100
+    }
+  },
+  "seed55_pretrained": {
+    "repeated": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 328,
+      "fp": 0,
+      "fn": 0
+    },
+    "four": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 424,
+      "fp": 0,
+      "fn": 0
+    },
+    "single": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 380,
+      "fp": 0,
+      "fn": 0
+    },
+    "counterfactual": {
+      "both_exact": 100,
+      "changed_predictions": 100,
+      "total": 100
+    },
+    "ablations": {
+      "none": {
+        "pointer_exact": 100,
+        "total": 100,
+        "total_selected": 278
+      },
+      "predicate": {
+        "pointer_exact": 0,
+        "total": 100,
+        "total_selected": 0
+      },
+      "argument": {
+        "pointer_exact": 0,
+        "total": 100,
+        "total_selected": 0
+      },
+      "all": {
+        "pointer_exact": 0,
+        "total": 100,
+        "total_selected": 0
+      }
+    }
+  },
+  "seed56_pretrained": {
+    "repeated": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 328,
+      "fp": 0,
+      "fn": 0
+    },
+    "four": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 424,
+      "fp": 0,
+      "fn": 0
+    },
+    "single": {
+      "exact": 125,
+      "total": 125,
+      "pointer_exact": 125,
+      "changed_exact": 125,
+      "changed_total": 125,
+      "tp": 380,
+      "fp": 0,
+      "fn": 0
+    },
+    "counterfactual": {
+      "both_exact": 100,
+      "changed_predictions": 100,
+      "total": 100
+    }
+  },
+  "seed55": {
+    "repeated": {
+      "exact": 0,
+      "total": 125,
+      "pointer_exact": 0,
+      "changed_exact": 0,
+      "changed_total": 125,
+      "tp": 328,
+      "fp": 1297,
+      "fn": 0
+    },
+    "four": {
+      "exact": 0,
+      "total": 125,
+      "pointer_exact": 0,
+      "changed_exact": 0,
+      "changed_total": 125,
+      "tp": 424,
+      "fp": 1201,
+      "fn": 0
+    },
+    "single": {
+      "exact": 0,
+      "total": 125,
+      "pointer_exact": 0,
+      "changed_exact": 0,
+      "changed_total": 125,
+      "tp": 380,
+      "fp": 1245,
+      "fn": 0
+    },
+    "counterfactual": {
+      "both_exact": 0,
+      "changed_predictions": 100,
+      "total": 100
+    }
+  }
+}

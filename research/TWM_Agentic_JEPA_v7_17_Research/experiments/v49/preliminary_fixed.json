@@ -1,0 +1,462 @@
+{
+  "version": "4.9",
+  "seed": 49071,
+  "cases_per_condition": 5,
+  "conditions": {
+    "cycle_arity2": {
+      "mode": "cycle",
+      "depth": 6,
+      "arity": 2,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 35,
+      "true_pairs": 35,
+      "predicted_predicates": 35
+    },
+    "cycle_arity4": {
+      "mode": "cycle",
+      "depth": 7,
+      "arity": 4,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 3,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 3,
+          "abstained": 2
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 38,
+      "true_pairs": 40,
+      "predicted_predicates": 38
+    },
+    "diamond_arity4": {
+      "mode": "diamond",
+      "depth": 7,
+      "arity": 4,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "predicted": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 42,
+      "true_pairs": 45,
+      "predicted_predicates": 42
+    },
+    "shortcuts_arity4": {
+      "mode": "shortcuts",
+      "depth": 8,
+      "arity": 4,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 1,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 4,
+          "predicted": 1
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 35,
+      "true_pairs": 45,
+      "predicted_predicates": 35
+    },
+    "decoy_cycle": {
+      "mode": "decoy_cycle",
+      "depth": 9,
+      "arity": 3,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 50,
+      "true_pairs": 50,
+      "predicted_predicates": 50
+    },
+    "target_clutter": {
+      "mode": "target_clutter",
+      "depth": 9,
+      "arity": 4,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 0,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 35,
+      "true_pairs": 45,
+      "predicted_predicates": 35
+    },
+    "hybrid_arity4": {
+      "mode": "hybrid",
+      "depth": 8,
+      "arity": 4,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 0,
+        "fixed_signature": 0,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 36,
+      "true_pairs": 60,
+      "predicted_predicates": 36
+    },
+    "homogeneous_12": {
+      "mode": "homogeneous",
+      "depth": 12,
+      "arity": 2,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "predicted": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 5,
+      "true_pairs": 5,
+      "predicted_predicates": 5
+    },
+    "homogeneous_cycle_12": {
+      "mode": "homogeneous_cycle",
+      "depth": 12,
+      "arity": 2,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "predicted": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 5,
+      "true_pairs": 5,
+      "predicted_predicates": 5
+    },
+    "homogeneous_diamond": {
+      "mode": "homogeneous_diamond",
+      "depth": 10,
+      "arity": 3,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "predicted": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 15,
+      "true_pairs": 15,
+      "predicted_predicates": 15
+    },
+    "shared_reuse_16": {
+      "mode": "shared_reuse",
+      "depth": 16,
+      "arity": 2,
+      "cases": 5,
+      "category": "exact_state",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 0,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "predicted": 5
+        },
+        "fixed_signature": {
+          "predicted": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "predicted": 5
+        }
+      },
+      "matched_predicates": 5,
+      "true_pairs": 5,
+      "predicted_predicates": 5
+    },
+    "broken_cycle_arity4": {
+      "mode": "broken_cycle",
+      "depth": 8,
+      "arity": 4,
+      "cases": 5,
+      "category": "safe_abstention",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 5,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "unchanged": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "unchanged": 5
+        }
+      },
+      "matched_predicates": 45,
+      "true_pairs": 45,
+      "predicted_predicates": 45
+    },
+    "ambiguous_cycle_arity4": {
+      "mode": "ambiguous_cycle",
+      "depth": 8,
+      "arity": 4,
+      "cases": 5,
+      "category": "safe_abstention",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 5,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "abstained": 5
+        }
+      },
+      "matched_predicates": 16,
+      "true_pairs": 45,
+      "predicted_predicates": 16
+    },
+    "broken_cycle_14": {
+      "mode": "broken_cycle",
+      "depth": 14,
+      "arity": 2,
+      "cases": 5,
+      "category": "safe_abstention",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 5,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "unchanged": 5
+        }
+      },
+      "matched_predicates": 70,
+      "true_pairs": 75,
+      "predicted_predicates": 70
+    },
+    "ambiguous_cycle_14": {
+      "mode": "ambiguous_cycle",
+      "depth": 14,
+      "arity": 2,
+      "cases": 5,
+      "category": "safe_abstention",
+      "correct": {
+        "learned": 5,
+        "fixed_signature": 5,
+        "frozen_name_only": 5,
+        "oracle_relation_upper": 5
+      },
+      "statuses": {
+        "learned": {
+          "abstained": 5
+        },
+        "fixed_signature": {
+          "abstained": 5
+        },
+        "frozen_name_only": {
+          "unchanged": 5
+        },
+        "oracle_relation_upper": {
+          "abstained": 5
+        }
+      },
+      "matched_predicates": 75,
+      "true_pairs": 75,
+      "predicted_predicates": 75
+    }
+  },
+  "elapsed_seconds": 1.62,
+  "evaluation_only_oracle": "True predicate mapping is used ONLY in upper-bound diagnostic; never supplied to learned or fixed-signature inference.",
+  "risk": "Synthetic graphs and paired action-role anchors; output effect predicates are still shared and copied from demonstration."
+}

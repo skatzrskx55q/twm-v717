@@ -1,0 +1,4 @@
+Status: predicted
+Predicted edits: ((Atom(pred='change_441107464', args=('query_a89d5cc1',)), 1), (Atom(pred='change_43026788', args=('query_a89d5cc1',)), -1))
+Exact test truth (evaluation ONLY): True
+The inference module did NOT import synthetic labels, rule interpreter, or target oracle.

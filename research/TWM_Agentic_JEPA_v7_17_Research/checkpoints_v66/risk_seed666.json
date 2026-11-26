@@ -1,0 +1,39 @@
+{
+  "seed": 666,
+  "model_checkpoint": "checkpoints_v65/joint_mixed_seed654.pt",
+  "train_samples": 1445,
+  "dev_samples": 255,
+  "train_error_count": 47,
+  "dev_error_count": 9,
+  "epochs": 120,
+  "selected_epoch": 120,
+  "best_dev_loss": 0.3570764660835266,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.883918,
+      "dev_loss": 0.876931
+    },
+    {
+      "epoch": 25,
+      "loss": 0.695442,
+      "dev_loss": 0.703337
+    },
+    {
+      "epoch": 50,
+      "loss": 0.553789,
+      "dev_loss": 0.595127
+    },
+    {
+      "epoch": 75,
+      "loss": 0.433676,
+      "dev_loss": 0.483355
+    },
+    {
+      "epoch": 100,
+      "loss": 0.346103,
+      "dev_loss": 0.401161
+    }
+  ],
+  "warning": "Sigmoid is an uncalibrated error-risk score, NOT a certified probability"
+}

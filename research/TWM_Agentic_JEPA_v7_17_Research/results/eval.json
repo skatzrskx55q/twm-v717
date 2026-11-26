@@ -1,0 +1,145 @@
+{
+  "one_step": [
+    {
+      "split": "train",
+      "examples": 60,
+      "valid_acc": 0.9666666666666667,
+      "exact_state_acc": 0.9666666666666667,
+      "noop_exact_state_acc": 0.55,
+      "always_reject_valid_acc": 0.55,
+      "edit_precision": 1.0,
+      "edit_recall": 0.9183673469387755,
+      "edit_f1": 0.9574468085106383,
+      "frame_errors_per_step": 0.0
+    },
+    {
+      "split": "swap",
+      "examples": 60,
+      "valid_acc": 0.9666666666666667,
+      "exact_state_acc": 0.9666666666666667,
+      "noop_exact_state_acc": 0.55,
+      "always_reject_valid_acc": 0.55,
+      "edit_precision": 1.0,
+      "edit_recall": 0.9183673469387755,
+      "edit_f1": 0.9574468085106383,
+      "frame_errors_per_step": 0.0
+    },
+    {
+      "split": "new",
+      "examples": 60,
+      "valid_acc": 0.9666666666666667,
+      "exact_state_acc": 0.9666666666666667,
+      "noop_exact_state_acc": 0.55,
+      "always_reject_valid_acc": 0.55,
+      "edit_precision": 1.0,
+      "edit_recall": 0.9183673469387755,
+      "edit_f1": 0.9574468085106383,
+      "frame_errors_per_step": 0.0
+    }
+  ],
+  "rollouts": [
+    {
+      "split": "train",
+      "rollout_length": 1,
+      "episodes": 15,
+      "exact_steps_fraction": 0.8666666666666667,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5333333333333333
+    },
+    {
+      "split": "train",
+      "rollout_length": 2,
+      "episodes": 15,
+      "exact_steps_fraction": 0.9,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5666666666666667
+    },
+    {
+      "split": "train",
+      "rollout_length": 4,
+      "episodes": 15,
+      "exact_steps_fraction": 0.7333333333333333,
+      "exact_final_state_fraction": 0.6,
+      "predicted_invalid_fraction": 0.65
+    },
+    {
+      "split": "train",
+      "rollout_length": 8,
+      "episodes": 15,
+      "exact_steps_fraction": 0.6833333333333333,
+      "exact_final_state_fraction": 0.4666666666666667,
+      "predicted_invalid_fraction": 0.575
+    },
+    {
+      "split": "swap",
+      "rollout_length": 1,
+      "episodes": 15,
+      "exact_steps_fraction": 0.8666666666666667,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5333333333333333
+    },
+    {
+      "split": "swap",
+      "rollout_length": 2,
+      "episodes": 15,
+      "exact_steps_fraction": 0.9,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5666666666666667
+    },
+    {
+      "split": "swap",
+      "rollout_length": 4,
+      "episodes": 15,
+      "exact_steps_fraction": 0.7333333333333333,
+      "exact_final_state_fraction": 0.6,
+      "predicted_invalid_fraction": 0.65
+    },
+    {
+      "split": "swap",
+      "rollout_length": 8,
+      "episodes": 15,
+      "exact_steps_fraction": 0.6833333333333333,
+      "exact_final_state_fraction": 0.4666666666666667,
+      "predicted_invalid_fraction": 0.575
+    },
+    {
+      "split": "new",
+      "rollout_length": 1,
+      "episodes": 15,
+      "exact_steps_fraction": 0.8666666666666667,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5333333333333333
+    },
+    {
+      "split": "new",
+      "rollout_length": 2,
+      "episodes": 15,
+      "exact_steps_fraction": 0.9,
+      "exact_final_state_fraction": 0.8666666666666667,
+      "predicted_invalid_fraction": 0.5666666666666667
+    },
+    {
+      "split": "new",
+      "rollout_length": 4,
+      "episodes": 15,
+      "exact_steps_fraction": 0.7333333333333333,
+      "exact_final_state_fraction": 0.6,
+      "predicted_invalid_fraction": 0.65
+    },
+    {
+      "split": "new",
+      "rollout_length": 8,
+      "episodes": 15,
+      "exact_steps_fraction": 0.6833333333333333,
+      "exact_final_state_fraction": 0.4666666666666667,
+      "predicted_invalid_fraction": 0.575
+    }
+  ],
+  "counterfactual": {
+    "oracle_fits": true,
+    "oracle_powers": false,
+    "model_fits": false,
+    "model_powers": false,
+    "passes": false
+  }
+}

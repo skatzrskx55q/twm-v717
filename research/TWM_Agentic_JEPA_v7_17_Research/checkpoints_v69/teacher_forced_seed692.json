@@ -1,0 +1,45 @@
+{
+  "seed": 692,
+  "arm": "teacher_forced",
+  "parent": "checkpoints_v65/joint_mixed_seed655.pt",
+  "horizon": 4,
+  "train_episodes": 80,
+  "epochs": 2,
+  "lr": 2.5e-05,
+  "training_seed": 690692,
+  "development_seed": 760692,
+  "reserved_audit_seed_min": 3100000,
+  "dev_initial": {
+    "full_episodes": 19,
+    "episodes": 20,
+    "exact_steps": 77,
+    "attempted_steps": 80,
+    "invalid": 0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_mean_loss": 0.3928935782983899,
+      "dev": {
+        "full_episodes": 18,
+        "episodes": 20,
+        "exact_steps": 77,
+        "attempted_steps": 79,
+        "invalid": 2
+      }
+    },
+    {
+      "epoch": 2,
+      "train_mean_loss": 0.3903538530692458,
+      "dev": {
+        "full_episodes": 15,
+        "episodes": 20,
+        "exact_steps": 68,
+        "attempted_steps": 73,
+        "invalid": 5
+      }
+    }
+  ],
+  "elapsed_seconds": 4.85,
+  "checkpoint": "checkpoints_v69/teacher_forced_seed692.pt"
+}

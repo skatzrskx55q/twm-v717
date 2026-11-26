@@ -1,0 +1,45 @@
+{
+  "description": "Out-of-catalog three-factor XOR effect; not among 17 monotone training mechanisms",
+  "rows": [
+    {
+      "mode": [
+        true,
+        false,
+        false
+      ],
+      "n": 60,
+      "neural_exact": 0,
+      "symbolic_exact": 0
+    },
+    {
+      "mode": [
+        true,
+        true,
+        false
+      ],
+      "n": 60,
+      "neural_exact": 0,
+      "symbolic_exact": 0
+    },
+    {
+      "mode": [
+        true,
+        false,
+        true
+      ],
+      "n": 60,
+      "neural_exact": 0,
+      "symbolic_exact": 0
+    },
+    {
+      "mode": [
+        true,
+        true,
+        true
+      ],
+      "n": 60,
+      "neural_exact": 60,
+      "symbolic_exact": 60
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "seed": 359017,
+  "cases_per_effect_count": 40,
+  "by_effect_count": {
+    "1": {
+      "n": 40,
+      "candidate_coverage": 40,
+      "trained_up_to_3": 40,
+      "trained_up_to_4": 40,
+      "statistical_mdl": 33
+    },
+    "2": {
+      "n": 40,
+      "candidate_coverage": 38,
+      "trained_up_to_3": 38,
+      "trained_up_to_4": 37,
+      "statistical_mdl": 29
+    },
+    "3": {
+      "n": 40,
+      "candidate_coverage": 40,
+      "trained_up_to_3": 40,
+      "trained_up_to_4": 34,
+      "statistical_mdl": 29
+    },
+    "4": {
+      "n": 40,
+      "candidate_coverage": 40,
+      "trained_up_to_3": 0,
+      "trained_up_to_4": 36,
+      "statistical_mdl": 32
+    },
+    "5": {
+      "n": 40,
+      "candidate_coverage": 35,
+      "trained_up_to_3": 0,
+      "trained_up_to_4": 35,
+      "statistical_mdl": 30
+    }
+  },
+  "note": "Two identical ranker architectures differ in training effect-count support. Test seeds are distinct from training and validation. All rankers use same candidate pool."
+}

@@ -1,0 +1,58 @@
+{
+  "seed": 720,
+  "steps": 700,
+  "worlds": 1800,
+  "train_domains": [
+    "rooms",
+    "factory",
+    "warehouse"
+  ],
+  "amounts": [
+    1,
+    2,
+    3
+  ],
+  "history": [
+    {
+      "step": 0,
+      "loss": 3.96571,
+      "exact_batch": 0.0
+    },
+    {
+      "step": 100,
+      "loss": 0.22267,
+      "exact_batch": 0.99479
+    },
+    {
+      "step": 200,
+      "loss": 0.03667,
+      "exact_batch": 0.9974
+    },
+    {
+      "step": 300,
+      "loss": 0.03433,
+      "exact_batch": 1.0
+    },
+    {
+      "step": 400,
+      "loss": 0.22904,
+      "exact_batch": 0.98438
+    },
+    {
+      "step": 500,
+      "loss": 0.11647,
+      "exact_batch": 0.99219
+    },
+    {
+      "step": 600,
+      "loss": 0.06447,
+      "exact_batch": 0.9974
+    },
+    {
+      "step": 699,
+      "loss": 0.08969,
+      "exact_batch": 0.99479
+    }
+  ],
+  "seconds": 5.72
+}

@@ -1,0 +1,3 @@
+no_graph epoch 1 val_exact 133/280 thr 0.35 flip_F1 0.6402
+no_graph epoch 2 val_exact 133/280 thr 0.35 flip_F1 0.6402
+no_graph epoch 3 val_exact 133/280 thr 0.35 flip_F1 0.6402

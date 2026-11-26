@@ -1,0 +1,139 @@
+{
+  "seed": 852,
+  "parent_path": "checkpoints_v714/checkpoint_844.pt",
+  "triples": true,
+  "mode": "first_error",
+  "steps": 70,
+  "episodes": 56,
+  "length": 38,
+  "training": {
+    "episodes": 56,
+    "first_errors": 45,
+    "anchor_states": 161,
+    "hard_states": 78,
+    "omissions": 18,
+    "extras": 41,
+    "first_steps": [
+      9,
+      13,
+      6,
+      11,
+      1,
+      37,
+      1,
+      28,
+      4,
+      3,
+      4,
+      2,
+      5,
+      10,
+      34,
+      16,
+      1,
+      20,
+      9,
+      3,
+      33,
+      16,
+      8,
+      3,
+      15,
+      9,
+      2,
+      32,
+      27,
+      7,
+      7,
+      22,
+      7,
+      10,
+      33,
+      11,
+      19,
+      17,
+      4,
+      12,
+      8,
+      9,
+      30,
+      19,
+      5
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 38
+  },
+  "validation_data": {
+    "episodes": 12,
+    "first_errors": 9,
+    "anchor_states": 33,
+    "hard_states": 15,
+    "omissions": 3,
+    "extras": 8,
+    "first_steps": [
+      14,
+      15,
+      3,
+      20,
+      10,
+      14,
+      1,
+      17,
+      4
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 32
+  },
+  "validation": [
+    {
+      "step": 0,
+      "val_hard": 4,
+      "val_hard_total": 15,
+      "val_anchor": 33,
+      "val_anchor_total": 33,
+      "loss": 1.41548
+    },
+    {
+      "step": 20,
+      "val_hard": 5,
+      "val_hard_total": 15,
+      "val_anchor": 33,
+      "val_anchor_total": 33,
+      "loss": 0.87327
+    },
+    {
+      "step": 40,
+      "val_hard": 9,
+      "val_hard_total": 15,
+      "val_anchor": 33,
+      "val_anchor_total": 33,
+      "loss": 2.25387
+    },
+    {
+      "step": 60,
+      "val_hard": 6,
+      "val_hard_total": 15,
+      "val_anchor": 30,
+      "val_anchor_total": 33,
+      "loss": 0.59915
+    },
+    {
+      "step": 69,
+      "val_hard": 5,
+      "val_hard_total": 15,
+      "val_anchor": 28,
+      "val_anchor_total": 33,
+      "loss": 0.365
+    }
+  ],
+  "best_validation_metric": 13.95,
+  "seconds": 13.99
+}

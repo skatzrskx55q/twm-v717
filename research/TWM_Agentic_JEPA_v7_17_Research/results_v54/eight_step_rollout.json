@@ -1,0 +1,218 @@
+[
+  {
+    "step": 1,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red"
+    ],
+    "selected": [],
+    "edits": [],
+    "exact": true
+  },
+  {
+    "step": 2,
+    "action": "take",
+    "args": [
+      "Anna"
+    ],
+    "selected": [
+      "red"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "available",
+          "args": [
+            "red"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "holds",
+          "args": [
+            "Anna",
+            "red"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "step": 3,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red"
+    ],
+    "selected": [
+      "north"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "locked",
+          "args": [
+            "north"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "opened",
+          "args": [
+            "north"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "step": 4,
+    "action": "transfer",
+    "args": [
+      "Anna",
+      "Ben"
+    ],
+    "selected": [
+      "red"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "holds",
+          "args": [
+            "Anna",
+            "red"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "holds",
+          "args": [
+            "Ben",
+            "red"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "step": 5,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red"
+    ],
+    "selected": [],
+    "edits": [],
+    "exact": true
+  },
+  {
+    "step": 6,
+    "action": "unlock",
+    "args": [
+      "Ben",
+      "red"
+    ],
+    "selected": [
+      "west"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "locked",
+          "args": [
+            "west"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "opened",
+          "args": [
+            "west"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "step": 7,
+    "action": "take",
+    "args": [
+      "Ben"
+    ],
+    "selected": [
+      "blue"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "available",
+          "args": [
+            "blue"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "holds",
+          "args": [
+            "Ben",
+            "blue"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  },
+  {
+    "step": 8,
+    "action": "unlock",
+    "args": [
+      "Ben",
+      "blue"
+    ],
+    "selected": [
+      "east"
+    ],
+    "edits": [
+      [
+        "remove",
+        {
+          "pred": "locked",
+          "args": [
+            "east"
+          ]
+        }
+      ],
+      [
+        "add",
+        {
+          "pred": "opened",
+          "args": [
+            "east"
+          ]
+        }
+      ]
+    ],
+    "exact": true
+  }
+]

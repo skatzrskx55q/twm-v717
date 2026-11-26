@@ -1,0 +1,473 @@
+{
+  "release": "7.13",
+  "research_status": "no robust OOD schedule transfer improvement",
+  "hypothesis": "graph-structured learned interactions among proposed laws",
+  "datasets": "synthetic multi-effect worlds; known grammar, four candidate laws per action",
+  "architecture": "frozen v7.11 base energy + trainable law node embeddings, ordered pair messages, selected/omitted set readout",
+  "reference_only_training_evaluation": true,
+  "inference_clipping": false,
+  "models": [
+    {
+      "seed": 831,
+      "graph": true,
+      "parent_checkpoint": "checkpoints_v711/checkpoint_811.pt",
+      "training_examples": 396,
+      "train_steps": 200
+    },
+    {
+      "seed": 832,
+      "graph": true,
+      "parent_checkpoint": "checkpoints_v711/checkpoint_812.pt",
+      "training_examples": 396,
+      "train_steps": 200
+    },
+    {
+      "seed": 833,
+      "graph": false,
+      "parent_checkpoint": "checkpoints_v711/checkpoint_811.pt",
+      "training_examples": 393,
+      "train_steps": 200
+    }
+  ],
+  "audits": [
+    {
+      "id": "audit_831_A",
+      "static_exact": 275,
+      "static_parent_exact": 281,
+      "static_total": 288,
+      "rollouts": {
+        "standard_45": {
+          "model_full": 6,
+          "parent_full": 6,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "standard_90": {
+          "model_full": 6,
+          "parent_full": 6,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "scrambled_ood_45": {
+          "model_full": 2,
+          "parent_full": 2,
+          "episodes": 6,
+          "reference_change_density": 0.9926,
+          "first_errors": [
+            null,
+            null,
+            31,
+            5,
+            22,
+            45
+          ]
+        },
+        "scrambled_ood_90": {
+          "model_full": 1,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.9778,
+          "first_errors": [
+            null,
+            64,
+            31,
+            5,
+            22,
+            45
+          ]
+        },
+        "blockmix_45": {
+          "model_full": 1,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.6444,
+          "first_errors": [
+            16,
+            16,
+            31,
+            8,
+            null,
+            6
+          ]
+        },
+        "blockmix_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.6278,
+          "first_errors": [
+            16,
+            16,
+            31,
+            8,
+            53,
+            6
+          ]
+        },
+        "alternate_45": {
+          "model_full": 5,
+          "parent_full": 5,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            3,
+            null,
+            null
+          ]
+        },
+        "alternate_90": {
+          "model_full": 5,
+          "parent_full": 5,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            3,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "audit_831_B",
+      "static_exact": 260,
+      "static_parent_exact": 267,
+      "static_total": 288,
+      "rollouts": {
+        "standard_90": {
+          "model_full": 4,
+          "parent_full": 4,
+          "episodes": 4,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "scrambled_ood_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 4,
+          "reference_change_density": 0.9889,
+          "first_errors": [
+            29,
+            40,
+            41,
+            62
+          ]
+        },
+        "blockmix_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 4,
+          "reference_change_density": 0.6333,
+          "first_errors": [
+            21,
+            11,
+            26,
+            16
+          ]
+        },
+        "alternate_90": {
+          "model_full": 4,
+          "parent_full": 4,
+          "episodes": 4,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "audit_832_A",
+      "static_exact": 257,
+      "static_parent_exact": 256,
+      "static_total": 288,
+      "rollouts": {
+        "standard_45": {
+          "model_full": 6,
+          "parent_full": 6,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "standard_90": {
+          "model_full": 6,
+          "parent_full": 6,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "scrambled_ood_45": {
+          "model_full": 1,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.9926,
+          "first_errors": [
+            29,
+            null,
+            31,
+            4,
+            8,
+            45
+          ]
+        },
+        "scrambled_ood_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.9778,
+          "first_errors": [
+            29,
+            46,
+            31,
+            4,
+            8,
+            45
+          ]
+        },
+        "blockmix_45": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.6444,
+          "first_errors": [
+            5,
+            16,
+            26,
+            11,
+            14,
+            6
+          ]
+        },
+        "blockmix_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 6,
+          "reference_change_density": 0.6278,
+          "first_errors": [
+            5,
+            16,
+            26,
+            11,
+            14,
+            6
+          ]
+        },
+        "alternate_45": {
+          "model_full": 5,
+          "parent_full": 5,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            27,
+            null,
+            null
+          ]
+        },
+        "alternate_90": {
+          "model_full": 5,
+          "parent_full": 5,
+          "episodes": 6,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            27,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    {
+      "id": "audit_833_A",
+      "static_exact": 276,
+      "static_parent_exact": 281,
+      "static_total": 288,
+      "rollouts": {
+        "standard_90": {
+          "model_full": 4,
+          "parent_full": 4,
+          "episodes": 4,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "scrambled_ood_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 4,
+          "reference_change_density": 0.975,
+          "first_errors": [
+            67,
+            63,
+            5,
+            22
+          ]
+        },
+        "blockmix_90": {
+          "model_full": 0,
+          "parent_full": 0,
+          "episodes": 4,
+          "reference_change_density": 0.6472,
+          "first_errors": [
+            13,
+            14,
+            11,
+            38
+          ]
+        },
+        "alternate_90": {
+          "model_full": 3,
+          "parent_full": 3,
+          "episodes": 4,
+          "reference_change_density": 1.0,
+          "first_errors": [
+            null,
+            null,
+            3,
+            null
+          ]
+        }
+      }
+    }
+  ],
+  "matched_v712_checkpoint_821": {
+    "checkpoint": "checkpoints_v712/checkpoint_821.pt",
+    "seed": 2250000,
+    "amounts": [
+      1,
+      2
+    ],
+    "episodes_per_amount": 3,
+    "length": 90,
+    "results": {
+      "standard": {
+        "completed": 6,
+        "episodes": 6,
+        "teacher_changes": 540,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "scrambled_ood": {
+        "completed": 1,
+        "episodes": 6,
+        "teacher_changes": 528,
+        "first_errors": [
+          null,
+          64,
+          90,
+          5,
+          19,
+          11
+        ]
+      },
+      "blockmix": {
+        "completed": 0,
+        "episodes": 6,
+        "teacher_changes": 339,
+        "first_errors": [
+          21,
+          16,
+          28,
+          8,
+          46,
+          6
+        ]
+      },
+      "alternate": {
+        "completed": 5,
+        "episodes": 6,
+        "teacher_changes": 540,
+        "first_errors": [
+          null,
+          null,
+          null,
+          3,
+          null,
+          null
+        ]
+      }
+    }
+  },
+  "tests": {
+    "passed": 1265,
+    "expected_xfail": 1,
+    "groups": {
+      "early": 526,
+      "v5": 318,
+      "v57": 118,
+      "recent_including_v713": 303
+    }
+  },
+  "permutation_test": {
+    "checkpoint": 831,
+    "same_full_predictions": 60,
+    "worlds": 60
+  },
+  "limitations": [
+    "typed effect serializer still applies law-declared resource changes",
+    "not arbitrary world laws or free-text parser",
+    "enumeration 2^n for n<=8",
+    "pair descriptors inherited from frozen previous branch",
+    "no robust 90-step shuffled/bloc schedule improvement",
+    "no independent proof of causal benefit from graph messages"
+  ]
+}

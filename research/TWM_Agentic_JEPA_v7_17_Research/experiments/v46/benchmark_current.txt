@@ -1,0 +1,9 @@
+depth2                   8/8   baseline=8
+depth4                   8/8   baseline=8
+depth6_ood               8/8   baseline=8
+arity4_ood               8/8   baseline=8
+near_match_decoy         8/8   baseline=8
+depth7_arity4_ood        8/8   baseline=8
+broken                   8/8   baseline=None
+mismatched               8/8   baseline=None
+ambiguous                8/8   baseline=None

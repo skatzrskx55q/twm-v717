@@ -1,0 +1,313 @@
+{
+  "version": "v6.2 Research",
+  "status": "experimental, standalone quantitative model; NOT integrated with v6.0 relational model",
+  "protocol": "matched_v61_heldouts",
+  "dataset_summary": {
+    "in_grammar": {
+      "exact": 898,
+      "total": 900,
+      "changed_exact": 471,
+      "changed_total": 471,
+      "invalid": 2
+    },
+    "larger_worlds": {
+      "exact": 893,
+      "total": 900,
+      "changed_exact": 420,
+      "changed_total": 423,
+      "invalid": 4
+    },
+    "very_large_worlds": {
+      "exact": 439,
+      "total": 450,
+      "changed_exact": 248,
+      "changed_total": 249,
+      "invalid": 10
+    },
+    "untrained_amount_6": {
+      "exact": 446,
+      "total": 450,
+      "changed_exact": 238,
+      "changed_total": 240,
+      "invalid": 2
+    }
+  },
+  "counterfactual_both_exact": 436,
+  "counterfactual_total": 450,
+  "permutation_equivariant": 300,
+  "permutation_total": 300,
+  "rollouts": {
+    "scalar_seed81": [
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 36,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": 37,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 36,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": 37,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 36,
+        "exact_steps": 35,
+        "teacher_changed_steps_observed": 28,
+        "first_error_step": 36,
+        "invalid_forecasts": 1,
+        "halted_at_step": 36
+      }
+    ],
+    "scalar_seed82": [
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 60,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": null,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 36,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": 37,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 36,
+        "exact_steps": 35,
+        "teacher_changed_steps_observed": 28,
+        "first_error_step": 36,
+        "invalid_forecasts": 1,
+        "halted_at_step": 36
+      }
+    ],
+    "scalar_seed83": [
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 36,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": 37,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 60,
+        "exact_steps": 36,
+        "teacher_changed_steps_observed": 48,
+        "first_error_step": 37,
+        "invalid_forecasts": 0,
+        "halted_at_step": null
+      },
+      {
+        "length_requested": 60,
+        "steps_run": 11,
+        "exact_steps": 10,
+        "teacher_changed_steps_observed": 8,
+        "first_error_step": 11,
+        "invalid_forecasts": 1,
+        "halted_at_step": 11
+      }
+    ]
+  },
+  "rollout_full_successes": 1,
+  "rollout_total": 9,
+  "curriculum_ablation": {
+    "original": {
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 299,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 142,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 297,
+          "changed": 141,
+          "changed_exact": 140,
+          "refused": 159,
+          "refused_exact": 157,
+          "invalid_forecasts": 2,
+          "false_changes": 2
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 146,
+          "changed": 83,
+          "changed_exact": 83,
+          "refused": 67,
+          "refused_exact": 63,
+          "invalid_forecasts": 4,
+          "false_changes": 4
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 149,
+          "changed": 80,
+          "changed_exact": 80,
+          "refused": 70,
+          "refused_exact": 69,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 147
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 36,
+          "exact_steps": 35,
+          "teacher_changed_steps_observed": 28,
+          "first_error_step": 36,
+          "invalid_forecasts": 1,
+          "halted_at_step": 36
+        }
+      ]
+    },
+    "boundary_student_replay": {
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 298,
+          "changed": 157,
+          "changed_exact": 156,
+          "refused": 143,
+          "refused_exact": 142,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 296,
+          "changed": 141,
+          "changed_exact": 139,
+          "refused": 159,
+          "refused_exact": 157,
+          "invalid_forecasts": 2,
+          "false_changes": 2
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 146,
+          "changed": 83,
+          "changed_exact": 82,
+          "refused": 67,
+          "refused_exact": 64,
+          "invalid_forecasts": 3,
+          "false_changes": 3
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 147,
+          "changed": 80,
+          "changed_exact": 77,
+          "refused": 70,
+          "refused_exact": 70,
+          "invalid_forecasts": 0,
+          "false_changes": 0
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 147
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 36,
+          "exact_steps": 35,
+          "teacher_changed_steps_observed": 28,
+          "first_error_step": 36,
+          "invalid_forecasts": 1,
+          "halted_at_step": 36
+        }
+      ]
+    }
+  },
+  "training_provenance": {
+    "81": "complete 34k/18 epochs, best checkpoint epoch9",
+    "82": "interrupted near last epoch, retained best-validation checkpoint from epoch14; train log partial",
+    "83": "complete 16k/15 epochs, best checkpoint epoch13"
+  },
+  "regression": {
+    "historical_passed_reexecuted": 891,
+    "historical_xfailed": 1,
+    "v57_smoke_passed": 7,
+    "v57_full_remaining_not_completed": 111,
+    "new_v62_tests_passed": 7,
+    "total_passed_reexecuted": 905,
+    "historical_passed_from_original_v61": 1009
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5"
+  }
+}

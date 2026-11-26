@@ -1,0 +1,8 @@
+2 False {'exact': 0, 'picked_truth_endpoint': 0, 'tie_at_1e_5': 40, 'uncertain_margin_under_0_1': 40, 'valid': 40} mean_margin 0.0
+2 True {'exact': 40, 'picked_truth_endpoint': 40, 'tie_at_1e_5': 0, 'uncertain_margin_under_0_1': 0, 'valid': 40} mean_margin 5.8359
+4 False {'exact': 0, 'picked_truth_endpoint': 0, 'tie_at_1e_5': 40, 'uncertain_margin_under_0_1': 40, 'valid': 40} mean_margin 0.0
+4 True {'exact': 40, 'picked_truth_endpoint': 40, 'tie_at_1e_5': 0, 'uncertain_margin_under_0_1': 0, 'valid': 40} mean_margin 10.9065
+6 False {'exact': 0, 'picked_truth_endpoint': 0, 'tie_at_1e_5': 40, 'uncertain_margin_under_0_1': 40, 'valid': 40} mean_margin 0.0
+6 True {'exact': 40, 'picked_truth_endpoint': 40, 'tie_at_1e_5': 0, 'uncertain_margin_under_0_1': 0, 'valid': 40} mean_margin 10.9065
+8 False {'exact': 0, 'picked_truth_endpoint': 0, 'tie_at_1e_5': 40, 'uncertain_margin_under_0_1': 40, 'valid': 40} mean_margin 0.0
+8 True {'exact': 40, 'picked_truth_endpoint': 40, 'tie_at_1e_5': 0, 'uncertain_margin_under_0_1': 0, 'valid': 40} mean_margin 10.9065

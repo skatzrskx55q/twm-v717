@@ -1,0 +1,9 @@
+{
+  "test_groups": [
+    {"command": "pytest -q tests/test_v7*.py", "passed": 224, "expected_xfail": 0},
+    {"command": "pytest -q tests/test_v57.py", "passed": 118, "expected_xfail": 0},
+    {"command": "pytest -q tests/test_*.py excluding v7* and v57", "passed": 956, "expected_xfail": 1}
+  ],
+  "totals": {"passed": 1298, "expected_xfail": 1},
+  "historical_original_agentic_jepa_tests_included": false
+}

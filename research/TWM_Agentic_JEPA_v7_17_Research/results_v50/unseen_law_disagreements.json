@@ -1,0 +1,154 @@
+{
+  "set": {
+    "worlds": 250,
+    "genuinely_new_law_cases": 89,
+    "jepa": {
+      "all_worlds": {
+        "exact": 161,
+        "worlds": 250,
+        "exact_rate": 0.644,
+        "flip_precision": 0.6229,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7676
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 89,
+        "exact_rate": 0.0,
+        "flip_precision": 0.4437,
+        "flip_recall": 1.0,
+        "flip_f1": 0.6146
+      }
+    },
+    "no_jepa": {
+      "all_worlds": {
+        "exact": 160,
+        "worlds": 250,
+        "exact_rate": 0.64,
+        "flip_precision": 0.617,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7632
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 89,
+        "exact_rate": 0.0,
+        "flip_precision": 0.4406,
+        "flip_recall": 1.0,
+        "flip_f1": 0.6117
+      }
+    },
+    "jepa_seed17": {
+      "all_worlds": {
+        "exact": 161,
+        "worlds": 250,
+        "exact_rate": 0.644,
+        "flip_precision": 0.6229,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7676
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 89,
+        "exact_rate": 0.0,
+        "flip_precision": 0.4437,
+        "flip_recall": 1.0,
+        "flip_f1": 0.6146
+      }
+    },
+    "no_jepa_seed17": {
+      "all_worlds": {
+        "exact": 162,
+        "worlds": 250,
+        "exact_rate": 0.648,
+        "flip_precision": 0.625,
+        "flip_recall": 0.9962,
+        "flip_f1": 0.7681
+      },
+      "only_genuine_contradictions": {
+        "exact": 1,
+        "worlds": 89,
+        "exact_rate": 0.011235955056179775,
+        "flip_precision": 0.4448,
+        "flip_recall": 0.9921,
+        "flip_f1": 0.6143
+      }
+    }
+  },
+  "parity": {
+    "worlds": 250,
+    "genuinely_new_law_cases": 30,
+    "jepa": {
+      "all_worlds": {
+        "exact": 220,
+        "worlds": 250,
+        "exact_rate": 0.88,
+        "flip_precision": 0.9012,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9481
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 30,
+        "exact_rate": 0.0,
+        "flip_precision": 0.633,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7753
+      }
+    },
+    "no_jepa": {
+      "all_worlds": {
+        "exact": 217,
+        "worlds": 250,
+        "exact_rate": 0.868,
+        "flip_precision": 0.8924,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9432
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 30,
+        "exact_rate": 0.0,
+        "flip_precision": 0.6273,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7709
+      }
+    },
+    "jepa_seed17": {
+      "all_worlds": {
+        "exact": 219,
+        "worlds": 250,
+        "exact_rate": 0.876,
+        "flip_precision": 0.899,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9468
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 30,
+        "exact_rate": 0.0,
+        "flip_precision": 0.633,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7753
+      }
+    },
+    "no_jepa_seed17": {
+      "all_worlds": {
+        "exact": 220,
+        "worlds": 250,
+        "exact_rate": 0.88,
+        "flip_precision": 0.9012,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9481
+      },
+      "only_genuine_contradictions": {
+        "exact": 0,
+        "worlds": 30,
+        "exact_rate": 0.0,
+        "flip_precision": 0.633,
+        "flip_recall": 1.0,
+        "flip_f1": 0.7753
+      }
+    }
+  }
+}

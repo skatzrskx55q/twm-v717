@@ -1,0 +1,112 @@
+{
+  "seed": 45991,
+  "training_meta_law_orders": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "abstentions_not_counted_as_correct": true,
+  "v44_only_on_first_n_worlds_per_category": 4,
+  "categories": {
+    "parity3_seen": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 320,
+      "symbolic_correct": 320,
+      "meta_accepted": 320,
+      "meta_correct_accepted": 320,
+      "avg_support_fit": 1.0,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 32
+    },
+    "parity5_heldout": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 320,
+      "symbolic_correct": 320,
+      "meta_accepted": 320,
+      "meta_correct_accepted": 320,
+      "avg_support_fit": 1.0,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 16
+    },
+    "parity6_heldout": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 320,
+      "symbolic_correct": 320,
+      "meta_accepted": 320,
+      "meta_correct_accepted": 320,
+      "avg_support_fit": 1.0,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 15
+    },
+    "parity7_nine_factors": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 320,
+      "symbolic_correct": 320,
+      "meta_accepted": 320,
+      "meta_correct_accepted": 320,
+      "avg_support_fit": 1.0,
+      "v44_sample_worlds": 0,
+      "v44_correct_sample": 0
+    },
+    "majority5_ood": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 210,
+      "symbolic_correct": 210,
+      "meta_accepted": 0,
+      "meta_correct_accepted": 0,
+      "avg_support_fit": 0.7977,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 24
+    },
+    "and5_ood": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 305,
+      "symbolic_correct": 305,
+      "meta_accepted": 320,
+      "meta_correct_accepted": 305,
+      "avg_support_fit": 0.9656,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 31
+    },
+    "parity6_noisy_10pct": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 314,
+      "symbolic_correct": 320,
+      "meta_accepted": 136,
+      "meta_correct_accepted": 136,
+      "avg_support_fit": 0.9031,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 16
+    },
+    "parity6_few_samples": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 152,
+      "symbolic_correct": 163,
+      "meta_accepted": 151,
+      "meta_correct_accepted": 113,
+      "avg_support_fit": 1.0,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 12
+    },
+    "random_boolean_ood": {
+      "worlds": 40,
+      "queries": 320,
+      "meta_correct": 161,
+      "symbolic_correct": 161,
+      "meta_accepted": 0,
+      "meta_correct_accepted": 0,
+      "avg_support_fit": 0.7648,
+      "v44_sample_worlds": 4,
+      "v44_correct_sample": 20
+    }
+  }
+}

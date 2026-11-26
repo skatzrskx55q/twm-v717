@@ -1,0 +1,9 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_v45.py::test_shapes_and_probability
+  /mnt/data/TWM_Agentic_JEPA_v4_5_Local/tests/test_v45.py:24: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+  Consider using tensor.detach() first. (Triggered internally at /pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:836.)
+    assert np.isclose(float(weight.sum()),1)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 1 warning in 22.09s

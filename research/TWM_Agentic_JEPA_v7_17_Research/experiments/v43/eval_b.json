@@ -1,0 +1,202 @@
+[
+  {
+    "family": "xor3",
+    "seed": 43777,
+    "worlds": 60,
+    "falsifiable_at_start": 60,
+    "conditions": 5,
+    "initial_observations": 10,
+    "reserved_heldout_per_world": 5,
+    "max_experiments": 3,
+    "strategies": {
+      "active": {
+        "detected_worlds": 59,
+        "probes": 180,
+        "errors_seen": 133,
+        "first_probe_detected": 50,
+        "heldout_errors_before": 184,
+        "heldout_errors_after": 190,
+        "heldout_n": 300
+      },
+      "random": {
+        "detected_worlds": 58,
+        "probes": 180,
+        "errors_seen": 120,
+        "first_probe_detected": 42,
+        "heldout_errors_before": 184,
+        "heldout_errors_after": 182,
+        "heldout_n": 300
+      },
+      "uncertainty": {
+        "detected_worlds": 52,
+        "probes": 180,
+        "errors_seen": 89,
+        "first_probe_detected": 33,
+        "heldout_errors_before": 184,
+        "heldout_errors_after": 183,
+        "heldout_n": 300
+      }
+    },
+    "metric": "counterexample discovery plus neural forecast errors on untouched, NEVER probed heldout combinations; not recovery of the complete law"
+  },
+  {
+    "family": "xor4",
+    "seed": 44777,
+    "worlds": 60,
+    "falsifiable_at_start": 60,
+    "conditions": 5,
+    "initial_observations": 10,
+    "reserved_heldout_per_world": 5,
+    "max_experiments": 3,
+    "strategies": {
+      "active": {
+        "detected_worlds": 57,
+        "probes": 180,
+        "errors_seen": 93,
+        "first_probe_detected": 28,
+        "heldout_errors_before": 211,
+        "heldout_errors_after": 217,
+        "heldout_n": 300
+      },
+      "random": {
+        "detected_worlds": 59,
+        "probes": 180,
+        "errors_seen": 131,
+        "first_probe_detected": 43,
+        "heldout_errors_before": 211,
+        "heldout_errors_after": 226,
+        "heldout_n": 300
+      },
+      "uncertainty": {
+        "detected_worlds": 53,
+        "probes": 180,
+        "errors_seen": 89,
+        "first_probe_detected": 34,
+        "heldout_errors_before": 211,
+        "heldout_errors_after": 209,
+        "heldout_n": 300
+      }
+    },
+    "metric": "counterexample discovery plus neural forecast errors on untouched, NEVER probed heldout combinations; not recovery of the complete law"
+  },
+  {
+    "family": "majority3",
+    "seed": 45777,
+    "worlds": 60,
+    "falsifiable_at_start": 60,
+    "conditions": 5,
+    "initial_observations": 10,
+    "reserved_heldout_per_world": 5,
+    "max_experiments": 3,
+    "strategies": {
+      "active": {
+        "detected_worlds": 56,
+        "probes": 180,
+        "errors_seen": 103,
+        "first_probe_detected": 41,
+        "heldout_errors_before": 90,
+        "heldout_errors_after": 60,
+        "heldout_n": 300
+      },
+      "random": {
+        "detected_worlds": 41,
+        "probes": 180,
+        "errors_seen": 53,
+        "first_probe_detected": 19,
+        "heldout_errors_before": 90,
+        "heldout_errors_after": 84,
+        "heldout_n": 300
+      },
+      "uncertainty": {
+        "detected_worlds": 50,
+        "probes": 180,
+        "errors_seen": 94,
+        "first_probe_detected": 33,
+        "heldout_errors_before": 90,
+        "heldout_errors_after": 95,
+        "heldout_n": 300
+      }
+    },
+    "metric": "counterexample discovery plus neural forecast errors on untouched, NEVER probed heldout combinations; not recovery of the complete law"
+  },
+  {
+    "family": "majority4",
+    "seed": 46777,
+    "worlds": 60,
+    "falsifiable_at_start": 60,
+    "conditions": 5,
+    "initial_observations": 10,
+    "reserved_heldout_per_world": 5,
+    "max_experiments": 3,
+    "strategies": {
+      "active": {
+        "detected_worlds": 51,
+        "probes": 180,
+        "errors_seen": 76,
+        "first_probe_detected": 25,
+        "heldout_errors_before": 86,
+        "heldout_errors_after": 91,
+        "heldout_n": 300
+      },
+      "random": {
+        "detected_worlds": 43,
+        "probes": 180,
+        "errors_seen": 57,
+        "first_probe_detected": 12,
+        "heldout_errors_before": 86,
+        "heldout_errors_after": 89,
+        "heldout_n": 300
+      },
+      "uncertainty": {
+        "detected_worlds": 51,
+        "probes": 180,
+        "errors_seen": 81,
+        "first_probe_detected": 26,
+        "heldout_errors_before": 86,
+        "heldout_errors_after": 94,
+        "heldout_n": 300
+      }
+    },
+    "metric": "counterexample discovery plus neural forecast errors on untouched, NEVER probed heldout combinations; not recovery of the complete law"
+  },
+  {
+    "family": "conjunction",
+    "seed": 47777,
+    "worlds": 60,
+    "falsifiable_at_start": 56,
+    "conditions": 5,
+    "initial_observations": 10,
+    "reserved_heldout_per_world": 5,
+    "max_experiments": 3,
+    "strategies": {
+      "active": {
+        "detected_worlds": 21,
+        "probes": 180,
+        "errors_seen": 22,
+        "first_probe_detected": 12,
+        "heldout_errors_before": 34,
+        "heldout_errors_after": 34,
+        "heldout_n": 300
+      },
+      "random": {
+        "detected_worlds": 19,
+        "probes": 180,
+        "errors_seen": 19,
+        "first_probe_detected": 7,
+        "heldout_errors_before": 34,
+        "heldout_errors_after": 39,
+        "heldout_n": 300
+      },
+      "uncertainty": {
+        "detected_worlds": 42,
+        "probes": 180,
+        "errors_seen": 67,
+        "first_probe_detected": 27,
+        "heldout_errors_before": 34,
+        "heldout_errors_after": 15,
+        "heldout_n": 300
+      }
+    },
+    "metric": "counterexample discovery plus neural forecast errors on untouched, NEVER probed heldout combinations; not recovery of the complete law"
+  }
+]

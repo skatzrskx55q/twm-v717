@@ -1,0 +1,104 @@
+{
+  "gated": true,
+  "seed": 73,
+  "training_worlds": 18000,
+  "training_slots": 116598,
+  "epochs": 12,
+  "validation_worlds": 1300,
+  "validation_seed": 99001,
+  "elapsed_s": 5.16,
+  "best_validation_combined_score": 0.9916893541812897,
+  "last": {
+    "epoch": 12,
+    "train_loss": 0.077607,
+    "val_slot_accuracy": 0.994128,
+    "val_edit_accuracy": 0.986607,
+    "val_false_edits": 38
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.386351,
+      "val_slot_accuracy": 0.894774,
+      "val_edit_accuracy": 0.0,
+      "val_false_edits": 0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.401607,
+      "val_slot_accuracy": 0.899472,
+      "val_edit_accuracy": 0.206473,
+      "val_false_edits": 145
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.980581,
+      "val_slot_accuracy": 0.937287,
+      "val_edit_accuracy": 0.539062,
+      "val_false_edits": 121
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.633654,
+      "val_slot_accuracy": 0.984263,
+      "val_edit_accuracy": 0.924107,
+      "val_false_edits": 66
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.379836,
+      "val_slot_accuracy": 0.9899,
+      "val_edit_accuracy": 0.972098,
+      "val_false_edits": 61
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.243843,
+      "val_slot_accuracy": 0.992249,
+      "val_edit_accuracy": 0.986607,
+      "val_false_edits": 54
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.168099,
+      "val_slot_accuracy": 0.992484,
+      "val_edit_accuracy": 0.981027,
+      "val_false_edits": 47
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.128309,
+      "val_slot_accuracy": 0.992601,
+      "val_edit_accuracy": 0.983259,
+      "val_false_edits": 48
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.103615,
+      "val_slot_accuracy": 0.993189,
+      "val_edit_accuracy": 0.983259,
+      "val_false_edits": 43
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.090222,
+      "val_slot_accuracy": 0.993776,
+      "val_edit_accuracy": 0.982143,
+      "val_false_edits": 37
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.083843,
+      "val_slot_accuracy": 0.993423,
+      "val_edit_accuracy": 0.989955,
+      "val_false_edits": 47
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.077607,
+      "val_slot_accuracy": 0.994128,
+      "val_edit_accuracy": 0.986607,
+      "val_false_edits": 38
+    }
+  ]
+}

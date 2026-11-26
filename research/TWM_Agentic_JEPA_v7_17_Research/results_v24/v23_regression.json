@@ -1,0 +1,22 @@
+{
+  "direct_valid": {
+    "v23": 100,
+    "v24": 100
+  },
+  "direct_invalid": {
+    "v23": 100,
+    "v24": 100
+  },
+  "one_hop_forward": {
+    "v23": 100,
+    "v24": 100
+  },
+  "one_hop_reverse": {
+    "v23": 100,
+    "v24": 100
+  },
+  "two_hop_untrained_v23": {
+    "v23": 0,
+    "v24": 100
+  }
+}

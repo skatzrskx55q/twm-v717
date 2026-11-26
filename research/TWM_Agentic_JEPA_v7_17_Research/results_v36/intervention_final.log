@@ -1,0 +1,21 @@
+{
+  "n": 150,
+  "seed": 368001,
+  "true_effect_count": 6,
+  "initial_successes": 4,
+  "extended_successes": 12,
+  "results": {
+    "initial": {
+      "exact_effects_neural": 85,
+      "exact_rule_neural": 77,
+      "exact_effects_simple_baseline": 85,
+      "witnessed_true_effects": 150
+    },
+    "extended": {
+      "exact_effects_neural": 138,
+      "exact_rule_neural": 138,
+      "exact_effects_simple_baseline": 138,
+      "witnessed_true_effects": 150
+    }
+  }
+}

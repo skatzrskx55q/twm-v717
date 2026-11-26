@@ -1,0 +1,9 @@
+{
+  "n": 120,
+  "seed": 40277,
+  "noise_rate": 0.05,
+  "v40_exact": 99,
+  "empirical_exact": 99,
+  "v40_abstentions": 0,
+  "corrupt_measurements": 152
+}

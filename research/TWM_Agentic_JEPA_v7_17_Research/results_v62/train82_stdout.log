@@ -1,0 +1,17 @@
+82 {'epoch': 1, 'train_loss': 0.67683, 'val_slot_exact': 0.964651, 'val_edit_exact': 0.203455, 'val_gate': 0.947934, 'val_mae': 0.05619, 'false_edits': 65}
+82 {'epoch': 2, 'train_loss': 0.19765, 'val_slot_exact': 0.977686, 'val_edit_exact': 0.49904, 'val_gate': 0.976287, 'val_mae': 0.028942, 'false_edits': 42}
+82 {'epoch': 3, 'train_loss': 0.09314, 'val_slot_exact': 0.996907, 'val_edit_exact': 0.975048, 'val_gate': 0.979822, 'val_mae': 0.008322, 'false_edits': 29}
+82 {'epoch': 4, 'train_loss': 0.06008, 'val_slot_exact': 0.997717, 'val_edit_exact': 0.990403, 'val_gate': 0.984756, 'val_mae': 0.005891, 'false_edits': 26}
+82 {'epoch': 5, 'train_loss': 0.04968, 'val_slot_exact': 0.997791, 'val_edit_exact': 0.996161, 'val_gate': 0.986155, 'val_mae': 0.006186, 'false_edits': 28}
+82 {'epoch': 6, 'train_loss': 0.04447, 'val_slot_exact': 0.998159, 'val_edit_exact': 0.990403, 'val_gate': 0.986671, 'val_mae': 0.005008, 'false_edits': 20}
+82 {'epoch': 7, 'train_loss': 0.03956, 'val_slot_exact': 0.998233, 'val_edit_exact': 0.990403, 'val_gate': 0.988659, 'val_mae': 0.004566, 'false_edits': 19}
+82 {'epoch': 8, 'train_loss': 0.03571, 'val_slot_exact': 0.998822, 'val_edit_exact': 0.992322, 'val_gate': 0.99374, 'val_mae': 0.003019, 'false_edits': 12}
+82 {'epoch': 9, 'train_loss': 0.03229, 'val_slot_exact': 0.999116, 'val_edit_exact': 0.992322, 'val_gate': 0.994771, 'val_mae': 0.002578, 'false_edits': 8}
+82 {'epoch': 10, 'train_loss': 0.02973, 'val_slot_exact': 0.999484, 'val_edit_exact': 0.992322, 'val_gate': 0.996833, 'val_mae': 0.001326, 'false_edits': 3}
+82 {'epoch': 11, 'train_loss': 0.02701, 'val_slot_exact': 0.999337, 'val_edit_exact': 0.988484, 'val_gate': 0.995581, 'val_mae': 0.001694, 'false_edits': 3}
+82 {'epoch': 12, 'train_loss': 0.02329, 'val_slot_exact': 0.999484, 'val_edit_exact': 0.992322, 'val_gate': 0.996539, 'val_mae': 0.001547, 'false_edits': 3}
+82 {'epoch': 13, 'train_loss': 0.02149, 'val_slot_exact': 0.999411, 'val_edit_exact': 0.996161, 'val_gate': 0.996171, 'val_mae': 0.001694, 'false_edits': 6}
+82 {'epoch': 14, 'train_loss': 0.01929, 'val_slot_exact': 0.999632, 'val_edit_exact': 0.996161, 'val_gate': 0.997643, 'val_mae': 0.001031, 'false_edits': 3}
+82 {'epoch': 15, 'train_loss': 0.01806, 'val_slot_exact': 0.999484, 'val_edit_exact': 0.994242, 'val_gate': 0.997496, 'val_mae': 0.001473, 'false_edits': 4}
+82 {'epoch': 16, 'train_loss': 0.01733, 'val_slot_exact': 0.999632, 'val_edit_exact': 0.994242, 'val_gate': 0.998159, 'val_mae': 0.000957, 'false_edits': 2}
+82 {'epoch': 17, 'train_loss': 0.01502, 'val_slot_exact': 0.999558, 'val_edit_exact': 0.992322, 'val_gate': 0.997202, 'val_mae': 0.001031, 'false_edits': 2}

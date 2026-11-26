@@ -1,0 +1,31 @@
+{
+  "seed": 41301,
+  "steps": 440,
+  "unique_laws": 62,
+  "train_excludes_xor3": true,
+  "heldout_top1": 0.4015,
+  "heldout_top5": 0.82075,
+  "history": [
+    {
+      "step": 110,
+      "loss": 2.17841,
+      "validation_top1_accuracy": 0.331
+    },
+    {
+      "step": 220,
+      "loss": 1.74432,
+      "validation_top1_accuracy": 0.381
+    },
+    {
+      "step": 330,
+      "loss": 1.67598,
+      "validation_top1_accuracy": 0.395
+    },
+    {
+      "step": 440,
+      "loss": 1.56597,
+      "validation_top1_accuracy": 0.386
+    }
+  ],
+  "role": "trained auxiliary amortized hypothesis recognizer; exact Bayesian program posterior and planner are SYMBOLIC"
+}

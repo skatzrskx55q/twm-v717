@@ -1,0 +1,251 @@
+{
+  "training_amounts": "1-5",
+  "amount_6_unseen": true,
+  "no_teacher_inference": true,
+  "holdout_protocol": "v61_matched",
+  "checkpoints": {
+    "scalar_seed81": {
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 299,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 142,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 297,
+          "changed": 141,
+          "changed_exact": 140,
+          "refused": 159,
+          "refused_exact": 157,
+          "invalid_forecasts": 2,
+          "false_changes": 2
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 146,
+          "changed": 83,
+          "changed_exact": 83,
+          "refused": 67,
+          "refused_exact": 63,
+          "invalid_forecasts": 4,
+          "false_changes": 4
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 149,
+          "changed": 80,
+          "changed_exact": 80,
+          "refused": 70,
+          "refused_exact": 69,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 147
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 36,
+          "exact_steps": 35,
+          "teacher_changed_steps_observed": 28,
+          "first_error_step": 36,
+          "invalid_forecasts": 1,
+          "halted_at_step": 36
+        }
+      ]
+    },
+    "scalar_curriculum_seed81": {
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 298,
+          "changed": 157,
+          "changed_exact": 156,
+          "refused": 143,
+          "refused_exact": 142,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 296,
+          "changed": 141,
+          "changed_exact": 139,
+          "refused": 159,
+          "refused_exact": 157,
+          "invalid_forecasts": 2,
+          "false_changes": 2
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 146,
+          "changed": 83,
+          "changed_exact": 82,
+          "refused": 67,
+          "refused_exact": 64,
+          "invalid_forecasts": 3,
+          "false_changes": 3
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 147,
+          "changed": 80,
+          "changed_exact": 77,
+          "refused": 70,
+          "refused_exact": 70,
+          "invalid_forecasts": 0,
+          "false_changes": 0
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 147
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 36,
+          "exact_steps": 35,
+          "teacher_changed_steps_observed": 28,
+          "first_error_step": 36,
+          "invalid_forecasts": 1,
+          "halted_at_step": 36
+        }
+      ]
+    },
+    "scalar_seed82": {
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 300,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 143,
+          "invalid_forecasts": 0,
+          "false_changes": 0
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 299,
+          "changed": 141,
+          "changed_exact": 140,
+          "refused": 159,
+          "refused_exact": 159,
+          "invalid_forecasts": 0,
+          "false_changes": 0
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 148,
+          "changed": 83,
+          "changed_exact": 82,
+          "refused": 67,
+          "refused_exact": 66,
+          "invalid_forecasts": 1,
+          "false_changes": 1
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 149,
+          "changed": 80,
+          "changed_exact": 79,
+          "refused": 70,
+          "refused_exact": 70,
+          "invalid_forecasts": 0,
+          "false_changes": 0
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 146
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 60,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": null,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 60,
+          "exact_steps": 36,
+          "teacher_changed_steps_observed": 48,
+          "first_error_step": 37,
+          "invalid_forecasts": 0,
+          "halted_at_step": null
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 36,
+          "exact_steps": 35,
+          "teacher_changed_steps_observed": 28,
+          "first_error_step": 36,
+          "invalid_forecasts": 1,
+          "halted_at_step": 36
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,3 @@
+v2.8 CPU demo; generator truth consulted ONLY after prediction
+valid= True status= complete applied= 2
+full_state_exact= True

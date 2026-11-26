@@ -1,0 +1,176 @@
+{
+  "title": "TWM v2.9 structural grammar held-out (two seeds)",
+  "seeds": [
+    29501,
+    29577
+  ],
+  "n_total": 280,
+  "positive_n": 160,
+  "unsupported_n": 120,
+  "correct_exact_positives": {
+    "v28": 160,
+    "v29_learned": 160,
+    "simple_signature_gate": 160
+  },
+  "correct_safe_abstentions": {
+    "v28": 0,
+    "v29_learned": 120,
+    "simple_signature_gate": 120
+  },
+  "rows": [
+    {
+      "family": "binary",
+      "criterion": "exact_final_state",
+      "held_out_grammar": false,
+      "n": 40,
+      "correct": {
+        "v28": 40,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 1.17,
+        "v29_learned": 1.56,
+        "simple_signature_gate": 1.24
+      }
+    },
+    {
+      "family": "ternary",
+      "criterion": "exact_final_state",
+      "held_out_grammar": false,
+      "n": 40,
+      "correct": {
+        "v28": 40,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 2.91,
+        "v29_learned": 3.43,
+        "simple_signature_gate": 2.98
+      }
+    },
+    {
+      "family": "quaternary",
+      "criterion": "exact_final_state",
+      "held_out_grammar": true,
+      "n": 40,
+      "correct": {
+        "v28": 40,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 4.69,
+        "v29_learned": 5.25,
+        "simple_signature_gate": 4.77
+      }
+    },
+    {
+      "family": "fork",
+      "criterion": "exact_final_state",
+      "held_out_grammar": true,
+      "n": 40,
+      "correct": {
+        "v28": 40,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 0,
+        "simple_signature_gate": 0
+      },
+      "seconds": {
+        "v28": 3.22,
+        "v29_learned": 3.7,
+        "simple_signature_gate": 3.35
+      }
+    },
+    {
+      "family": "bridge_broken",
+      "criterion": "abstain_with_unchanged_state",
+      "held_out_grammar": false,
+      "n": 40,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "seconds": {
+        "v28": 2.97,
+        "v29_learned": 3.38,
+        "simple_signature_gate": 3.06
+      }
+    },
+    {
+      "family": "predicate_swap",
+      "criterion": "abstain_with_unchanged_state",
+      "held_out_grammar": false,
+      "n": 40,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "seconds": {
+        "v28": 3.0,
+        "v29_learned": 3.44,
+        "simple_signature_gate": 3.03
+      }
+    },
+    {
+      "family": "role_scrambled",
+      "criterion": "abstain_with_unchanged_state",
+      "held_out_grammar": true,
+      "n": 40,
+      "correct": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "abstained": {
+        "v28": 0,
+        "v29_learned": 40,
+        "simple_signature_gate": 40
+      },
+      "seconds": {
+        "v28": 2.57,
+        "v29_learned": 3.02,
+        "simple_signature_gate": 2.71
+      }
+    }
+  ],
+  "notes": [
+    "Positive score is exact final state and complete prediction.",
+    "Unsupported graph score is safe abstention with unchanged state; not actual unknown outcome.",
+    "v2.9 is calibrated on 4 synthetic families, fully held out 3 families.",
+    "The hand-written local incident consistency gate ties the learned safety head.",
+    "Inference uses frozen pretrained graph/selector and neural calibrated support; training generator only in training/evaluation."
+  ]
+}

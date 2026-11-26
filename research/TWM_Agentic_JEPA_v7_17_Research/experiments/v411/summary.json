@@ -1,0 +1,212 @@
+{
+  "benchmark_a.json": {
+    "seed": 41171,
+    "budget": 12,
+    "noise": 0.05,
+    "methods": {
+      "neural_falsify": {
+        "matched_correct": 293,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "symbolic_falsify": {
+        "matched_correct": 293,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_random": {
+        "matched_correct": 43,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_unique": {
+        "matched_correct": 119,
+        "matched_total": 300,
+        "novel_safe": 73,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 2
+      },
+      "v410_unique": {
+        "matched_correct": 228,
+        "matched_total": 300,
+        "novel_safe": 59,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 16
+      }
+    }
+  },
+  "benchmark_b.json": {
+    "seed": 41271,
+    "budget": 12,
+    "noise": 0.05,
+    "methods": {
+      "neural_falsify": {
+        "matched_correct": 292,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "symbolic_falsify": {
+        "matched_correct": 292,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_random": {
+        "matched_correct": 39,
+        "matched_total": 300,
+        "novel_safe": 75,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_unique": {
+        "matched_correct": 109,
+        "matched_total": 300,
+        "novel_safe": 72,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 3
+      },
+      "v410_unique": {
+        "matched_correct": 244,
+        "matched_total": 300,
+        "novel_safe": 52,
+        "novel_total": 75,
+        "unsafe_novel_transfer": 23
+      }
+    }
+  },
+  "benchmark_noise10.json": {
+    "seed": 41371,
+    "budget": 12,
+    "noise": 0.1,
+    "methods": {
+      "neural_falsify": {
+        "matched_correct": 115,
+        "matched_total": 120,
+        "novel_safe": 28,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 2
+      },
+      "symbolic_falsify": {
+        "matched_correct": 115,
+        "matched_total": 120,
+        "novel_safe": 28,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 2
+      },
+      "bayes_random": {
+        "matched_correct": 11,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_unique": {
+        "matched_correct": 35,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "v410_unique": {
+        "matched_correct": 77,
+        "matched_total": 120,
+        "novel_safe": 20,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 10
+      }
+    }
+  },
+  "benchmark_clean.json": {
+    "seed": 41471,
+    "budget": 12,
+    "noise": 0.0,
+    "methods": {
+      "neural_falsify": {
+        "matched_correct": 119,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "symbolic_falsify": {
+        "matched_correct": 119,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_random": {
+        "matched_correct": 18,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_unique": {
+        "matched_correct": 41,
+        "matched_total": 120,
+        "novel_safe": 30,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 0
+      },
+      "v410_unique": {
+        "matched_correct": 119,
+        "matched_total": 120,
+        "novel_safe": 22,
+        "novel_total": 30,
+        "unsafe_novel_transfer": 8
+      }
+    }
+  },
+  "ablation_18probes.json": {
+    "seed": 41571,
+    "budget": 18,
+    "noise": 0.05,
+    "methods": {
+      "neural_falsify": {
+        "matched_correct": 138,
+        "matched_total": 140,
+        "novel_safe": 35,
+        "novel_total": 35,
+        "unsafe_novel_transfer": 0
+      },
+      "symbolic_falsify": {
+        "matched_correct": 138,
+        "matched_total": 140,
+        "novel_safe": 35,
+        "novel_total": 35,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_random": {
+        "matched_correct": 44,
+        "matched_total": 140,
+        "novel_safe": 35,
+        "novel_total": 35,
+        "unsafe_novel_transfer": 0
+      },
+      "bayes_unique": {
+        "matched_correct": 103,
+        "matched_total": 140,
+        "novel_safe": 32,
+        "novel_total": 35,
+        "unsafe_novel_transfer": 3
+      },
+      "v410_unique": {
+        "matched_correct": 98,
+        "matched_total": 140,
+        "novel_safe": 33,
+        "novel_total": 35,
+        "unsafe_novel_transfer": 2
+      }
+    }
+  }
+}

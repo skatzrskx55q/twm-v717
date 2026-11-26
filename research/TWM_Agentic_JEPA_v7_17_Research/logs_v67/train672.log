@@ -1,0 +1,2 @@
+v67 672 {'epoch': 1, 'train_loss': 0.122666, 'dev_ordinary': 78, 'dev_ordinary_total': 80, 'dev_boundary': 52, 'dev_boundary_total': 60}
+v67 672 {'epoch': 2, 'train_loss': 0.116671, 'dev_ordinary': 78, 'dev_ordinary_total': 80, 'dev_boundary': 53, 'dev_boundary_total': 60}

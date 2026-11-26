@@ -1,0 +1,28 @@
+{
+  "seed": 31333,
+  "rows": [
+    {
+      "depth": 2,
+      "n": 12,
+      "symbolic_exact": 12,
+      "hybrid_exact": 12,
+      "symbolic_abstain": 0
+    },
+    {
+      "depth": 4,
+      "n": 12,
+      "symbolic_exact": 12,
+      "hybrid_exact": 12,
+      "symbolic_abstain": 0
+    },
+    {
+      "depth": 7,
+      "n": 12,
+      "symbolic_exact": 12,
+      "hybrid_exact": 12,
+      "symbolic_abstain": 0
+    }
+  ],
+  "elapsed_seconds": 1.27,
+  "note": "Evaluation-only symbolic oracle + symbolic graph alignment and matched intervention difference. Not used in inference."
+}

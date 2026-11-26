@@ -1,0 +1,9 @@
+parity3_seen: neural 320/320; symbolic 320/320; accept 320/320; v44 32/32
+parity5_heldout: neural 320/320; symbolic 320/320; accept 320/320; v44 16/32
+parity6_heldout: neural 320/320; symbolic 320/320; accept 320/320; v44 16/32
+parity7_nine_factors: neural 320/320; symbolic 320/320; accept 320/320; v44 0/0
+majority5_ood: neural 206/320; symbolic 194/320; accept 8/320; v44 26/32
+and5_ood: neural 311/320; symbolic 311/320; accept 320/320; v44 32/32
+parity6_noisy_10pct: neural 317/320; symbolic 320/320; accept 144/320; v44 11/32
+parity6_few_samples: neural 168/320; symbolic 172/320; accept 187/320; v44 16/32
+random_boolean_ood: neural 166/320; symbolic 168/320; accept 0/320; v44 18/32

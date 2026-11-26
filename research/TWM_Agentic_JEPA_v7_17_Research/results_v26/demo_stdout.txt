@@ -1,0 +1,10 @@
+TWM v2.6 — autonomous trajectory; true states NEVER passed into model
+initial facts: 96 entities: 112
+#1 action_0             status=complete           valid=True | add=5 remove=3 | exact_state=True | neural_reasoning=2
+#2 action_1             status=complete           valid=True | add=5 remove=3 | exact_state=True | neural_reasoning=2
+#3 action_2             status=complete           valid=True | add=4 remove=1 | exact_state=True | neural_reasoning=2
+#4 action_3_blocked     status=invalid_action     valid=False | add=0 remove=0 | exact_state=True | neural_reasoning=2
+#5 action_3_restored    status=complete           valid=True | add=5 remove=1 | exact_state=True | neural_reasoning=2
+#6 action_4             status=complete           valid=True | add=5 remove=1 | exact_state=True | neural_reasoning=2
+#7 action_5             status=complete           valid=True | add=3 remove=2 | exact_state=True | neural_reasoning=2
+FINAL: complete exact: True

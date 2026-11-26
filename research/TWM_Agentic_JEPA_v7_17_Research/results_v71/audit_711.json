@@ -1,0 +1,187 @@
+{
+  "suites": {
+    "seen_rooms": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "domain_magic": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "domain_biology": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "unseen_names": {
+      "count": 120,
+      "correct": 119,
+      "state_correct": 119,
+      "event_correct": 119,
+      "numeric_correct": 119,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "four_conditions": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "amount_4": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    },
+    "amount_5": {
+      "count": 120,
+      "correct": 119,
+      "state_correct": 119,
+      "event_correct": 119,
+      "numeric_correct": 120,
+      "relations_correct": 119,
+      "changed": 60,
+      "invalid": 0
+    },
+    "twenty_entities": {
+      "count": 120,
+      "correct": 120,
+      "state_correct": 120,
+      "event_correct": 120,
+      "numeric_correct": 120,
+      "relations_correct": 120,
+      "changed": 60,
+      "invalid": 0
+    }
+  },
+  "counterfactual": {
+    "pairs": 100,
+    "correct_sides": 200,
+    "total_sides": 200
+  },
+  "renaming": {
+    "original": 100,
+    "renamed": 100,
+    "count": 100
+  },
+  "rollouts": {
+    "count": 12,
+    "full_success": 12,
+    "exact_steps": 360,
+    "total_steps": 360,
+    "changed_teacher_steps": 152,
+    "episodes": [
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 12
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 14
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 12
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 17
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 12
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 14
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 14
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 12
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 11
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 13
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 13
+      },
+      {
+        "steps": 30,
+        "exact_steps": 30,
+        "first_error": null,
+        "fully_correct": true,
+        "changed_teacher_steps": 8
+      }
+    ]
+  }
+}

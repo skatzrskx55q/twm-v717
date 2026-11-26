@@ -1,0 +1,70 @@
+{
+  "jepa_seed17": {
+    "checkpoint_epoch": 3,
+    "threshold": 0.35,
+    "large_graph": {
+      "exact": 249,
+      "worlds": 250,
+      "exact_rate": 0.996,
+      "flip_precision": 0.9975,
+      "flip_recall": 1.0,
+      "flip_f1": 0.9988
+    },
+    "set_law": {
+      "exact": 161,
+      "worlds": 250,
+      "exact_rate": 0.644,
+      "flip_precision": 0.6229,
+      "flip_recall": 1.0,
+      "flip_f1": 0.7676
+    },
+    "parity_law": {
+      "exact": 219,
+      "worlds": 250,
+      "exact_rate": 0.876,
+      "flip_precision": 0.899,
+      "flip_recall": 1.0,
+      "flip_f1": 0.9468
+    },
+    "rollout": {
+      "exact_rollouts": 120,
+      "rollouts": 120,
+      "per_step_exact": 600,
+      "steps": 600
+    }
+  },
+  "no_jepa_seed17": {
+    "checkpoint_epoch": 3,
+    "threshold": 0.35,
+    "large_graph": {
+      "exact": 249,
+      "worlds": 250,
+      "exact_rate": 0.996,
+      "flip_precision": 1.0,
+      "flip_recall": 0.9951,
+      "flip_f1": 0.9975
+    },
+    "set_law": {
+      "exact": 162,
+      "worlds": 250,
+      "exact_rate": 0.648,
+      "flip_precision": 0.625,
+      "flip_recall": 0.9962,
+      "flip_f1": 0.7681
+    },
+    "parity_law": {
+      "exact": 220,
+      "worlds": 250,
+      "exact_rate": 0.88,
+      "flip_precision": 0.9012,
+      "flip_recall": 1.0,
+      "flip_f1": 0.9481
+    },
+    "rollout": {
+      "exact_rollouts": 118,
+      "rollouts": 120,
+      "per_step_exact": 594,
+      "steps": 600
+    }
+  }
+}

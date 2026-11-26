@@ -1,0 +1,44 @@
+{
+  "steps": 1200,
+  "seconds": 18.28,
+  "learned_degree_weights": [
+    0.34466493129730225,
+    0.9238439202308655,
+    0.8314023613929749,
+    0.06892678886651993
+  ],
+  "ridge": 0.25950711965560913,
+  "history": [
+    {
+      "step": 200,
+      "batch_loss": 0.5736,
+      "batch_accuracy": 0.6875
+    },
+    {
+      "step": 400,
+      "batch_loss": 0.4156,
+      "batch_accuracy": 0.8281
+    },
+    {
+      "step": 600,
+      "batch_loss": 0.4771,
+      "batch_accuracy": 0.7344
+    },
+    {
+      "step": 800,
+      "batch_loss": 0.3962,
+      "batch_accuracy": 0.8438
+    },
+    {
+      "step": 1000,
+      "batch_loss": 0.462,
+      "batch_accuracy": 0.7812
+    },
+    {
+      "step": 1200,
+      "batch_loss": 0.4637,
+      "batch_accuracy": 0.7656
+    }
+  ],
+  "checkpoint": "checkpoints/twm_v41_compositional.pt"
+}

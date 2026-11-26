@@ -1,0 +1,103 @@
+{
+  "seed": 762,
+  "steps": 750,
+  "worlds": 850,
+  "seconds": 7.41,
+  "train_distribution": {
+    "noop": 279,
+    "has_winner": 571,
+    "conflicts": 290
+  },
+  "validation_distribution": {
+    "noop": 47,
+    "has_winner": 83,
+    "conflicts": 37
+  },
+  "logs": [
+    {
+      "step": 0,
+      "train_loss": 5.0917,
+      "validation_choice": "0/130",
+      "validation_candidate_accuracy": 0.98897
+    },
+    {
+      "step": 60,
+      "train_loss": 1.1342,
+      "validation_choice": "62/130",
+      "validation_candidate_accuracy": 0.9888
+    },
+    {
+      "step": 120,
+      "train_loss": 1.5787,
+      "validation_choice": "90/130",
+      "validation_candidate_accuracy": 0.99538
+    },
+    {
+      "step": 180,
+      "train_loss": 0.5717,
+      "validation_choice": "88/130",
+      "validation_candidate_accuracy": 0.99299
+    },
+    {
+      "step": 240,
+      "train_loss": 0.5187,
+      "validation_choice": "95/130",
+      "validation_candidate_accuracy": 0.9959
+    },
+    {
+      "step": 300,
+      "train_loss": 0.5733,
+      "validation_choice": "90/130",
+      "validation_candidate_accuracy": 0.99573
+    },
+    {
+      "step": 360,
+      "train_loss": 0.879,
+      "validation_choice": "94/130",
+      "validation_candidate_accuracy": 0.99581
+    },
+    {
+      "step": 420,
+      "train_loss": 0.5529,
+      "validation_choice": "91/130",
+      "validation_candidate_accuracy": 0.99556
+    },
+    {
+      "step": 480,
+      "train_loss": 1.3282,
+      "validation_choice": "91/130",
+      "validation_candidate_accuracy": 0.99573
+    },
+    {
+      "step": 540,
+      "train_loss": 0.5648,
+      "validation_choice": "93/130",
+      "validation_candidate_accuracy": 0.99573
+    },
+    {
+      "step": 600,
+      "train_loss": 0.4701,
+      "validation_choice": "94/130",
+      "validation_candidate_accuracy": 0.99556
+    },
+    {
+      "step": 660,
+      "train_loss": 0.7198,
+      "validation_choice": "92/130",
+      "validation_candidate_accuracy": 0.99581
+    },
+    {
+      "step": 720,
+      "train_loss": 1.6766,
+      "validation_choice": "95/130",
+      "validation_candidate_accuracy": 0.99598
+    },
+    {
+      "step": 749,
+      "train_loss": 1.3994,
+      "validation_choice": "93/130",
+      "validation_candidate_accuracy": 0.99573
+    }
+  ],
+  "chosen_best_validation_error": 0.2692307692307693
+}

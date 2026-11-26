@@ -1,0 +1,75 @@
+{
+  "seed": 7,
+  "steps": 500,
+  "matcher_pretrain_loss": 0.00016195520584005862,
+  "history": [
+    {
+      "step": 100,
+      "loss": 0.300861656665802,
+      "validation": {
+        "complete_recall_worlds": 35,
+        "worlds": 35,
+        "positive_entities_retrieved": 140,
+        "positive_entities_total": 140,
+        "no_positive_worlds": 0,
+        "budget": 6
+      }
+    },
+    {
+      "step": 200,
+      "loss": 0.07511261105537415,
+      "validation": {
+        "complete_recall_worlds": 35,
+        "worlds": 35,
+        "positive_entities_retrieved": 140,
+        "positive_entities_total": 140,
+        "no_positive_worlds": 0,
+        "budget": 6
+      }
+    },
+    {
+      "step": 300,
+      "loss": 0.020638981834053993,
+      "validation": {
+        "complete_recall_worlds": 35,
+        "worlds": 35,
+        "positive_entities_retrieved": 140,
+        "positive_entities_total": 140,
+        "no_positive_worlds": 0,
+        "budget": 6
+      }
+    },
+    {
+      "step": 400,
+      "loss": 0.010596235282719135,
+      "validation": {
+        "complete_recall_worlds": 35,
+        "worlds": 35,
+        "positive_entities_retrieved": 140,
+        "positive_entities_total": 140,
+        "no_positive_worlds": 0,
+        "budget": 6
+      }
+    },
+    {
+      "step": 500,
+      "loss": 0.005026114638894796,
+      "validation": {
+        "complete_recall_worlds": 35,
+        "worlds": 35,
+        "positive_entities_retrieved": 140,
+        "positive_entities_total": 140,
+        "no_positive_worlds": 0,
+        "budget": 6
+      }
+    }
+  ],
+  "heldout": {
+    "complete_recall_worlds": 120,
+    "worlds": 120,
+    "positive_entities_retrieved": 522,
+    "positive_entities_total": 522,
+    "no_positive_worlds": 2,
+    "budget": 6
+  }
+}

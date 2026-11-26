@@ -1,0 +1,87 @@
+{
+  "version": "v5.2-experiment",
+  "train_steps": 500,
+  "batch_size": 64,
+  "seed": 52,
+  "loss_trace": [
+    [
+      0,
+      0.73094
+    ],
+    [
+      50,
+      0.26518
+    ],
+    [
+      100,
+      0.07455
+    ],
+    [
+      150,
+      0.03861
+    ],
+    [
+      200,
+      0.01408
+    ],
+    [
+      250,
+      0.00745
+    ],
+    [
+      300,
+      0.02175
+    ],
+    [
+      350,
+      0.00934
+    ],
+    [
+      400,
+      0.01211
+    ],
+    [
+      450,
+      0.00883
+    ],
+    [
+      499,
+      0.00568
+    ]
+  ],
+  "heldout_generic": {
+    "exact": 172,
+    "total": 200,
+    "exact_rate": 0.86,
+    "fact_accuracy": 0.9784,
+    "noop_exact": "137/150",
+    "changes_exact": "35/50"
+  },
+  "heldout_renamed": {
+    "exact": 167,
+    "total": 200,
+    "exact_rate": 0.835,
+    "fact_accuracy": 0.9775,
+    "noop_exact": "127/141",
+    "changes_exact": "40/59"
+  },
+  "heldout_keys": {
+    "exact": 159,
+    "total": 200,
+    "exact_rate": 0.795,
+    "fact_accuracy": 0.9707,
+    "noop_exact": "126/136",
+    "changes_exact": "33/64"
+  },
+  "counterfactual": {
+    "rule_requires_fit": {
+      "correct": true,
+      "locked": true
+    },
+    "rule_without_fit": {
+      "correct": true,
+      "locked": false
+    },
+    "predictions_differ": true
+  }
+}

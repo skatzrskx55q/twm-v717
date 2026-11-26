@@ -1,0 +1,40 @@
+{
+  "categories": {
+    "binary": {
+      "original": 12,
+      "wrong_demo": 0,
+      "trigger_removed_second_invalid": 12
+    },
+    "ternary": {
+      "original": 12,
+      "wrong_demo": 0,
+      "trigger_removed_second_invalid": 12
+    }
+  },
+  "strong_symbolic_small_control": [
+    {
+      "length": 4,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 4,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 6,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    },
+    {
+      "length": 6,
+      "neural_exact_final": true,
+      "symbolic_exact_final": true,
+      "symbolic_partial_status": "partial_ambiguous_continued"
+    }
+  ]
+}

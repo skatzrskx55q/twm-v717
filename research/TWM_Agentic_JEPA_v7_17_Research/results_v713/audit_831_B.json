@@ -1,0 +1,553 @@
+{
+  "seed": 2350000,
+  "episodes": 2,
+  "amounts": [
+    1,
+    2
+  ],
+  "lengths": [
+    90
+  ],
+  "schedules": [
+    "standard",
+    "scrambled_ood",
+    "blockmix",
+    "alternate"
+  ],
+  "world_family": "joint multi-effect synthetic",
+  "reference_only_for_evaluation": true,
+  "rollouts": {
+    "standard_90": {
+      "model": {
+        "episodes": 4,
+        "full": 4,
+        "sum_exact_pre_error": 360,
+        "ref_changes": 360,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 4,
+        "full": 4,
+        "sum_exact_pre_error": 360,
+        "ref_changes": 360,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    },
+    "scrambled_ood_90": {
+      "model": {
+        "episodes": 4,
+        "full": 0,
+        "sum_exact_pre_error": 168,
+        "ref_changes": 356,
+        "ref_density": 0.9888888888888889,
+        "invalid": 0,
+        "first_errors": [
+          29,
+          40,
+          41,
+          62
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 29,
+            "executed": 29,
+            "reference_changes": 89,
+            "exact_steps": 28,
+            "exact_change_steps": 28,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 40,
+            "executed": 40,
+            "reference_changes": 90,
+            "exact_steps": 39,
+            "exact_change_steps": 39,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 41,
+            "executed": 41,
+            "reference_changes": 88,
+            "exact_steps": 40,
+            "exact_change_steps": 38,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 62,
+            "executed": 62,
+            "reference_changes": 89,
+            "exact_steps": 61,
+            "exact_change_steps": 61,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 4,
+        "full": 0,
+        "sum_exact_pre_error": 116,
+        "ref_changes": 356,
+        "ref_density": 0.9888888888888889,
+        "invalid": 0,
+        "first_errors": [
+          21,
+          39,
+          41,
+          19
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 21,
+            "executed": 21,
+            "reference_changes": 89,
+            "exact_steps": 20,
+            "exact_change_steps": 20,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 39,
+            "executed": 39,
+            "reference_changes": 90,
+            "exact_steps": 38,
+            "exact_change_steps": 38,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 41,
+            "executed": 41,
+            "reference_changes": 88,
+            "exact_steps": 40,
+            "exact_change_steps": 38,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 19,
+            "reference_changes": 89,
+            "exact_steps": 18,
+            "exact_change_steps": 18,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      }
+    },
+    "blockmix_90": {
+      "model": {
+        "episodes": 4,
+        "full": 0,
+        "sum_exact_pre_error": 70,
+        "ref_changes": 228,
+        "ref_density": 0.6333333333333333,
+        "invalid": 0,
+        "first_errors": [
+          21,
+          11,
+          26,
+          16
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 21,
+            "executed": 21,
+            "reference_changes": 61,
+            "exact_steps": 20,
+            "exact_change_steps": 18,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 11,
+            "executed": 11,
+            "reference_changes": 54,
+            "exact_steps": 10,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 26,
+            "reference_changes": 57,
+            "exact_steps": 25,
+            "exact_change_steps": 17,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 56,
+            "exact_steps": 15,
+            "exact_change_steps": 9,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 4,
+        "full": 0,
+        "sum_exact_pre_error": 51,
+        "ref_changes": 228,
+        "ref_density": 0.6333333333333333,
+        "invalid": 0,
+        "first_errors": [
+          21,
+          11,
+          7,
+          16
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 21,
+            "executed": 21,
+            "reference_changes": 61,
+            "exact_steps": 20,
+            "exact_change_steps": 18,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 11,
+            "executed": 11,
+            "reference_changes": 54,
+            "exact_steps": 10,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 7,
+            "executed": 7,
+            "reference_changes": 57,
+            "exact_steps": 6,
+            "exact_change_steps": 4,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 56,
+            "exact_steps": 15,
+            "exact_change_steps": 9,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      }
+    },
+    "alternate_90": {
+      "model": {
+        "episodes": 4,
+        "full": 4,
+        "sum_exact_pre_error": 360,
+        "ref_changes": 360,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 4,
+        "full": 4,
+        "sum_exact_pre_error": 360,
+        "ref_changes": 360,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    }
+  },
+  "one_step": [
+    {
+      "scenario": "compatible",
+      "n": 48,
+      "model": 42,
+      "baseline": 46,
+      "both": 42
+    },
+    {
+      "scenario": "resource_conflict",
+      "n": 48,
+      "model": 42,
+      "baseline": 43,
+      "both": 42
+    },
+    {
+      "scenario": "relation_conflict",
+      "n": 48,
+      "model": 43,
+      "baseline": 44,
+      "both": 42
+    },
+    {
+      "scenario": "mixed",
+      "n": 48,
+      "model": 40,
+      "baseline": 41,
+      "both": 40
+    },
+    {
+      "scenario": "none",
+      "n": 48,
+      "model": 48,
+      "baseline": 48,
+      "both": 48
+    },
+    {
+      "scenario": "ordinary",
+      "n": 48,
+      "model": 45,
+      "baseline": 45,
+      "both": 44
+    }
+  ]
+}

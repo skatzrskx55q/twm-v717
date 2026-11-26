@@ -1,0 +1,33 @@
+{
+  "seed": 751,
+  "steps": 800,
+  "worlds": 350,
+  "seconds": 4.81,
+  "logs": [
+    {
+      "step": 0,
+      "mean_case_loss": 0.46117,
+      "gate_loss": 1.92436
+    },
+    {
+      "step": 200,
+      "mean_case_loss": 0.1823,
+      "gate_loss": 0.09849
+    },
+    {
+      "step": 400,
+      "mean_case_loss": 0.09857,
+      "gate_loss": 0.01982
+    },
+    {
+      "step": 600,
+      "mean_case_loss": 0.2689,
+      "gate_loss": 0.01031
+    },
+    {
+      "step": 799,
+      "mean_case_loss": 0.05536,
+      "gate_loss": 0.00656
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+epoch=1 loss=1.930 val=0.861
+epoch=2 loss=0.506 val=0.873
+epoch=3 loss=0.388 val=0.886
+epoch=4 loss=0.329 val=0.886
+epoch=5 loss=0.298 val=0.886
+epoch=6 loss=0.273 val=0.886
+epoch=7 loss=0.260 val=0.886
+epoch=8 loss=0.243 val=0.886
+epoch=9 loss=0.237 val=0.899
+epoch=10 loss=0.235 val=0.886
+epoch=11 loss=0.227 val=0.924
+epoch=12 loss=0.223 val=0.886
+epoch=13 loss=0.221 val=0.899
+epoch=14 loss=0.217 val=0.899
+epoch=15 loss=0.214 val=0.899
+epoch=16 loss=0.215 val=0.899
+epoch=17 loss=0.207 val=0.899
+epoch=18 loss=0.205 val=0.899
+epoch=19 loss=0.205 val=0.899
+epoch=20 loss=0.207 val=0.899
+{
+  "training_episodes": 354,
+  "training_unrepresentable": 6,
+  "training_effect_count": {
+    "1": 90,
+    "2": 88,
+    "3": 88,
+    "4": 88
+  },
+  "validation_episodes": 79,
+  "validation_unrepresentable": 1,
+  "best_validation_accuracy": 0.9240506329113924,
+  "validation_breakdown": {
+    "1": {
+      "correct": 20,
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "2": {
+      "correct": 20,
+      "n": 20,
+      "accuracy": 1.0
+    },
+    "3": {
+      "correct": 17,
+      "n": 20,
+      "accuracy": 0.85
+    },
+    "4": {
+      "correct": 16,
+      "n": 19,
+      "accuracy": 0.8421052631578947
+    }
+  },
+  "seed": 35,
+  "epochs": 20,
+  "width": 32,
+  "wall_seconds": 17.33,
+  "training_effect_counts": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "held_out_effect_count": 5,
+  "notes": "true rule used only for supervised labels; independent benchmark seeds"
+}

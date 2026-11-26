@@ -1,0 +1,58 @@
+{
+  "seed": 863,
+  "parent": "checkpoints_v715/checkpoint_851.pt",
+  "mode": "control",
+  "steps": 60,
+  "episodes": 20,
+  "training_rows": 108,
+  "hard_rows": 28,
+  "validation_rows": 140,
+  "reasons": {
+    "omission": 13,
+    "extra": 0,
+    "both": 1,
+    "correct": 0
+  },
+  "validation_reasons": {
+    "omission": 16,
+    "extra": 0,
+    "both": 0,
+    "correct": 0
+  },
+  "logs": [
+    {
+      "step": 0,
+      "valid_hard": 13,
+      "hard_total": 32,
+      "valid_anchor": 108,
+      "anchor_total": 108,
+      "loss": 0.070717
+    },
+    {
+      "step": 20,
+      "valid_hard": 13,
+      "hard_total": 32,
+      "valid_anchor": 108,
+      "anchor_total": 108,
+      "loss": 0.169948
+    },
+    {
+      "step": 40,
+      "valid_hard": 13,
+      "hard_total": 32,
+      "valid_anchor": 108,
+      "anchor_total": 108,
+      "loss": 0.123101
+    },
+    {
+      "step": 59,
+      "valid_hard": 15,
+      "hard_total": 32,
+      "valid_anchor": 107,
+      "anchor_total": 108,
+      "loss": 0.094134
+    }
+  ],
+  "best_validation_metric": 31.05,
+  "seconds": 15.58
+}

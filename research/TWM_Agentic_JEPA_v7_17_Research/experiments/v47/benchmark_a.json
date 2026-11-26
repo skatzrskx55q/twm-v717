@@ -1,0 +1,63 @@
+{
+  "version": "v4.7",
+  "seed": 47019,
+  "weights": "checkpoints/twm_v46_graph.pt",
+  "per_group": 8,
+  "renames_per_case": 5,
+  "renaming_total": 280,
+  "renaming_passed": 280,
+  "test_groups": {
+    "depth2": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "exact_state"
+    },
+    "depth4": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "exact_state"
+    },
+    "depth6_ood": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "exact_state"
+    },
+    "depth7_arity4": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "exact_state"
+    },
+    "broken": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "correct_refusal"
+    },
+    "ambiguous": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "correct_refusal"
+    },
+    "mismatched": {
+      "cases": 8,
+      "task_correct": 8,
+      "renaming_trials": 40,
+      "renaming_equivariant": 40,
+      "type": "correct_refusal"
+    }
+  },
+  "checkpoint_note": "Uses unchanged trained v4.6 weights; no retraining",
+  "limitations": "Single corridor graph grammar; copied support effect predicates; no general theorem of equivariance; not a causal law discovery benchmark",
+  "elapsed_seconds": 3.277
+}

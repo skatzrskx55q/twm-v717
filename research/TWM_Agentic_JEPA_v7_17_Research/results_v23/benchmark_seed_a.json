@@ -1,0 +1,120 @@
+{
+  "seed": 991010,
+  "n_each": 200,
+  "results": [
+    {
+      "group": "direct_ar2",
+      "n": 200,
+      "exact_counts": {
+        "simple": 200,
+        "graph": 200,
+        "noop": 0,
+        "role_copy_upper_bound": 200,
+        "onehop_join_upper_bound": 200
+      },
+      "exact_fractions": {
+        "simple": 1.0,
+        "graph": 1.0,
+        "noop": 0.0,
+        "role_copy_upper_bound": 1.0,
+        "onehop_join_upper_bound": 1.0
+      }
+    },
+    {
+      "group": "direct_ar4_noisy",
+      "n": 200,
+      "exact_counts": {
+        "simple": 200,
+        "graph": 200,
+        "noop": 0,
+        "role_copy_upper_bound": 200,
+        "onehop_join_upper_bound": 200
+      },
+      "exact_fractions": {
+        "simple": 1.0,
+        "graph": 1.0,
+        "noop": 0.0,
+        "role_copy_upper_bound": 1.0,
+        "onehop_join_upper_bound": 1.0
+      }
+    },
+    {
+      "group": "one_hop",
+      "n": 200,
+      "exact_counts": {
+        "simple": 0,
+        "graph": 200,
+        "noop": 0,
+        "role_copy_upper_bound": 0,
+        "onehop_join_upper_bound": 200
+      },
+      "exact_fractions": {
+        "simple": 0.0,
+        "graph": 1.0,
+        "noop": 0.0,
+        "role_copy_upper_bound": 0.0,
+        "onehop_join_upper_bound": 1.0
+      }
+    },
+    {
+      "group": "one_hop_reversed",
+      "n": 200,
+      "exact_counts": {
+        "simple": 0,
+        "graph": 200,
+        "noop": 0,
+        "role_copy_upper_bound": 0,
+        "onehop_join_upper_bound": 200
+      },
+      "exact_fractions": {
+        "simple": 0.0,
+        "graph": 1.0,
+        "noop": 0.0,
+        "role_copy_upper_bound": 0.0,
+        "onehop_join_upper_bound": 1.0
+      }
+    },
+    {
+      "group": "two_hop_untrained",
+      "n": 200,
+      "exact_counts": {
+        "simple": 0,
+        "graph": 0,
+        "noop": 0,
+        "role_copy_upper_bound": 0,
+        "onehop_join_upper_bound": 0
+      },
+      "exact_fractions": {
+        "simple": 0.0,
+        "graph": 0.0,
+        "noop": 0.0,
+        "role_copy_upper_bound": 0.0,
+        "onehop_join_upper_bound": 0.0
+      }
+    },
+    {
+      "group": "invalid_noop",
+      "n": 200,
+      "exact_counts": {
+        "simple": 200,
+        "graph": 200,
+        "noop": 200,
+        "role_copy_upper_bound": 200,
+        "onehop_join_upper_bound": 200
+      },
+      "exact_fractions": {
+        "simple": 1.0,
+        "graph": 1.0,
+        "noop": 1.0,
+        "role_copy_upper_bound": 1.0,
+        "onehop_join_upper_bound": 1.0
+      }
+    }
+  ],
+  "limitations": [
+    "All heldout names are independent random strings; relation grammar is still the same.",
+    "Deterministic controls consume GROUND-TRUTH validity labels and thus represent upper-bound edit controls.",
+    "One-hop joining is sufficient for most supported examples, so neural performance alone is not proof of causal generalization.",
+    "The two-hop family deliberately falls outside graph decoder training."
+  ]
+}

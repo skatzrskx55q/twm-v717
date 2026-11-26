@@ -1,0 +1,50 @@
+{
+  "seed": 33777,
+  "tasks": 90,
+  "budget": 6.0,
+  "max_steps": 5,
+  "candidate_hypotheses": "3..7 explicit alternatives supplied (no hypothesis invention)",
+  "challenge_unseen_arity_four": true,
+  "oracle_usage": "benchmark feedback and a separate explicit symbolic reference; never in inference",
+  "planning": "analytical information gain from learned v3.0 neural transitions; no learned acquisition network",
+  "world_generator": "different hidden rule combinations, same synthetic typed rule grammar",
+  "results": {
+    "information": {
+      "solved": 89,
+      "n": 90,
+      "solved_rate": 0.9889,
+      "mean_steps": 1.744,
+      "mean_cost": 2.193,
+      "mismatches": 0,
+      "mean_final_entropy_bits": 0.2429
+    },
+    "random": {
+      "solved": 71,
+      "n": 90,
+      "solved_rate": 0.7889,
+      "mean_steps": 2.822,
+      "mean_cost": 4.194,
+      "mismatches": 0,
+      "mean_final_entropy_bits": 0.4112
+    },
+    "cheapest": {
+      "solved": 72,
+      "n": 90,
+      "solved_rate": 0.8,
+      "mean_steps": 2.767,
+      "mean_cost": 3.232,
+      "mismatches": 0,
+      "mean_final_entropy_bits": 0.4067
+    },
+    "symbolic_information": {
+      "solved": 89,
+      "n": 90,
+      "solved_rate": 0.9889,
+      "mean_steps": 1.744,
+      "mean_cost": 2.193,
+      "mismatches": 0,
+      "mean_final_entropy_bits": 0.2429
+    }
+  },
+  "elapsed_seconds": 15.948
+}

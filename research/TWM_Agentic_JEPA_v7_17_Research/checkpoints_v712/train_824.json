@@ -1,0 +1,144 @@
+{
+  "seed": 824,
+  "mode": "hard",
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "steps": 240,
+  "episodes": 24,
+  "length": 24,
+  "train_cases": 1488,
+  "main": {
+    "episodes": 24,
+    "examples": 576,
+    "teacher_changed": 572,
+    "invalid_rollout_stops": 0,
+    "by_schedule": {
+      "scrambled": {
+        "examples": 240,
+        "teacher_changed": 236
+      },
+      "crossmix": {
+        "examples": 120,
+        "teacher_changed": 120
+      },
+      "standard": {
+        "examples": 120,
+        "teacher_changed": 120
+      },
+      "phase": {
+        "examples": 96,
+        "teacher_changed": 96
+      }
+    }
+  },
+  "self_rollout": {
+    "episodes": 8,
+    "examples": 192,
+    "teacher_changed": 191,
+    "invalid_rollout_stops": 0,
+    "by_schedule": {
+      "scrambled": {
+        "examples": 96,
+        "teacher_changed": 95
+      },
+      "crossmix": {
+        "examples": 48,
+        "teacher_changed": 48
+      },
+      "standard": {
+        "examples": 24,
+        "teacher_changed": 24
+      },
+      "phase": {
+        "examples": 24,
+        "teacher_changed": 24
+      }
+    }
+  },
+  "boundary": {
+    "examples": 576,
+    "changed_examples": 564
+  },
+  "validation_best_score": 205.55,
+  "validation_logs": [
+    {
+      "step": 0,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 121,
+      "mixed_total": 128,
+      "loss": 1.69337
+    },
+    {
+      "step": 30,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 118,
+      "mixed_total": 128,
+      "loss": 1.98128
+    },
+    {
+      "step": 60,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 119,
+      "mixed_total": 128,
+      "loss": 1.0127
+    },
+    {
+      "step": 90,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 117,
+      "mixed_total": 128,
+      "loss": 1.94515
+    },
+    {
+      "step": 120,
+      "regular_exact": 127,
+      "regular_total": 128,
+      "mixed_exact": 122,
+      "mixed_total": 128,
+      "loss": 0.83034
+    },
+    {
+      "step": 150,
+      "regular_exact": 127,
+      "regular_total": 128,
+      "mixed_exact": 123,
+      "mixed_total": 128,
+      "loss": 0.25074
+    },
+    {
+      "step": 180,
+      "regular_exact": 127,
+      "regular_total": 128,
+      "mixed_exact": 122,
+      "mixed_total": 128,
+      "loss": 1.16043
+    },
+    {
+      "step": 210,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 122,
+      "mixed_total": 128,
+      "loss": 0.86649
+    },
+    {
+      "step": 239,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 115,
+      "mixed_total": 128,
+      "loss": 1.3427
+    }
+  ],
+  "seconds": 13.43,
+  "train_schedules": [
+    "scrambled",
+    "crossmix",
+    "scrambled",
+    "standard",
+    "phase"
+  ]
+}

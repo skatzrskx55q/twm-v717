@@ -1,0 +1,1 @@
+{'train_episodes': 360, 'train_candidates': 1919, 'positive_fraction': 0.3752, 'validation_candidates': 375, 'best_val_loss': 0.00883, 'last_val_accuracy': 0.99733, 'seconds': 11.34, 'output': 'checkpoints/twm_v28_selector.pt'}

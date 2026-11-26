@@ -1,0 +1,67 @@
+[
+  {
+    "seed": 44910,
+    "worlds": 30,
+    "n_factors": 6,
+    "law": "xor5",
+    "initial_observations": 22,
+    "reserved_never_seen": 6,
+    "training_label_flip_probability": 0.0,
+    "heldout_correct": 59,
+    "heldout_total": 180,
+    "worlds_exact": 0,
+    "caution": "This is a standalone synthetic law benchmark, not joint relational world modeling."
+  },
+  {
+    "seed": 45023,
+    "worlds": 30,
+    "n_factors": 6,
+    "law": "majority5",
+    "initial_observations": 22,
+    "reserved_never_seen": 6,
+    "training_label_flip_probability": 0.0,
+    "heldout_correct": 126,
+    "heldout_total": 180,
+    "worlds_exact": 3,
+    "caution": "This is a standalone synthetic law benchmark, not joint relational world modeling."
+  },
+  {
+    "seed": 45136,
+    "worlds": 30,
+    "n_factors": 6,
+    "law": "majority5",
+    "initial_observations": 22,
+    "reserved_never_seen": 6,
+    "training_label_flip_probability": 0.1,
+    "heldout_correct": 95,
+    "heldout_total": 180,
+    "worlds_exact": 1,
+    "caution": "This is a standalone synthetic law benchmark, not joint relational world modeling."
+  },
+  {
+    "seed": 45249,
+    "worlds": 30,
+    "n_factors": 8,
+    "law": "xor5",
+    "initial_observations": 22,
+    "reserved_never_seen": 6,
+    "training_label_flip_probability": 0.0,
+    "heldout_correct": 87,
+    "heldout_total": 180,
+    "worlds_exact": 0,
+    "caution": "This is a standalone synthetic law benchmark, not joint relational world modeling."
+  },
+  {
+    "seed": 45362,
+    "worlds": 30,
+    "n_factors": 8,
+    "law": "majority5",
+    "initial_observations": 22,
+    "reserved_never_seen": 6,
+    "training_label_flip_probability": 0.0,
+    "heldout_correct": 111,
+    "heldout_total": 180,
+    "worlds_exact": 2,
+    "caution": "This is a standalone synthetic law benchmark, not joint relational world modeling."
+  }
+]

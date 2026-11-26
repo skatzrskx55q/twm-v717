@@ -1,0 +1,1220 @@
+{
+  "description": "Independent same-case audit; checkpoints selected on separate validation episodes.",
+  "one_step_seeds": [
+    3100001,
+    3110001,
+    3120001,
+    3130001
+  ],
+  "five_step_seed": 3140001,
+  "rollout_45_seed": 3150001,
+  "rollout_90_seed": 3160001,
+  "eventually_perfect_full_state_requires_all_numeric_and_relation_facts": true,
+  "runtime_oracle_access": false,
+  "no_runtime_repairs": true,
+  "model_paths": {
+    "parent_654": "checkpoints_v65/joint_mixed_seed654.pt",
+    "control_691": "checkpoints_v69/teacher_forced_seed691.pt",
+    "bptt_691": "checkpoints_v69/bptt_seed691.pt",
+    "parent_655": "checkpoints_v65/joint_mixed_seed655.pt",
+    "control_692": "checkpoints_v69/teacher_forced_seed692.pt",
+    "bptt_692": "checkpoints_v69/bptt_seed692.pt"
+  },
+  "results": {
+    "parent_654": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 147,
+        "numeric_exact": 148,
+        "relation_exact": 148,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 43,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 73,
+        "numeric_exact": 75,
+        "relation_exact": 73,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 19,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 73,
+        "numeric_exact": 74,
+        "relation_exact": 74,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 23,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 141,
+        "attempted_steps": 148,
+        "invalid": 1
+      },
+      "rollout_45": {
+        "full_episodes": 2,
+        "count": 8,
+        "exact_states": 213,
+        "invalid_count": 1,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 10,
+            "first_incorrect_step": 11,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 43,
+            "first_incorrect_step": 44,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 25,
+            "first_incorrect_step": 26,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 163,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 21,
+            "first_incorrect_step": 22,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 89,
+            "exact_steps": 74,
+            "first_incorrect_step": 75,
+            "halted_at_step": 89,
+            "changed_actions": 66
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 77,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 77,
+            "changed_actions": 57
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 56,
+            "first_incorrect_step": 24,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    },
+    "control_691": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 148,
+        "numeric_exact": 149,
+        "relation_exact": 149,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 44,
+        "relation_false_changes": 0,
+        "numeric_invalid": 1,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 74,
+        "numeric_exact": 75,
+        "relation_exact": 74,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 21,
+        "relation_false_changes": 1,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 74,
+        "numeric_exact": 75,
+        "relation_exact": 74,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 23,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 141,
+        "attempted_steps": 147,
+        "invalid": 2
+      },
+      "rollout_45": {
+        "full_episodes": 0,
+        "count": 8,
+        "exact_states": 115,
+        "invalid_count": 5,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 10,
+            "first_incorrect_step": 11,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 33,
+            "exact_steps": 32,
+            "first_incorrect_step": 33,
+            "halted_at_step": 33,
+            "changed_actions": 24
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 106,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 32,
+            "first_incorrect_step": 2,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 41,
+            "exact_steps": 40,
+            "first_incorrect_step": 41,
+            "halted_at_step": 41,
+            "changed_actions": 30
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 77,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 77,
+            "changed_actions": 57
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    },
+    "bptt_691": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 148,
+        "numeric_exact": 149,
+        "relation_exact": 149,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 44,
+        "relation_false_changes": 0,
+        "numeric_invalid": 1,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 74,
+        "numeric_exact": 75,
+        "relation_exact": 74,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 21,
+        "relation_false_changes": 1,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 74,
+        "numeric_exact": 75,
+        "relation_exact": 74,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 23,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 141,
+        "attempted_steps": 147,
+        "invalid": 2
+      },
+      "rollout_45": {
+        "full_episodes": 0,
+        "count": 8,
+        "exact_states": 115,
+        "invalid_count": 5,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 10,
+            "first_incorrect_step": 11,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 33,
+            "exact_steps": 32,
+            "first_incorrect_step": 33,
+            "halted_at_step": 33,
+            "changed_actions": 24
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 106,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 32,
+            "first_incorrect_step": 2,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 41,
+            "exact_steps": 40,
+            "first_incorrect_step": 41,
+            "halted_at_step": 41,
+            "changed_actions": 30
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 77,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 77,
+            "changed_actions": 57
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    },
+    "parent_655": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 147,
+        "numeric_exact": 148,
+        "relation_exact": 148,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 43,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 73,
+        "numeric_exact": 75,
+        "relation_exact": 73,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 19,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 1
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 73,
+        "numeric_exact": 74,
+        "relation_exact": 74,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 23,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 142,
+        "attempted_steps": 148,
+        "invalid": 1
+      },
+      "rollout_45": {
+        "full_episodes": 1,
+        "count": 8,
+        "exact_states": 191,
+        "invalid_count": 1,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 17,
+            "first_incorrect_step": 18,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 10,
+            "first_incorrect_step": 11,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 43,
+            "first_incorrect_step": 44,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 9,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 33,
+            "first_incorrect_step": 34,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 22,
+            "first_incorrect_step": 23,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 193,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 37,
+            "first_incorrect_step": 2,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 89,
+            "exact_steps": 88,
+            "first_incorrect_step": 89,
+            "halted_at_step": 89,
+            "changed_actions": 66
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 77,
+            "exact_steps": 7,
+            "first_incorrect_step": 8,
+            "halted_at_step": 77,
+            "changed_actions": 57
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 56,
+            "first_incorrect_step": 24,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    },
+    "control_692": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 147,
+        "numeric_exact": 148,
+        "relation_exact": 149,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 44,
+        "relation_false_changes": 0,
+        "numeric_invalid": 1,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 72,
+        "numeric_exact": 75,
+        "relation_exact": 72,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 19,
+        "relation_false_changes": 1,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 75,
+        "numeric_exact": 75,
+        "relation_exact": 75,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 24,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 141,
+        "attempted_steps": 147,
+        "invalid": 2
+      },
+      "rollout_45": {
+        "full_episodes": 1,
+        "count": 8,
+        "exact_states": 197,
+        "invalid_count": 5,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 5,
+            "exact_steps": 4,
+            "first_incorrect_step": 5,
+            "halted_at_step": 5,
+            "changed_actions": 3
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 33,
+            "exact_steps": 32,
+            "first_incorrect_step": 33,
+            "halted_at_step": 33,
+            "changed_actions": 24
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 44,
+            "first_incorrect_step": 45,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 37,
+            "first_incorrect_step": 38,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 77,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 1,
+            "first_incorrect_step": 2,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 41,
+            "exact_steps": 40,
+            "first_incorrect_step": 41,
+            "halted_at_step": 41,
+            "changed_actions": 30
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 1,
+            "exact_steps": 0,
+            "first_incorrect_step": 1,
+            "halted_at_step": 1,
+            "changed_actions": 0
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 24,
+            "first_incorrect_step": 24,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    },
+    "bptt_692": {
+      "ordinary": {
+        "total": 150,
+        "full_exact": 147,
+        "numeric_exact": 148,
+        "relation_exact": 149,
+        "positive_relation_worlds": 45,
+        "positive_relation_full_exact": 44,
+        "relation_false_changes": 0,
+        "numeric_invalid": 1,
+        "relation_false_positive": 1
+      },
+      "larger": {
+        "total": 75,
+        "full_exact": 72,
+        "numeric_exact": 75,
+        "relation_exact": 72,
+        "positive_relation_worlds": 21,
+        "positive_relation_full_exact": 19,
+        "relation_false_changes": 1,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "unseen_amount6": {
+        "total": 75,
+        "full_exact": 75,
+        "numeric_exact": 75,
+        "relation_exact": 75,
+        "positive_relation_worlds": 24,
+        "positive_relation_full_exact": 24,
+        "relation_false_changes": 0,
+        "numeric_invalid": 0,
+        "relation_false_positive": 0
+      },
+      "counterfactual_four": {
+        "full_exact_four_mode_worlds": 30,
+        "base_worlds": 30,
+        "variants_exact": 120,
+        "total_variants": 120,
+        "modes": {
+          "none": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_owner": {
+            "exact": 30,
+            "total": 30
+          },
+          "reverse_link": {
+            "exact": 30,
+            "total": 30
+          },
+          "move_near": {
+            "exact": 30,
+            "total": 30
+          }
+        }
+      },
+      "short_5step_episodes": {
+        "full_episodes": 27,
+        "episodes": 30,
+        "exact_steps": 141,
+        "attempted_steps": 147,
+        "invalid": 2
+      },
+      "rollout_45": {
+        "full_episodes": 1,
+        "count": 8,
+        "exact_states": 197,
+        "invalid_count": 5,
+        "trajectories": [
+          {
+            "seed": 3150001,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 45,
+            "first_incorrect_step": null,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150002,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 11,
+            "first_incorrect_step": 10,
+            "halted_at_step": null,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150003,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150004,
+            "requested": 45,
+            "steps_run": 5,
+            "exact_steps": 4,
+            "first_incorrect_step": 5,
+            "halted_at_step": 5,
+            "changed_actions": 3
+          },
+          {
+            "seed": 3150005,
+            "requested": 45,
+            "steps_run": 13,
+            "exact_steps": 12,
+            "first_incorrect_step": 13,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3150006,
+            "requested": 45,
+            "steps_run": 33,
+            "exact_steps": 32,
+            "first_incorrect_step": 33,
+            "halted_at_step": 33,
+            "changed_actions": 24
+          },
+          {
+            "seed": 3150007,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 44,
+            "first_incorrect_step": 45,
+            "halted_at_step": 45,
+            "changed_actions": 33
+          },
+          {
+            "seed": 3150008,
+            "requested": 45,
+            "steps_run": 45,
+            "exact_steps": 37,
+            "first_incorrect_step": 38,
+            "halted_at_step": null,
+            "changed_actions": 33
+          }
+        ]
+      },
+      "rollout_90": {
+        "full_episodes": 0,
+        "count": 5,
+        "exact_states": 70,
+        "invalid_count": 3,
+        "trajectories": [
+          {
+            "seed": 3160001,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 1,
+            "first_incorrect_step": 2,
+            "halted_at_step": null,
+            "changed_actions": 67
+          },
+          {
+            "seed": 3160002,
+            "requested": 90,
+            "steps_run": 41,
+            "exact_steps": 40,
+            "first_incorrect_step": 41,
+            "halted_at_step": 41,
+            "changed_actions": 30
+          },
+          {
+            "seed": 3160003,
+            "requested": 90,
+            "steps_run": 1,
+            "exact_steps": 0,
+            "first_incorrect_step": 1,
+            "halted_at_step": 1,
+            "changed_actions": 0
+          },
+          {
+            "seed": 3160004,
+            "requested": 90,
+            "steps_run": 13,
+            "exact_steps": 5,
+            "first_incorrect_step": 6,
+            "halted_at_step": 13,
+            "changed_actions": 9
+          },
+          {
+            "seed": 3160005,
+            "requested": 90,
+            "steps_run": 90,
+            "exact_steps": 24,
+            "first_incorrect_step": 24,
+            "halted_at_step": null,
+            "changed_actions": 67
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_sec": 15.92
+}

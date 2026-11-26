@@ -1,0 +1,376 @@
+{
+  "parent811": {
+    "static_exact": 65,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 5,
+        "mean_exact_prefix": 90.0,
+        "omissions": 0,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "complete": 5
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 17.6,
+        "omissions": 5,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 5
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 30.2,
+        "omissions": 2,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 2,
+          "extra": 2,
+          "complete": 1
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 4,
+        "mean_exact_prefix": 76.0,
+        "omissions": 1,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "complete": 4,
+          "omission": 1
+        }
+      }
+    }
+  },
+  "parent812": {
+    "static_exact": 60,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 4,
+        "mean_exact_prefix": 73.6,
+        "omissions": 1,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "complete": 4,
+          "omission": 1
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 19.2,
+        "omissions": 5,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 5
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 27.2,
+        "omissions": 2,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 2,
+          "complete": 1,
+          "extra": 2
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 3,
+        "mean_exact_prefix": 55.8,
+        "omissions": 2,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "complete": 3,
+          "omission": 2
+        }
+      }
+    }
+  },
+  "v717_871": {
+    "static_exact": 64,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 2,
+        "mean_exact_prefix": 48.6,
+        "omissions": 0,
+        "extras": 3,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 3,
+        "error_reasons": {
+          "extra": 3,
+          "complete": 2
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 17.6,
+        "omissions": 5,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 5
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 31.2,
+        "omissions": 3,
+        "extras": 1,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 3,
+          "extra": 1,
+          "complete": 1
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 36.4,
+        "omissions": 2,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "complete": 1,
+          "omission": 2,
+          "extra": 2
+        }
+      }
+    }
+  },
+  "v717_872": {
+    "static_exact": 65,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 7.0,
+        "omissions": 0,
+        "extras": 5,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 5,
+        "error_reasons": {
+          "extra": 5
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 16.2,
+        "omissions": 2,
+        "extras": 3,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 3,
+        "error_reasons": {
+          "extra": 3,
+          "omission": 2
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 19.4,
+        "omissions": 1,
+        "extras": 3,
+        "both": 0,
+        "invalid_numeric": 1,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "extra": 3,
+          "omission": 1,
+          "complete": 1
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 2,
+        "mean_exact_prefix": 42.4,
+        "omissions": 1,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "extra": 2,
+          "omission": 1,
+          "complete": 2
+        }
+      }
+    }
+  },
+  "v717_873": {
+    "static_exact": 65,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 23.2,
+        "omissions": 0,
+        "extras": 4,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 4,
+        "error_reasons": {
+          "extra": 4,
+          "complete": 1
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 13.0,
+        "omissions": 3,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "extra": 2,
+          "omission": 3
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 18.4,
+        "omissions": 4,
+        "extras": 1,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 4,
+          "extra": 1
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 6.0,
+        "omissions": 1,
+        "extras": 4,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 4,
+        "error_reasons": {
+          "extra": 4,
+          "omission": 1
+        }
+      }
+    }
+  },
+  "v717_874": {
+    "static_exact": 64,
+    "static_total": 72,
+    "trajectories": {
+      "standard": {
+        "episodes": 5,
+        "complete": 3,
+        "mean_exact_prefix": 74.0,
+        "omissions": 0,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "extra": 2,
+          "complete": 3
+        }
+      },
+      "scrambled_ood": {
+        "episodes": 5,
+        "complete": 0,
+        "mean_exact_prefix": 17.6,
+        "omissions": 5,
+        "extras": 0,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 5
+        }
+      },
+      "blockmix": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 31.2,
+        "omissions": 3,
+        "extras": 1,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "error_reasons": {
+          "omission": 3,
+          "extra": 1,
+          "complete": 1
+        }
+      },
+      "alternate": {
+        "episodes": 5,
+        "complete": 1,
+        "mean_exact_prefix": 47.2,
+        "omissions": 2,
+        "extras": 2,
+        "both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 2,
+        "error_reasons": {
+          "complete": 1,
+          "omission": 2,
+          "extra": 2
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "config": {
+    "worlds_per_law": 10,
+    "support_transitions_per_world": 24,
+    "heldout_queries_per_world": 12,
+    "gradient_steps_per_world": 30,
+    "noise_per_observed_bit": 0,
+    "first_world_seed": 855000,
+    "laws": [
+      "toggle",
+      "set",
+      "parity",
+      "clear"
+    ],
+    "base_weights": "checkpoints/jepa.pt",
+    "heldout_never_used_for_adaptation": true
+  },
+  "laws": {
+    "toggle": {
+      "full": {
+        "queries": 120,
+        "disagreements": 0,
+        "base_exact": 120,
+        "adapt_exact": 115,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 0,
+        "symbolic_exact": 96,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 24
+      },
+      "decoder": {
+        "queries": 120,
+        "disagreements": 0,
+        "base_exact": 120,
+        "adapt_exact": 120,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 0,
+        "symbolic_exact": 96,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 24
+      }
+    },
+    "set": {
+      "full": {
+        "queries": 120,
+        "disagreements": 57,
+        "base_exact": 63,
+        "adapt_exact": 112,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 53,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      },
+      "decoder": {
+        "queries": 120,
+        "disagreements": 57,
+        "base_exact": 63,
+        "adapt_exact": 76,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 13,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      }
+    },
+    "parity": {
+      "full": {
+        "queries": 120,
+        "disagreements": 29,
+        "base_exact": 91,
+        "adapt_exact": 93,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 2,
+        "symbolic_exact": 108,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 12
+      },
+      "decoder": {
+        "queries": 120,
+        "disagreements": 29,
+        "base_exact": 91,
+        "adapt_exact": 91,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 0,
+        "symbolic_exact": 108,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 12
+      }
+    },
+    "clear": {
+      "full": {
+        "queries": 120,
+        "disagreements": 57,
+        "base_exact": 63,
+        "adapt_exact": 103,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 43,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      },
+      "decoder": {
+        "queries": 120,
+        "disagreements": 57,
+        "base_exact": 63,
+        "adapt_exact": 67,
+        "base_disagree_exact": 0,
+        "adapt_disagree_exact": 4,
+        "symbolic_exact": 120,
+        "symbolic_wrong": 0,
+        "symbolic_abstained": 0
+      }
+    }
+  },
+  "total": {}
+}

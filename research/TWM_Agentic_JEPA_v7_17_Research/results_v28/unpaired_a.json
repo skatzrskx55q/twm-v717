@@ -1,0 +1,51 @@
+{
+  "seed": 28311,
+  "n_per_depth": 35,
+  "difficulty": "unpaired",
+  "total_episodes": 140,
+  "rows": [
+    {
+      "hop": 2,
+      "episodes": 35,
+      "neural_v28": 35,
+      "neural_v27_selector": 35,
+      "direct_v27": 0,
+      "symbolic_matched": 0,
+      "neural_v28_abstain": 0,
+      "symbolic_abstain": 35
+    },
+    {
+      "hop": 4,
+      "episodes": 35,
+      "neural_v28": 35,
+      "neural_v27_selector": 35,
+      "direct_v27": 0,
+      "symbolic_matched": 0,
+      "neural_v28_abstain": 0,
+      "symbolic_abstain": 35
+    },
+    {
+      "hop": 7,
+      "episodes": 35,
+      "neural_v28": 35,
+      "neural_v27_selector": 35,
+      "direct_v27": 0,
+      "symbolic_matched": 0,
+      "neural_v28_abstain": 0,
+      "symbolic_abstain": 35
+    },
+    {
+      "hop": 9,
+      "episodes": 35,
+      "neural_v28": 35,
+      "neural_v27_selector": 35,
+      "direct_v27": 0,
+      "symbolic_matched": 0,
+      "neural_v28_abstain": 0,
+      "symbolic_abstain": 35
+    }
+  ],
+  "elapsed_seconds": 7.68,
+  "truth_access": "scoring only",
+  "validity": "assumed true in this benchmark"
+}

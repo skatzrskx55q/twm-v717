@@ -1,0 +1,64 @@
+{
+  "checkpoint": "checkpoints_v712/checkpoint_821.pt",
+  "seed": 2250000,
+  "amounts": [
+    1,
+    2
+  ],
+  "episodes_per_amount": 3,
+  "length": 90,
+  "results": {
+    "standard": {
+      "completed": 6,
+      "episodes": 6,
+      "teacher_changes": 540,
+      "first_errors": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "scrambled_ood": {
+      "completed": 1,
+      "episodes": 6,
+      "teacher_changes": 528,
+      "first_errors": [
+        null,
+        64,
+        90,
+        5,
+        19,
+        11
+      ]
+    },
+    "blockmix": {
+      "completed": 0,
+      "episodes": 6,
+      "teacher_changes": 339,
+      "first_errors": [
+        21,
+        16,
+        28,
+        8,
+        46,
+        6
+      ]
+    },
+    "alternate": {
+      "completed": 5,
+      "episodes": 6,
+      "teacher_changes": 540,
+      "first_errors": [
+        null,
+        null,
+        null,
+        3,
+        null,
+        null
+      ]
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "n": 32,
+  "all_truths_distinct": true,
+  "matches_remote": 32,
+  "matches_local": 0,
+  "undecidable_without_additional_domain_or_completeness_information": true,
+  "explanation": "For each identical public input, there are two compatible latent causal laws with different consequences. This is an identifiability warning, not a valid per-world accuracy estimate."
+}

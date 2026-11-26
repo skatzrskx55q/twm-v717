@@ -1,0 +1,341 @@
+{
+  "seed": 46702,
+  "training_weights": "checkpoints/twm_v46_graph.pt",
+  "evaluation": {
+    "depth2": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "depth4": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "depth6_ood": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "arity4_ood": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "near_match_decoy": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "depth7_arity4_ood": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "predicted": 8
+      },
+      "symbolic_exact": 8,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "predicted",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "predicted",
+          "successful": true
+        }
+      ]
+    },
+    "broken": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "unchanged": 8
+      },
+      "symbolic_exact": null,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "unchanged",
+          "successful": true
+        }
+      ]
+    },
+    "mismatched": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 0,
+      "statuses": {
+        "unchanged": 8
+      },
+      "symbolic_exact": null,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "unchanged",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "unchanged",
+          "successful": true
+        }
+      ]
+    },
+    "ambiguous": {
+      "cases": 8,
+      "successful": 8,
+      "accuracy": 1.0,
+      "abstained": 8,
+      "statuses": {
+        "abstained": 8
+      },
+      "symbolic_exact": null,
+      "samples": [
+        {
+          "k": 0,
+          "model_status": "abstained",
+          "successful": true
+        },
+        {
+          "k": 1,
+          "model_status": "abstained",
+          "successful": true
+        },
+        {
+          "k": 2,
+          "model_status": "abstained",
+          "successful": true
+        },
+        {
+          "k": 3,
+          "model_status": "abstained",
+          "successful": true
+        },
+        {
+          "k": 4,
+          "model_status": "abstained",
+          "successful": true
+        }
+      ]
+    }
+  },
+  "metrics_note": "valid: exact final state only if status=predicted; broken/ambiguous: correct refusal, NOT exact-state success",
+  "limitations": "controlled corridor graph grammar; support effects copied; no target effect candidates; not proof of open-world causal inference"
+}

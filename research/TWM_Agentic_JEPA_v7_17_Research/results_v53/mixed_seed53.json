@@ -1,0 +1,142 @@
+{
+  "version": "v5.3-research",
+  "seed": 53,
+  "steps": 350,
+  "batch_size": 24,
+  "positive_weight": 12.0,
+  "curriculum": true,
+  "families": {
+    "generic": 124,
+    "keys": 91,
+    "stress3": 62,
+    "stress4": 73
+  },
+  "loss": [
+    [
+      0,
+      1.57165,
+      "keys"
+    ],
+    [
+      50,
+      0.69062,
+      "generic"
+    ],
+    [
+      100,
+      0.02643,
+      "stress4"
+    ],
+    [
+      150,
+      0.02498,
+      "keys"
+    ],
+    [
+      200,
+      0.00918,
+      "generic"
+    ],
+    [
+      250,
+      0.01302,
+      "keys"
+    ],
+    [
+      300,
+      0.00238,
+      "generic"
+    ],
+    [
+      349,
+      0.00467,
+      "generic"
+    ]
+  ],
+  "generic": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "50/50",
+    "noop_exact": "150/150",
+    "edit_tp": 68,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 21,
+    "candidate_max": 52,
+    "candidate_avg": 45.84
+  },
+  "renamed": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "59/59",
+    "noop_exact": "141/141",
+    "edit_tp": 82,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 26,
+    "candidate_max": 52,
+    "candidate_avg": 46.05
+  },
+  "keys": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "64/64",
+    "noop_exact": "136/136",
+    "edit_tp": 87,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 22,
+    "candidate_max": 46,
+    "candidate_avg": 40.78
+  },
+  "counterfactual": {
+    "pairs": 100,
+    "both_exact": 100,
+    "original_exact": 100,
+    "changed_exact": 100,
+    "different_predictions": 100
+  },
+  "key_door_probe": {
+    "success_exact": true,
+    "failure_exact": true,
+    "north_open": true,
+    "west_preserved": true,
+    "universe": 32,
+    "bad_universe": 32
+  },
+  "stress2": {
+    "exact": 100,
+    "total": 100,
+    "changes_exact": "35/35",
+    "noop_exact": "65/65",
+    "tp": 53,
+    "fp": 0,
+    "fn": 0,
+    "candidates_avg": 52.3,
+    "candidates_max": 73,
+    "max_arity": 2,
+    "variable_count": 3
+  },
+  "stress4": {
+    "exact": 100,
+    "total": 100,
+    "changes_exact": "27/27",
+    "noop_exact": "73/73",
+    "tp": 37,
+    "fp": 0,
+    "fn": 0,
+    "candidates_avg": 638.6,
+    "candidates_max": 1228,
+    "max_arity": 4,
+    "variable_count": 4
+  }
+}

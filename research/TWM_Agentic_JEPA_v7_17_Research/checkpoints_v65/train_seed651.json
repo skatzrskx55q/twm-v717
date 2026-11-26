@@ -1,0 +1,102 @@
+{
+  "seed": 651,
+  "parent": "checkpoints_v64/joint_onpolicy_seed641.pt",
+  "paired": true,
+  "worlds_base": 650,
+  "ordinary_worlds": 450,
+  "epochs": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "dev_contrast": {
+        "full_exact": 198,
+        "relation_exact": 198,
+        "n": 200,
+        "relation_fact_errors": {
+          "missing_owns": 0,
+          "extra_owns": 0,
+          "missing_links": 0,
+          "extra_links": 0,
+          "missing_nearby": 1,
+          "extra_nearby": 1
+        }
+      },
+      "dev_regular": {
+        "full_exact": 96,
+        "relation_exact": 97,
+        "n": 100,
+        "relation_fact_errors": {
+          "missing_owns": 1,
+          "extra_owns": 0,
+          "missing_links": 1,
+          "extra_links": 1,
+          "missing_nearby": 0,
+          "extra_nearby": 1
+        }
+      },
+      "mean_loss": 0.004914
+    },
+    {
+      "epoch": 2,
+      "dev_contrast": {
+        "full_exact": 196,
+        "relation_exact": 196,
+        "n": 200,
+        "relation_fact_errors": {
+          "missing_owns": 0,
+          "extra_owns": 0,
+          "missing_links": 0,
+          "extra_links": 0,
+          "missing_nearby": 2,
+          "extra_nearby": 2
+        }
+      },
+      "dev_regular": {
+        "full_exact": 96,
+        "relation_exact": 97,
+        "n": 100,
+        "relation_fact_errors": {
+          "missing_owns": 1,
+          "extra_owns": 0,
+          "missing_links": 1,
+          "extra_links": 1,
+          "missing_nearby": 0,
+          "extra_nearby": 1
+        }
+      },
+      "mean_loss": 0.004098
+    },
+    {
+      "epoch": 3,
+      "dev_contrast": {
+        "full_exact": 198,
+        "relation_exact": 198,
+        "n": 200,
+        "relation_fact_errors": {
+          "missing_owns": 0,
+          "extra_owns": 0,
+          "missing_links": 0,
+          "extra_links": 0,
+          "missing_nearby": 2,
+          "extra_nearby": 0
+        }
+      },
+      "dev_regular": {
+        "full_exact": 97,
+        "relation_exact": 98,
+        "n": 100,
+        "relation_fact_errors": {
+          "missing_owns": 1,
+          "extra_owns": 0,
+          "missing_links": 1,
+          "extra_links": 1,
+          "missing_nearby": 0,
+          "extra_nearby": 0
+        }
+      },
+      "mean_loss": 0.003822
+    }
+  ],
+  "elapsed_s": 8.99,
+  "reserved_holdout_seeds": ">= 970000; never used in training or checkpoint selection"
+}

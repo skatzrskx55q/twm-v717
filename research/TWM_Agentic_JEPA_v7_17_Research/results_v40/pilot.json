@@ -1,0 +1,87 @@
+{
+  "model": "TWM v4.0 open observed-law meta learner",
+  "seed": 40081,
+  "n_per_family": 12,
+  "train_excludes": [
+    "xor",
+    "xnor"
+  ],
+  "groups": {
+    "xor": {
+      "n": 12,
+      "new_exact": 12,
+      "old_exact": 3,
+      "new_complete": 12,
+      "observed_mismatch_flag": 12,
+      "unseen_law_mismatch_probability": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "xnor": {
+      "n": 12,
+      "new_exact": 12,
+      "old_exact": 9,
+      "new_complete": 12,
+      "observed_mismatch_flag": 12,
+      "unseen_law_mismatch_probability": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "known_rules": {
+      "n": 12,
+      "new_exact": 12,
+      "old_exact": 12,
+      "known_law_not_misflagged": 12
+    }
+  },
+  "false_positives": {},
+  "unobserved": {
+    "2": {
+      "n": 12,
+      "abstained_or_unchanged": 12,
+      "insufficient_evidence": 12,
+      "exact_when_unseen": 0
+    },
+    "4": {
+      "n": 12,
+      "abstained_or_unchanged": 12,
+      "insufficient_evidence": 12,
+      "exact_when_unseen": 0
+    },
+    "6": {
+      "n": 12,
+      "abstained_or_unchanged": 12,
+      "insufficient_evidence": 12,
+      "exact_when_unseen": 0
+    },
+    "7": {
+      "n": 12,
+      "abstained_or_unchanged": 12,
+      "insufficient_evidence": 12,
+      "exact_when_unseen": 0
+    }
+  },
+  "old_baseline_scope": "17 fixed monotone laws"
+}

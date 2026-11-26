@@ -1,0 +1,271 @@
+{
+  "seed": 76543,
+  "n_per_group": 30,
+  "rows": [
+    {
+      "hops": 1,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 27
+      }
+    },
+    {
+      "hops": 1,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 1,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 27
+      }
+    },
+    {
+      "hops": 2,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 24
+      }
+    },
+    {
+      "hops": 2,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 2,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 24
+      }
+    },
+    {
+      "hops": 3,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 25
+      }
+    },
+    {
+      "hops": 3,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 3,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 25
+      }
+    },
+    {
+      "hops": 4,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 23
+      }
+    },
+    {
+      "hops": 4,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 4,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 20
+      }
+    },
+    {
+      "hops": 5,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 27
+      }
+    },
+    {
+      "hops": 5,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 5,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 24
+      }
+    },
+    {
+      "hops": 6,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 28
+      }
+    },
+    {
+      "hops": 6,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 6,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 24
+      }
+    },
+    {
+      "hops": 7,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 21
+      }
+    },
+    {
+      "hops": 7,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 7,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 22
+      }
+    },
+    {
+      "hops": 8,
+      "mode": "ordinary",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 26
+      }
+    },
+    {
+      "hops": 8,
+      "mode": "twins",
+      "n": 30,
+      "counts": {
+        "neural_exact": 0,
+        "symbolic_exact": 0,
+        "neural_abstain": 30,
+        "symbolic_abstain": 30
+      }
+    },
+    {
+      "hops": 8,
+      "mode": "marker",
+      "n": 30,
+      "counts": {
+        "neural_exact": 30,
+        "symbolic_exact": 30,
+        "neural_abstain": 0,
+        "symbolic_abstain": 26
+      }
+    }
+  ],
+  "notes": "Symbolic baseline is NOT part of TWM inference, is hand-coded graph search, but uses same NEURAL validity head and no oracle. Ambiguous tasks have no unique correct answer from public input; abstentions are counted separately."
+}

@@ -1,0 +1,63 @@
+{
+  "seed": 48011,
+  "steps": 240,
+  "seconds": 2.25,
+  "train_modes": [
+    "cycle",
+    "diamond",
+    "shortcuts",
+    "target_clutter",
+    "hybrid",
+    "homogeneous",
+    "homogeneous_cycle",
+    "homogeneous_diamond",
+    "broken_cycle",
+    "ambiguous_cycle"
+  ],
+  "train_arities": [
+    2,
+    3
+  ],
+  "train_depths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "validation_arity": 4,
+  "validation_depths": [
+    13,
+    16
+  ],
+  "training_only_hidden_labels": "entity correspondence and causal change masks",
+  "trace": [
+    {
+      "step": 40,
+      "loss": 0.00269
+    },
+    {
+      "step": 80,
+      "loss": 0.00311
+    },
+    {
+      "step": 120,
+      "loss": 1.83304
+    },
+    {
+      "step": 160,
+      "loss": 0.0047
+    },
+    {
+      "step": 200,
+      "loss": 0.00495
+    },
+    {
+      "step": 240,
+      "loss": 0.00551
+    }
+  ]
+}

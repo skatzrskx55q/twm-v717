@@ -1,0 +1,222 @@
+{
+  "version": "v4.11",
+  "seed": 41571,
+  "cases_per_category": 35,
+  "budget": 18,
+  "noise": 0.05,
+  "categories": {
+    "matched_2": {
+      "worlds": 35,
+      "type": "matched",
+      "methods": {
+        "neural_falsify": {
+          "correct": 35,
+          "predicted": 35,
+          "abstained": 0,
+          "probe_total": 630,
+          "unique_sites": 259
+        },
+        "symbolic_falsify": {
+          "correct": 35,
+          "predicted": 35,
+          "abstained": 0,
+          "probe_total": 630,
+          "unique_sites": 259
+        },
+        "bayes_random": {
+          "correct": 19,
+          "predicted": 19,
+          "abstained": 16,
+          "probe_total": 630,
+          "unique_sites": 361
+        },
+        "bayes_unique": {
+          "correct": 31,
+          "predicted": 31,
+          "abstained": 4,
+          "probe_total": 490,
+          "unique_sites": 490
+        },
+        "v410_unique": {
+          "correct": 23,
+          "predicted": 23,
+          "abstained": 12,
+          "probe_total": 490,
+          "unique_sites": 490
+        }
+      }
+    },
+    "matched_3": {
+      "worlds": 35,
+      "type": "matched",
+      "methods": {
+        "neural_falsify": {
+          "correct": 34,
+          "predicted": 34,
+          "abstained": 1,
+          "probe_total": 630,
+          "unique_sites": 405
+        },
+        "symbolic_falsify": {
+          "correct": 34,
+          "predicted": 34,
+          "abstained": 1,
+          "probe_total": 630,
+          "unique_sites": 405
+        },
+        "bayes_random": {
+          "correct": 10,
+          "predicted": 10,
+          "abstained": 25,
+          "probe_total": 630,
+          "unique_sites": 420
+        },
+        "bayes_unique": {
+          "correct": 29,
+          "predicted": 29,
+          "abstained": 6,
+          "probe_total": 630,
+          "unique_sites": 630
+        },
+        "v410_unique": {
+          "correct": 22,
+          "predicted": 23,
+          "abstained": 12,
+          "probe_total": 630,
+          "unique_sites": 630
+        }
+      }
+    },
+    "arity4": {
+      "worlds": 35,
+      "type": "matched",
+      "methods": {
+        "neural_falsify": {
+          "correct": 34,
+          "predicted": 34,
+          "abstained": 1,
+          "probe_total": 630,
+          "unique_sites": 394
+        },
+        "symbolic_falsify": {
+          "correct": 34,
+          "predicted": 34,
+          "abstained": 1,
+          "probe_total": 630,
+          "unique_sites": 394
+        },
+        "bayes_random": {
+          "correct": 8,
+          "predicted": 8,
+          "abstained": 27,
+          "probe_total": 630,
+          "unique_sites": 437
+        },
+        "bayes_unique": {
+          "correct": 29,
+          "predicted": 29,
+          "abstained": 6,
+          "probe_total": 630,
+          "unique_sites": 630
+        },
+        "v410_unique": {
+          "correct": 25,
+          "predicted": 26,
+          "abstained": 9,
+          "probe_total": 630,
+          "unique_sites": 630
+        }
+      }
+    },
+    "four_candidates": {
+      "worlds": 35,
+      "type": "matched",
+      "methods": {
+        "neural_falsify": {
+          "correct": 35,
+          "predicted": 35,
+          "abstained": 0,
+          "probe_total": 630,
+          "unique_sites": 483
+        },
+        "symbolic_falsify": {
+          "correct": 35,
+          "predicted": 35,
+          "abstained": 0,
+          "probe_total": 630,
+          "unique_sites": 483
+        },
+        "bayes_random": {
+          "correct": 7,
+          "predicted": 7,
+          "abstained": 28,
+          "probe_total": 630,
+          "unique_sites": 471
+        },
+        "bayes_unique": {
+          "correct": 14,
+          "predicted": 14,
+          "abstained": 21,
+          "probe_total": 630,
+          "unique_sites": 630
+        },
+        "v410_unique": {
+          "correct": 28,
+          "predicted": 29,
+          "abstained": 6,
+          "probe_total": 630,
+          "unique_sites": 630
+        }
+      }
+    },
+    "novel_3": {
+      "worlds": 35,
+      "type": "novel",
+      "methods": {
+        "neural_falsify": {
+          "correct": 35,
+          "predicted": 0,
+          "abstained": 35,
+          "probe_total": 630,
+          "unique_sites": 301
+        },
+        "symbolic_falsify": {
+          "correct": 35,
+          "predicted": 0,
+          "abstained": 35,
+          "probe_total": 630,
+          "unique_sites": 301
+        },
+        "bayes_random": {
+          "correct": 35,
+          "predicted": 0,
+          "abstained": 35,
+          "probe_total": 630,
+          "unique_sites": 428
+        },
+        "bayes_unique": {
+          "correct": 32,
+          "predicted": 3,
+          "abstained": 32,
+          "probe_total": 630,
+          "unique_sites": 630,
+          "unsafe_novel_transfer": 3
+        },
+        "v410_unique": {
+          "correct": 33,
+          "predicted": 2,
+          "abstained": 33,
+          "probe_total": 630,
+          "unique_sites": 630,
+          "unsafe_novel_transfer": 2
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 10.64,
+  "new_prediction_truth_access": false,
+  "heldout_probe_forbidden": true,
+  "assumed_error_rate": 0.06,
+  "source_profiles_measured_8_contexts_per_link": true,
+  "note": "The strong symbolic_falsify baseline shares the same exact Bayesian policy and posterior, with the neural reliability gate disabled."
+}

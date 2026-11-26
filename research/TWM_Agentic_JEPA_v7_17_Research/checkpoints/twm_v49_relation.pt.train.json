@@ -1,0 +1,101 @@
+{
+  "seed": 49011,
+  "steps": 1200,
+  "training_depths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12
+  ],
+  "training_arities": [
+    2,
+    3,
+    4
+  ],
+  "train_modes": [
+    "cycle",
+    "diamond",
+    "shortcuts",
+    "decoy_cycle",
+    "target_clutter",
+    "hybrid",
+    "homogeneous",
+    "homogeneous_cycle",
+    "homogeneous_diamond",
+    "shared_reuse",
+    "broken_cycle",
+    "ambiguous_cycle"
+  ],
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.27189,
+      "pos": 2
+    },
+    {
+      "step": 101,
+      "loss": 0.4734,
+      "pos": 10
+    },
+    {
+      "step": 201,
+      "loss": 0.09026,
+      "pos": 3
+    },
+    {
+      "step": 301,
+      "loss": 0.09947,
+      "pos": 3
+    },
+    {
+      "step": 401,
+      "loss": 0.24396,
+      "pos": 8
+    },
+    {
+      "step": 501,
+      "loss": 0.18148,
+      "pos": 8
+    },
+    {
+      "step": 601,
+      "loss": 0.00058,
+      "pos": 1
+    },
+    {
+      "step": 701,
+      "loss": 0.02818,
+      "pos": 6
+    },
+    {
+      "step": 801,
+      "loss": 0.00858,
+      "pos": 4
+    },
+    {
+      "step": 901,
+      "loss": 0.01318,
+      "pos": 7
+    },
+    {
+      "step": 1001,
+      "loss": 0.00486,
+      "pos": 5
+    },
+    {
+      "step": 1101,
+      "loss": 0.11136,
+      "pos": 12
+    },
+    {
+      "step": 1200,
+      "loss": 0.03346,
+      "pos": 12
+    }
+  ],
+  "note": "True name mapping used only as supervised labels; no target identity provided at inference"
+}

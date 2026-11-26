@@ -1,0 +1,15 @@
+{
+  "cases": 50,
+  "seed": 41321,
+  "n": 5,
+  "initial": 5,
+  "budget": 5,
+  "holdout_queries_per_case": 8,
+  "kind": "train",
+  "initial_accuracy": 0.735,
+  "active_accuracy": 0.8325,
+  "random_accuracy": 0.8075,
+  "active_better_cases": 19,
+  "random_better_cases": 10,
+  "tied_cases": 21
+}

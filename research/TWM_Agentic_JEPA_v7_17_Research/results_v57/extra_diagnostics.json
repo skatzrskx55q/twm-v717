@@ -1,0 +1,31 @@
+{
+  "version": "v5.7",
+  "continuation_steps": 100,
+  "models": {
+    "60": {
+      "exact": 100,
+      "total": 100,
+      "teacher_changes": 98
+    },
+    "61": {
+      "exact": 100,
+      "total": 100,
+      "teacher_changes": 98
+    },
+    "62": {
+      "exact": 100,
+      "total": 100,
+      "teacher_changes": 98
+    }
+  },
+  "alphabetical_ablation": {
+    "learned_exact": 40,
+    "lexical_baseline_exact": 8,
+    "worlds": 40,
+    "with_early_alphabet_decoys": 35,
+    "sample": {
+      "seed": 128000000,
+      "learned_proposals": 1
+    }
+  }
+}

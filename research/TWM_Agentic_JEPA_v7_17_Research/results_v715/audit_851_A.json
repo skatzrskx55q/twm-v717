@@ -1,0 +1,908 @@
+{
+  "seed": 3650000,
+  "episodes": 3,
+  "length": 90,
+  "schedules": {
+    "standard": {
+      "model": {
+        "episodes": 3,
+        "complete": 2,
+        "first_error_steps": [
+          null,
+          null,
+          9
+        ],
+        "with_extra": 0,
+        "with_omission": 1,
+        "with_both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "first_error_mean": 9.0
+      },
+      "parent": {
+        "episodes": 3,
+        "complete": 3,
+        "first_error_steps": [
+          null,
+          null,
+          null
+        ],
+        "with_extra": 0,
+        "with_omission": 0,
+        "with_both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "first_error_mean": null
+      },
+      "reference_change_count": 270,
+      "reference_change_density": 1.0,
+      "model_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "standard",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "standard",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "standard",
+          "step": 9,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 3,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 8,
+          "ref_changes_before": 8,
+          "correct_mask": [
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              24
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ],
+      "parent_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "standard",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "standard",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "standard",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        }
+      ]
+    },
+    "scrambled_ood": {
+      "model": {
+        "episodes": 3,
+        "complete": 0,
+        "first_error_steps": [
+          29,
+          8,
+          14
+        ],
+        "with_extra": 2,
+        "with_omission": 1,
+        "with_both": 0,
+        "invalid_numeric": 1,
+        "opposing_relations": 0,
+        "first_error_mean": 17.0
+      },
+      "parent": {
+        "episodes": 3,
+        "complete": 0,
+        "first_error_steps": [
+          26,
+          8,
+          26
+        ],
+        "with_extra": 2,
+        "with_omission": 1,
+        "with_both": 0,
+        "invalid_numeric": 1,
+        "opposing_relations": 0,
+        "first_error_mean": 20.0
+      },
+      "reference_change_count": 268,
+      "reference_change_density": 0.9926,
+      "model_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "scrambled_ood",
+          "step": 29,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 2,
+          "predicted_count": 3,
+          "invalid_numeric": true,
+          "opposing_relations": false,
+          "correct_before": 28,
+          "ref_changes_before": 28,
+          "correct_mask": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              29
+            ],
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "scrambled_ood",
+          "step": 8,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 3,
+          "predicted_count": 4,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 7,
+          "ref_changes_before": 7,
+          "correct_mask": [
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              24
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "scrambled_ood",
+          "step": 14,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 3,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 13,
+          "ref_changes_before": 13,
+          "correct_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      ],
+      "parent_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "scrambled_ood",
+          "step": 26,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 3,
+          "predicted_count": 4,
+          "invalid_numeric": true,
+          "opposing_relations": false,
+          "correct_before": 25,
+          "ref_changes_before": 25,
+          "correct_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              29
+            ]
+          ]
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "scrambled_ood",
+          "step": 8,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 3,
+          "predicted_count": 4,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 7,
+          "ref_changes_before": 7,
+          "correct_mask": [
+            [
+              0,
+              24
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              24
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              2,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "scrambled_ood",
+          "step": 26,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 3,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 25,
+          "ref_changes_before": 25,
+          "correct_mask": [
+            [
+              0,
+              29
+            ],
+            [
+              1,
+              12
+            ],
+            [
+              2,
+              24
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              29
+            ],
+            [
+              1,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    "blockmix": {
+      "model": {
+        "episodes": 3,
+        "complete": 0,
+        "first_error_steps": [
+          26,
+          13,
+          5
+        ],
+        "with_extra": 0,
+        "with_omission": 3,
+        "with_both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "first_error_mean": 14.67
+      },
+      "parent": {
+        "episodes": 3,
+        "complete": 0,
+        "first_error_steps": [
+          36,
+          11,
+          11
+        ],
+        "with_extra": 3,
+        "with_omission": 0,
+        "with_both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "first_error_mean": 19.33
+      },
+      "reference_change_count": 164,
+      "reference_change_density": 0.6074,
+      "model_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "blockmix",
+          "step": 26,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 4,
+          "predicted_count": 3,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 25,
+          "ref_changes_before": 19,
+          "correct_mask": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              29
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              3,
+              24
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              29
+            ],
+            [
+              2,
+              17
+            ],
+            [
+              3,
+              24
+            ]
+          ]
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "blockmix",
+          "step": 13,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 2,
+          "predicted_count": 1,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 12,
+          "ref_changes_before": 7,
+          "correct_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              2,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "blockmix",
+          "step": 5,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 2,
+          "predicted_count": 1,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 4,
+          "ref_changes_before": 3,
+          "correct_mask": [
+            [
+              0,
+              17
+            ],
+            [
+              1,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              12
+            ]
+          ]
+        }
+      ],
+      "parent_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "blockmix",
+          "step": 36,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 1,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 35,
+          "ref_changes_before": 26,
+          "correct_mask": [
+            [
+              3,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              17
+            ],
+            [
+              3,
+              12
+            ]
+          ]
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "blockmix",
+          "step": 11,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 1,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 10,
+          "ref_changes_before": 5,
+          "correct_mask": [
+            [
+              2,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              17
+            ],
+            [
+              2,
+              12
+            ]
+          ]
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "blockmix",
+          "step": 11,
+          "omissions": 0,
+          "extras": 1,
+          "true_count": 1,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 10,
+          "ref_changes_before": 6,
+          "correct_mask": [
+            [
+              0,
+              5
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "alternate": {
+      "model": {
+        "episodes": 3,
+        "complete": 1,
+        "first_error_steps": [
+          null,
+          3,
+          2
+        ],
+        "with_extra": 0,
+        "with_omission": 2,
+        "with_both": 0,
+        "invalid_numeric": 0,
+        "opposing_relations": 0,
+        "first_error_mean": 2.5
+      },
+      "parent": {
+        "episodes": 3,
+        "complete": 2,
+        "first_error_steps": [
+          null,
+          null,
+          2
+        ],
+        "with_extra": 1,
+        "with_omission": 1,
+        "with_both": 1,
+        "invalid_numeric": 1,
+        "opposing_relations": 0,
+        "first_error_mean": 2.0
+      },
+      "reference_change_count": 269,
+      "reference_change_density": 0.9963,
+      "model_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "alternate",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "alternate",
+          "step": 3,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 3,
+          "predicted_count": 2,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 2,
+          "ref_changes_before": 2,
+          "correct_mask": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              24
+            ],
+            [
+              3,
+              12
+            ]
+          ],
+          "wrong_mask": [
+            [
+              0,
+              0
+            ],
+            [
+              2,
+              24
+            ]
+          ]
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "alternate",
+          "step": 2,
+          "omissions": 1,
+          "extras": 0,
+          "true_count": 1,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 1,
+          "ref_changes_before": 1,
+          "correct_mask": [
+            [
+              2,
+              24
+            ]
+          ],
+          "wrong_mask": []
+        }
+      ],
+      "parent_cases": [
+        {
+          "seed": 3660000,
+          "amount": 1,
+          "schedule": "alternate",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660071,
+          "amount": 2,
+          "schedule": "alternate",
+          "step": null,
+          "omissions": 0,
+          "extras": 0,
+          "true_count": 0,
+          "predicted_count": 0,
+          "invalid_numeric": false,
+          "opposing_relations": false,
+          "correct_before": 90,
+          "ref_changes_before": 90,
+          "correct_mask": [],
+          "wrong_mask": []
+        },
+        {
+          "seed": 3660142,
+          "amount": 3,
+          "schedule": "alternate",
+          "step": 2,
+          "omissions": 1,
+          "extras": 2,
+          "true_count": 1,
+          "predicted_count": 2,
+          "invalid_numeric": true,
+          "opposing_relations": false,
+          "correct_before": 1,
+          "ref_changes_before": 1,
+          "correct_mask": [
+            [
+              2,
+              24
+            ]
+          ],
+          "wrong_mask": [
+            [
+              1,
+              12
+            ],
+            [
+              3,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "static": {
+    "compatible": {
+      "total": 8,
+      "model": 8,
+      "parent": 6,
+      "both": 6,
+      "new_regressions": 0
+    },
+    "resource_conflict": {
+      "total": 8,
+      "model": 6,
+      "parent": 7,
+      "both": 6,
+      "new_regressions": 1
+    },
+    "relation_conflict": {
+      "total": 8,
+      "model": 6,
+      "parent": 7,
+      "both": 6,
+      "new_regressions": 1
+    },
+    "mixed": {
+      "total": 8,
+      "model": 7,
+      "parent": 8,
+      "both": 7,
+      "new_regressions": 1
+    },
+    "none": {
+      "total": 8,
+      "model": 8,
+      "parent": 8,
+      "both": 8,
+      "new_regressions": 0
+    },
+    "ordinary": {
+      "total": 8,
+      "model": 7,
+      "parent": 8,
+      "both": 7,
+      "new_regressions": 1
+    }
+  },
+  "same_initial_worlds": true,
+  "teacher_inference": false
+}

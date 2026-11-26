@@ -1,0 +1,204 @@
+{
+  "project": "Text World Model",
+  "release": "v7.5 Research",
+  "evaluation_seed": 97500,
+  "protocol": "Heldout cases share no generation seeds with training; two independently trained checkpoints; all world states and event flags must match",
+  "results": {
+    "751": {
+      "overall": {
+        "exact": 578,
+        "total": 640
+      },
+      "suite": {
+        "familiar": {
+          "total": 80,
+          "exact": 69,
+          "nontrivial": 44,
+          "correct_nontrivial": 39,
+          "invalid_numeric": 0
+        },
+        "unseen_domain_names": {
+          "total": 80,
+          "exact": 72,
+          "nontrivial": 41,
+          "correct_nontrivial": 39,
+          "invalid_numeric": 0
+        },
+        "unseen_truth_tables": {
+          "total": 80,
+          "exact": 71,
+          "nontrivial": 31,
+          "correct_nontrivial": 26,
+          "invalid_numeric": 0
+        },
+        "unseen_composition_depth3": {
+          "total": 80,
+          "exact": 75,
+          "nontrivial": 47,
+          "correct_nontrivial": 45,
+          "invalid_numeric": 0
+        },
+        "four_roles_witness": {
+          "total": 80,
+          "exact": 75,
+          "nontrivial": 55,
+          "correct_nontrivial": 50,
+          "invalid_numeric": 0
+        },
+        "new_truth_tables_and_witness": {
+          "total": 80,
+          "exact": 73,
+          "nontrivial": 55,
+          "correct_nontrivial": 50,
+          "invalid_numeric": 0
+        },
+        "larger_world_10_objects": {
+          "total": 80,
+          "exact": 70,
+          "nontrivial": 42,
+          "correct_nontrivial": 35,
+          "invalid_numeric": 0
+        },
+        "ood_amount_7": {
+          "total": 80,
+          "exact": 73,
+          "nontrivial": 43,
+          "correct_nontrivial": 39,
+          "invalid_numeric": 0
+        }
+      },
+      "table_counterfactual": {
+        "pairs": 60,
+        "both_correct": 54,
+        "prediction_changed": 60
+      },
+      "witness_counterfactual": {
+        "discriminating_pairs": 30,
+        "both_correct": 20,
+        "prediction_changed": 30
+      },
+      "negative_controls": {
+        "total": 80,
+        "correct_noop": 39,
+        "correct_original": 69,
+        "correct_corrupt_table": 39
+      },
+      "rollout_summaries": {
+        "familiar": {
+          "episodes": 6,
+          "length": 45,
+          "full": 0,
+          "exact_steps": 26,
+          "nontrivial_actions": 22,
+          "invalid_steps": 6
+        },
+        "witness_heldout": {
+          "episodes": 6,
+          "length": 90,
+          "full": 0,
+          "exact_steps": 19,
+          "nontrivial_actions": 33,
+          "invalid_steps": 6
+        }
+      }
+    },
+    "752": {
+      "overall": {
+        "exact": 553,
+        "total": 640
+      },
+      "suite": {
+        "familiar": {
+          "total": 80,
+          "exact": 67,
+          "nontrivial": 44,
+          "correct_nontrivial": 38,
+          "invalid_numeric": 0
+        },
+        "unseen_domain_names": {
+          "total": 80,
+          "exact": 70,
+          "nontrivial": 41,
+          "correct_nontrivial": 38,
+          "invalid_numeric": 0
+        },
+        "unseen_truth_tables": {
+          "total": 80,
+          "exact": 68,
+          "nontrivial": 31,
+          "correct_nontrivial": 26,
+          "invalid_numeric": 0
+        },
+        "unseen_composition_depth3": {
+          "total": 80,
+          "exact": 73,
+          "nontrivial": 47,
+          "correct_nontrivial": 44,
+          "invalid_numeric": 0
+        },
+        "four_roles_witness": {
+          "total": 80,
+          "exact": 73,
+          "nontrivial": 55,
+          "correct_nontrivial": 49,
+          "invalid_numeric": 0
+        },
+        "new_truth_tables_and_witness": {
+          "total": 80,
+          "exact": 68,
+          "nontrivial": 55,
+          "correct_nontrivial": 45,
+          "invalid_numeric": 0
+        },
+        "larger_world_10_objects": {
+          "total": 80,
+          "exact": 65,
+          "nontrivial": 42,
+          "correct_nontrivial": 34,
+          "invalid_numeric": 0
+        },
+        "ood_amount_7": {
+          "total": 80,
+          "exact": 69,
+          "nontrivial": 43,
+          "correct_nontrivial": 38,
+          "invalid_numeric": 0
+        }
+      },
+      "table_counterfactual": {
+        "pairs": 60,
+        "both_correct": 49,
+        "prediction_changed": 57
+      },
+      "witness_counterfactual": {
+        "discriminating_pairs": 30,
+        "both_correct": 20,
+        "prediction_changed": 30
+      },
+      "negative_controls": {
+        "total": 80,
+        "correct_noop": 39,
+        "correct_original": 65,
+        "correct_corrupt_table": 39
+      },
+      "rollout_summaries": {
+        "familiar": {
+          "episodes": 6,
+          "length": 45,
+          "full": 0,
+          "exact_steps": 26,
+          "nontrivial_actions": 22,
+          "invalid_steps": 6
+        },
+        "witness_heldout": {
+          "episodes": 6,
+          "length": 90,
+          "full": 0,
+          "exact_steps": 19,
+          "nontrivial_actions": 33,
+          "invalid_steps": 6
+        }
+      }
+    }
+  }
+}

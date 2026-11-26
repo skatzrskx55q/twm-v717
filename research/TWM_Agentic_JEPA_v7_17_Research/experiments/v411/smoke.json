@@ -1,0 +1,10 @@
+{
+  "version": "v4.11",
+  "external_measurements": 16,
+  "unique_probe_sites": 10,
+  "repeated_sites": 6,
+  "heldout_probed": false,
+  "status": "predicted",
+  "correct_world": true,
+  "oracle_called_only_in_external_demo": true
+}

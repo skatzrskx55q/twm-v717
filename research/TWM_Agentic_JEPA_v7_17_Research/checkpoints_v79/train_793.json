@@ -1,0 +1,95 @@
+{
+  "seed": 793,
+  "steps": 470,
+  "worlds": 1500,
+  "use_aggregate": false,
+  "onpolicy": true,
+  "parent_path": "checkpoints_v78/checkpoint_781.pt",
+  "train_distribution": {
+    "worlds": 1500,
+    "positives": 3551,
+    "recalled": 3551,
+    "multiple_effect_worlds": 1160
+  },
+  "validation_distribution": {
+    "worlds": 260,
+    "positives": 608,
+    "recalled": 608,
+    "multiple_effect_worlds": 202
+  },
+  "self_state_collection": {
+    "episodes": 80,
+    "recorded": 314,
+    "mutating": 283,
+    "invalid_stopped": 57
+  },
+  "best_validation_exact": 186,
+  "log": [
+    {
+      "step": 0,
+      "validation_subset_exact": 184,
+      "total": 260
+    },
+    {
+      "step": 40,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 80,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 120,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 160,
+      "validation_subset_exact": 184,
+      "total": 260
+    },
+    {
+      "step": 200,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 240,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 280,
+      "validation_subset_exact": 184,
+      "total": 260
+    },
+    {
+      "step": 320,
+      "validation_subset_exact": 185,
+      "total": 260
+    },
+    {
+      "step": 360,
+      "validation_subset_exact": 186,
+      "total": 260
+    },
+    {
+      "step": 400,
+      "validation_subset_exact": 186,
+      "total": 260
+    },
+    {
+      "step": 440,
+      "validation_subset_exact": 184,
+      "total": 260
+    },
+    {
+      "step": 469,
+      "validation_subset_exact": 186,
+      "total": 260
+    }
+  ],
+  "seconds": 16.36
+}

@@ -1,0 +1,7 @@
+depth2                   80/80   baseline=80
+depth4                   80/80   baseline=80
+depth6_ood               80/80   baseline=80
+arity4_ood               80/80   baseline=80
+depth7_arity4_ood        80/80   baseline=80
+broken                   80/80   baseline=None
+ambiguous                80/80   baseline=None

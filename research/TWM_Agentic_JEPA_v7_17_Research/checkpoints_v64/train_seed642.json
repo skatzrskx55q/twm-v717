@@ -1,0 +1,39 @@
+{
+  "seed": 642,
+  "parent": "checkpoints_v63/joint_rollout_seed92.pt",
+  "collected": 600,
+  "ordinary": 400,
+  "epochs": 2,
+  "collection_stats": {
+    "episodes": 50,
+    "model_steps": 600,
+    "invalid_episodes": 0,
+    "changed_labels": 391,
+    "model_vs_teacher_errors": 21,
+    "initial_states": 50
+  },
+  "dev_collection_stats": {
+    "episodes": 7,
+    "model_steps": 80,
+    "invalid_episodes": 0,
+    "changed_labels": 53,
+    "model_vs_teacher_errors": 3,
+    "initial_states": 7
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "dev_ordinary_exact": 87,
+      "dev_onpolicy_exact": 75,
+      "mean_training_loss": 0.054231
+    },
+    {
+      "epoch": 2,
+      "dev_ordinary_exact": 88,
+      "dev_onpolicy_exact": 79,
+      "mean_training_loss": 0.04965
+    }
+  ],
+  "elapsed_s": 5.53,
+  "audit_seeds_reserved": ">=770000, not used in training or checkpoint selection"
+}

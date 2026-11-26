@@ -1,0 +1,32 @@
+{
+  "note": "six-condition conjunction never in v5.8 supervised pool",
+  "runs": {
+    "0": {
+      "worlds": 25,
+      "exact": 25,
+      "worlds_with_missed_pairs": 0,
+      "pair_tp": 146,
+      "pair_fp": 0,
+      "pair_fn": 0,
+      "failures": []
+    },
+    "1": {
+      "worlds": 25,
+      "exact": 25,
+      "worlds_with_missed_pairs": 0,
+      "pair_tp": 146,
+      "pair_fp": 0,
+      "pair_fn": 0,
+      "failures": []
+    },
+    "2": {
+      "worlds": 25,
+      "exact": 25,
+      "worlds_with_missed_pairs": 0,
+      "pair_tp": 146,
+      "pair_fp": 0,
+      "pair_fn": 0,
+      "failures": []
+    }
+  }
+}

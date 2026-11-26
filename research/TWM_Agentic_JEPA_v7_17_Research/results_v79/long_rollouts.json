@@ -1,0 +1,1243 @@
+{
+  "seed": 14590000,
+  "episodes": 16,
+  "horizons": [
+    45,
+    90
+  ],
+  "models": {
+    "v78_parent": {
+      "45": {
+        "completed": 0,
+        "episodes": 16,
+        "exact_steps": 43,
+        "nontrivial_steps": 67,
+        "invalid_episodes": 15,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 10,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 11,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 8,
+            "nontrivial_steps": 11,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "90": {
+        "completed": 0,
+        "episodes": 16,
+        "exact_steps": 43,
+        "nontrivial_steps": 67,
+        "invalid_episodes": 15,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 10,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 11,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 8,
+            "nontrivial_steps": 11,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      }
+    },
+    "v79_791": {
+      "45": {
+        "completed": 5,
+        "episodes": 16,
+        "exact_steps": 271,
+        "nontrivial_steps": 93,
+        "invalid_episodes": 9,
+        "details": [
+          {
+            "executed": 5,
+            "full": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 5,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 10,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 10,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 8,
+            "full": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 13,
+            "full": false,
+            "first_error": 13,
+            "exact_steps": 12,
+            "nontrivial_steps": 12,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 12,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "90": {
+        "completed": 5,
+        "episodes": 16,
+        "exact_steps": 496,
+        "nontrivial_steps": 93,
+        "invalid_episodes": 9,
+        "details": [
+          {
+            "executed": 5,
+            "full": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 5,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 10,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 10,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 8,
+            "full": false,
+            "first_error": 5,
+            "exact_steps": 4,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 13,
+            "full": false,
+            "first_error": 13,
+            "exact_steps": 12,
+            "nontrivial_steps": 12,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 12,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      }
+    },
+    "v79_792": {
+      "45": {
+        "completed": 2,
+        "episodes": 16,
+        "exact_steps": 144,
+        "nontrivial_steps": 79,
+        "invalid_episodes": 14,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 10,
+            "full": false,
+            "first_error": 10,
+            "exact_steps": 9,
+            "nontrivial_steps": 9,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 2,
+            "nontrivial_steps": 7,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 3,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 6,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 13,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 11,
+            "nontrivial_steps": 13,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "90": {
+        "completed": 2,
+        "episodes": 16,
+        "exact_steps": 234,
+        "nontrivial_steps": 79,
+        "invalid_episodes": 14,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 10,
+            "full": false,
+            "first_error": 10,
+            "exact_steps": 9,
+            "nontrivial_steps": 9,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 2,
+            "nontrivial_steps": 7,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 3,
+            "nontrivial_steps": 5,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 7,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 6,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 13,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 11,
+            "nontrivial_steps": 13,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      }
+    },
+    "v79_no_aggregate_793": {
+      "45": {
+        "completed": 2,
+        "episodes": 16,
+        "exact_steps": 128,
+        "nontrivial_steps": 68,
+        "invalid_episodes": 12,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 3,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 45,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 10,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 45,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 11,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 8,
+            "nontrivial_steps": 11,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "90": {
+        "completed": 2,
+        "episodes": 16,
+        "exact_steps": 218,
+        "nontrivial_steps": 68,
+        "invalid_episodes": 12,
+        "details": [
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 1,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 1,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 3,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": true,
+            "first_error": null,
+            "exact_steps": 90,
+            "nontrivial_steps": 2,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 12,
+            "full": false,
+            "first_error": 12,
+            "exact_steps": 11,
+            "nontrivial_steps": 10,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 6,
+            "full": false,
+            "first_error": 6,
+            "exact_steps": 5,
+            "nontrivial_steps": 6,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": false,
+            "first_error": 3,
+            "exact_steps": 2,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 2,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 2,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 1,
+            "exact_steps": 0,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 90,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 6,
+            "invalid": false,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 3,
+            "full": false,
+            "first_error": 2,
+            "exact_steps": 1,
+            "nontrivial_steps": 3,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 4,
+            "full": false,
+            "first_error": 4,
+            "exact_steps": 3,
+            "nontrivial_steps": 4,
+            "invalid": true,
+            "opposed_steps": 0
+          },
+          {
+            "executed": 11,
+            "full": false,
+            "first_error": 7,
+            "exact_steps": 8,
+            "nontrivial_steps": 11,
+            "invalid": true,
+            "opposed_steps": 0
+          }
+        ]
+      }
+    }
+  },
+  "seconds": 7.97
+}

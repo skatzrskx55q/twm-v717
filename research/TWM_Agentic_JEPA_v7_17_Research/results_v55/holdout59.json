@@ -1,0 +1,68 @@
+{
+  "novel": {
+    "reverse": {
+      "exact": 100,
+      "total": 100,
+      "changed": 96,
+      "changed_exact": 96,
+      "edit_tp": 377,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "fourth": {
+      "exact": 100,
+      "total": 100,
+      "changed": 96,
+      "changed_exact": 96,
+      "edit_tp": 377,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "samepred": {
+      "exact": 98,
+      "total": 100,
+      "changed": 96,
+      "changed_exact": 94,
+      "edit_tp": 374,
+      "edit_fp": 2,
+      "edit_fn": 0
+    }
+  },
+  "flip": {
+    "both_exact": 100,
+    "total": 100,
+    "first_exact": 100,
+    "second_exact": 100,
+    "different_predictions": 100
+  },
+  "ablations": {
+    "none": {
+      "exact": 30,
+      "total": 30,
+      "tp": 131,
+      "fp": 0,
+      "fn": 0
+    },
+    "pointer": {
+      "exact": 0,
+      "total": 30,
+      "tp": 0,
+      "fp": 0,
+      "fn": 131
+    },
+    "identity": {
+      "exact": 0,
+      "total": 30,
+      "tp": 0,
+      "fp": 0,
+      "fn": 131
+    },
+    "operation": {
+      "exact": 4,
+      "total": 30,
+      "tp": 131,
+      "fp": 59,
+      "fn": 0
+    }
+  }
+}

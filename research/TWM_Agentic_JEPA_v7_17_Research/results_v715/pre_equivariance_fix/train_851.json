@@ -1,0 +1,138 @@
+{
+  "seed": 851,
+  "parent_path": "checkpoints_v714/checkpoint_842.pt",
+  "triples": true,
+  "mode": "first_error",
+  "steps": 100,
+  "episodes": 72,
+  "length": 38,
+  "training": {
+    "episodes": 72,
+    "first_errors": 36,
+    "anchor_states": 274,
+    "hard_states": 68,
+    "omissions": 7,
+    "extras": 33,
+    "first_steps": [
+      25,
+      3,
+      20,
+      21,
+      36,
+      15,
+      16,
+      2,
+      7,
+      15,
+      5,
+      6,
+      32,
+      8,
+      4,
+      34,
+      3,
+      18,
+      7,
+      2,
+      31,
+      35,
+      14,
+      23,
+      18,
+      2,
+      27,
+      15,
+      3,
+      4,
+      3,
+      10,
+      22,
+      3,
+      23,
+      5
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 38
+  },
+  "validation_data": {
+    "episodes": 14,
+    "first_errors": 9,
+    "anchor_states": 45,
+    "hard_states": 17,
+    "omissions": 3,
+    "extras": 7,
+    "first_steps": [
+      17,
+      9,
+      3,
+      22,
+      27,
+      27,
+      13,
+      11,
+      15
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 32
+  },
+  "validation": [
+    {
+      "step": 0,
+      "val_hard": 4,
+      "val_hard_total": 17,
+      "val_anchor": 45,
+      "val_anchor_total": 45,
+      "loss": 1.08115
+    },
+    {
+      "step": 20,
+      "val_hard": 5,
+      "val_hard_total": 17,
+      "val_anchor": 45,
+      "val_anchor_total": 45,
+      "loss": 1.67808
+    },
+    {
+      "step": 40,
+      "val_hard": 13,
+      "val_hard_total": 17,
+      "val_anchor": 44,
+      "val_anchor_total": 45,
+      "loss": 0.6023
+    },
+    {
+      "step": 60,
+      "val_hard": 13,
+      "val_hard_total": 17,
+      "val_anchor": 41,
+      "val_anchor_total": 45,
+      "loss": 0.20389
+    },
+    {
+      "step": 80,
+      "val_hard": 13,
+      "val_hard_total": 17,
+      "val_anchor": 41,
+      "val_anchor_total": 45,
+      "loss": 0.13006
+    },
+    {
+      "step": 99,
+      "val_hard": 13,
+      "val_hard_total": 17,
+      "val_anchor": 40,
+      "val_anchor_total": 45,
+      "loss": 1.07361
+    }
+  ],
+  "best_validation_metric": 19.6,
+  "seconds": 24.61
+}

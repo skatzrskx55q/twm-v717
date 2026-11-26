@@ -1,0 +1,2 @@
+v64 642 {'epoch': 1, 'dev_ordinary_exact': 87, 'dev_onpolicy_exact': 75, 'mean_training_loss': 0.054231}
+v64 642 {'epoch': 2, 'dev_ordinary_exact': 88, 'dev_onpolicy_exact': 79, 'mean_training_loss': 0.04965}

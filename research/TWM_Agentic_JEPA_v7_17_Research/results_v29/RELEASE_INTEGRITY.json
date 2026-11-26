@@ -1,0 +1,18 @@
+{
+  "version": "v2.9",
+  "date": "2026-10-22",
+  "python": "3.13.5",
+  "torch": "2.10.0+cpu",
+  "tests": "131 passed",
+  "source_file_sha256": {
+    "twm_v29/predictor.py": "a55faa6712b0d9ef9492d1532223031ed87cf9e0b1c77cdf68680089d86d0549",
+    "twm_v29/train.py": "ca4c4584f7a37c4c22c188630e5d6039401aa60e09b445cc5791637d34a59c49",
+    "twm_v29/ood_data.py": "4e28aae52a3b0f3f175a3d8babc96d8b39d1b03debfe820476f8a8736ea7487f",
+    "twm_v29/baselines.py": "228b3f70a23e171d205a250f58dd2e48ebab0831484be3c03eca07fb3355dce1",
+    "twm_v29/benchmark.py": "a894fe65e7c76c3808732142d60bb420dca01d08191ab3f64127fe79a96b8bc5",
+    "tests/test_v29.py": "9939dff8740ef035df71994031ee5d80e029fe32db12047afaec85196a0fa42f",
+    "checkpoints/twm_v29_grounding.pt": "ad9d15d0580e6e341c2b2c511c678370d2882ffaf3e2d2a28216921fc1959b8c",
+    "results_v29/summary.json": "ca4659677ebc88c8d508eab7dc38b215c60e3e8acd1563852ac15d74ed43e7db",
+    "results_v29/pytest_all.log": "9229940176a578d36199f4fa811e2f2ffa3625ba6f79cfceb634aa132131a30e"
+  }
+}

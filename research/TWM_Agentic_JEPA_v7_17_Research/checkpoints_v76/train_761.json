@@ -1,0 +1,67 @@
+{
+  "seed": 761,
+  "steps": 400,
+  "worlds": 650,
+  "seconds": 5.43,
+  "train_distribution": {
+    "noop": 223,
+    "has_winner": 427,
+    "conflicts": 237
+  },
+  "validation_distribution": {
+    "noop": 44,
+    "has_winner": 86,
+    "conflicts": 45
+  },
+  "logs": [
+    {
+      "step": 0,
+      "train_loss": 4.7636,
+      "validation_choice": "1/130",
+      "validation_candidate_accuracy": 0.98786
+    },
+    {
+      "step": 60,
+      "train_loss": 0.955,
+      "validation_choice": "63/130",
+      "validation_candidate_accuracy": 0.99197
+    },
+    {
+      "step": 120,
+      "train_loss": 1.684,
+      "validation_choice": "81/130",
+      "validation_candidate_accuracy": 0.99462
+    },
+    {
+      "step": 180,
+      "train_loss": 1.0821,
+      "validation_choice": "85/130",
+      "validation_candidate_accuracy": 0.99479
+    },
+    {
+      "step": 240,
+      "train_loss": 0.8597,
+      "validation_choice": "90/130",
+      "validation_candidate_accuracy": 0.99487
+    },
+    {
+      "step": 300,
+      "train_loss": 0.7466,
+      "validation_choice": "94/130",
+      "validation_candidate_accuracy": 0.9947
+    },
+    {
+      "step": 360,
+      "train_loss": 2.6443,
+      "validation_choice": "93/130",
+      "validation_candidate_accuracy": 0.99504
+    },
+    {
+      "step": 399,
+      "train_loss": 0.8305,
+      "validation_choice": "94/130",
+      "validation_candidate_accuracy": 0.99496
+    }
+  ],
+  "chosen_best_validation_error": 0.27692307692307694
+}

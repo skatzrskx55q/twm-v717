@@ -1,0 +1,6 @@
+checkpoint checkpoints_v714/checkpoint_842.pt seed 3350000
+static 64 parent 66
+standard full 4 parent 4 first_error_avg None changes 1.0
+scrambled_ood full 0 parent 0 first_error_avg 21.5 changes 0.975
+blockmix full 0 parent 0 first_error_avg 16.0 changes 0.6222
+alternate full 3 parent 3 first_error_avg 2.0 changes 0.9972

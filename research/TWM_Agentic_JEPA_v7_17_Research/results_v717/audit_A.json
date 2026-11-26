@@ -1,0 +1,2806 @@
+{
+  "seed": 9171000,
+  "episode_count_per_schedule": 5,
+  "length": 90,
+  "static_per_scenario": 12,
+  "teacher_inference": false,
+  "statics": {
+    "compatible": {
+      "parent811": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 3,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 3,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    },
+    "resource_conflict": {
+      "parent811": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 10,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 1,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 10,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 2,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    },
+    "relation_conflict": {
+      "parent811": {
+        "exact": 10,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 2,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 10,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 2,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    },
+    "mixed": {
+      "parent811": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 1,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 1,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 1,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 1,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    },
+    "none": {
+      "parent811": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 12,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 0,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    },
+    "ordinary": {
+      "parent811": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "parent812": {
+        "exact": 8,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 4,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_871": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_872": {
+        "exact": 11,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 1,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_873": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      },
+      "v717_874": {
+        "exact": 9,
+        "total": 12,
+        "extra_effects": 0,
+        "missing_effects": 3,
+        "invalid_numeric": 0,
+        "opposed_relations": 0
+      }
+    }
+  },
+  "schedules": {
+    "standard": {
+      "reference_changes": 450,
+      "reference_change_density": 1.0,
+      "models": {
+        "parent811": {
+          "summary": {
+            "episodes": 5,
+            "complete": 5,
+            "mean_exact_prefix": 90.0,
+            "omissions": 0,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "complete": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        },
+        "parent812": {
+          "summary": {
+            "episodes": 5,
+            "complete": 4,
+            "mean_exact_prefix": 73.6,
+            "omissions": 1,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "complete": 4,
+              "omission": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        },
+        "v717_871": {
+          "summary": {
+            "episodes": 5,
+            "complete": 2,
+            "mean_exact_prefix": 48.6,
+            "omissions": 0,
+            "extras": 3,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 3,
+            "error_reasons": {
+              "extra": 3,
+              "complete": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 22,
+              "exact_steps": 21,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 22
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": 22,
+              "exact_steps": 21,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 22
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": 22,
+              "exact_steps": 21,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 22
+            }
+          ]
+        },
+        "v717_872": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 7.0,
+            "omissions": 0,
+            "extras": 5,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 5,
+            "error_reasons": {
+              "extra": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 8
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 8
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 8
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 8
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ],
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 8
+            }
+          ]
+        },
+        "v717_873": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 23.2,
+            "omissions": 0,
+            "extras": 4,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 4,
+            "error_reasons": {
+              "extra": 4,
+              "complete": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 20,
+              "exact_steps": 19,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 20
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": 3,
+              "exact_steps": 2,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 3
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 3,
+              "exact_steps": 2,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 3
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 4
+            }
+          ]
+        },
+        "v717_874": {
+          "summary": {
+            "episodes": 5,
+            "complete": 3,
+            "mean_exact_prefix": 74.0,
+            "omissions": 0,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "extra": 2,
+              "complete": 3
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": 80,
+              "exact_steps": 79,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 80
+            },
+            {
+              "seed": 9177071,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177142,
+              "schedule": "standard",
+              "amount": 3,
+              "first_error": 22,
+              "exact_steps": 21,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 22
+            },
+            {
+              "seed": 9177213,
+              "schedule": "standard",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "standard",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        }
+      }
+    },
+    "scrambled_ood": {
+      "reference_changes": 443,
+      "reference_change_density": 0.9844,
+      "models": {
+        "parent811": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 17.6,
+            "omissions": 5,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 43,
+              "exact_steps": 42,
+              "omitted": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 43
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 31,
+              "exact_steps": 30,
+              "omitted": [
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 31
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  2,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            }
+          ]
+        },
+        "parent812": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 19.2,
+            "omissions": 5,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 43,
+              "exact_steps": 42,
+              "omitted": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 43
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 3,
+              "exact_steps": 2,
+              "omitted": [
+                [
+                  0,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 3
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 44,
+              "exact_steps": 43,
+              "omitted": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 44
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 7,
+              "exact_steps": 6,
+              "omitted": [
+                [
+                  0,
+                  12
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 7
+            }
+          ]
+        },
+        "v717_871": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 17.6,
+            "omissions": 5,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 43,
+              "exact_steps": 42,
+              "omitted": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 43
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 31,
+              "exact_steps": 30,
+              "omitted": [
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 31
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  2,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            }
+          ]
+        },
+        "v717_872": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 16.2,
+            "omissions": 2,
+            "extras": 3,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 3,
+            "error_reasons": {
+              "extra": 3,
+              "omission": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 44,
+              "exact_steps": 43,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  12
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 44
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 5,
+              "exact_steps": 4,
+              "omitted": [
+                [
+                  3,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 5
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 13,
+              "exact_steps": 12,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 13
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 20,
+              "exact_steps": 19,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 20
+            }
+          ]
+        },
+        "v717_873": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 13.0,
+            "omissions": 3,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "extra": 2,
+              "omission": 3
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 24,
+              "exact_steps": 23,
+              "omitted": [],
+              "extra": [
+                [
+                  1,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 24
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  12
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 31,
+              "exact_steps": 30,
+              "omitted": [
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 31
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  2,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            }
+          ]
+        },
+        "v717_874": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 17.6,
+            "omissions": 5,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 5
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 43,
+              "exact_steps": 42,
+              "omitted": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 43
+            },
+            {
+              "seed": 9177071,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [
+                [
+                  1,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            },
+            {
+              "seed": 9177142,
+              "schedule": "scrambled_ood",
+              "amount": 3,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [
+                [
+                  3,
+                  5
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177213,
+              "schedule": "scrambled_ood",
+              "amount": 1,
+              "first_error": 31,
+              "exact_steps": 30,
+              "omitted": [
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 31
+            },
+            {
+              "seed": 9177284,
+              "schedule": "scrambled_ood",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  2,
+                  29
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            }
+          ]
+        }
+      }
+    },
+    "blockmix": {
+      "reference_changes": 276,
+      "reference_change_density": 0.6133,
+      "models": {
+        "parent811": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 30.2,
+            "omissions": 2,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 2,
+              "extra": 2,
+              "complete": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 19
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": 16,
+              "exact_steps": 15,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 11
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 21,
+              "exact_steps": 20,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 18
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 57
+            }
+          ]
+        },
+        "parent812": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 27.2,
+            "omissions": 2,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 2,
+              "complete": 1,
+              "extra": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 19
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 55
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 16,
+              "exact_steps": 15,
+              "omitted": [],
+              "extra": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 16
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 4
+            }
+          ]
+        },
+        "v717_871": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 31.2,
+            "omissions": 3,
+            "extras": 1,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 3,
+              "extra": 1,
+              "complete": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 19
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": 16,
+              "exact_steps": 15,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 11
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  1,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 22
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 57
+            }
+          ]
+        },
+        "v717_872": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 19.4,
+            "omissions": 1,
+            "extras": 3,
+            "both": 0,
+            "invalid_numeric": 1,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "extra": 3,
+              "omission": 1,
+              "complete": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  0
+                ],
+                [
+                  2,
+                  5
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 3
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 55
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 1,
+              "exact_steps": 0,
+              "omitted": [],
+              "extra": [
+                [
+                  1,
+                  5
+                ],
+                [
+                  2,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 1
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 4,
+              "exact_steps": 3,
+              "omitted": [],
+              "extra": [
+                [
+                  1,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": true,
+              "opposing_relations": false,
+              "reference_changes_prefix": 3
+            }
+          ]
+        },
+        "v717_873": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 18.4,
+            "omissions": 4,
+            "extras": 1,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 4,
+              "extra": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 19
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": 16,
+              "exact_steps": 15,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 11
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 41,
+              "exact_steps": 40,
+              "omitted": [
+                [
+                  1,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 32
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 12,
+              "exact_steps": 11,
+              "omitted": [
+                [
+                  2,
+                  12
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 10
+            }
+          ]
+        },
+        "v717_874": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 31.2,
+            "omissions": 3,
+            "extras": 1,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "omission": 3,
+              "extra": 1,
+              "complete": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 19
+            },
+            {
+              "seed": 9177071,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "blockmix",
+              "amount": 3,
+              "first_error": 16,
+              "exact_steps": 15,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 11
+            },
+            {
+              "seed": 9177213,
+              "schedule": "blockmix",
+              "amount": 1,
+              "first_error": 26,
+              "exact_steps": 25,
+              "omitted": [
+                [
+                  1,
+                  17
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 22
+            },
+            {
+              "seed": 9177284,
+              "schedule": "blockmix",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 57
+            }
+          ]
+        }
+      }
+    },
+    "alternate": {
+      "reference_changes": 449,
+      "reference_change_density": 0.9978,
+      "models": {
+        "parent811": {
+          "summary": {
+            "episodes": 5,
+            "complete": 4,
+            "mean_exact_prefix": 76.0,
+            "omissions": 1,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "complete": 4,
+              "omission": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 21,
+              "exact_steps": 20,
+              "omitted": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 21
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 89
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        },
+        "parent812": {
+          "summary": {
+            "episodes": 5,
+            "complete": 3,
+            "mean_exact_prefix": 55.8,
+            "omissions": 2,
+            "extras": 0,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 0,
+            "error_reasons": {
+              "complete": 3,
+              "omission": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  1,
+                  12
+                ],
+                [
+                  2,
+                  24
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 8
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        },
+        "v717_871": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 36.4,
+            "omissions": 2,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "complete": 1,
+              "omission": 2,
+              "extra": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": 51,
+              "exact_steps": 50,
+              "omitted": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 50
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 30,
+              "exact_steps": 29,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 30
+            }
+          ]
+        },
+        "v717_872": {
+          "summary": {
+            "episodes": 5,
+            "complete": 2,
+            "mean_exact_prefix": 42.4,
+            "omissions": 1,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "extra": 2,
+              "omission": 1,
+              "complete": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 5,
+              "exact_steps": 4,
+              "omitted": [],
+              "extra": [
+                [
+                  2,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 5
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 2,
+              "exact_steps": 1,
+              "omitted": [
+                [
+                  2,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 2
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 89
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 28,
+              "exact_steps": 27,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 28
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            }
+          ]
+        },
+        "v717_873": {
+          "summary": {
+            "episodes": 5,
+            "complete": 0,
+            "mean_exact_prefix": 6.0,
+            "omissions": 1,
+            "extras": 4,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 4,
+            "error_reasons": {
+              "extra": 4,
+              "omission": 1
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": 8,
+              "exact_steps": 7,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  0
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 7
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 6
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 6,
+              "exact_steps": 5,
+              "omitted": [],
+              "extra": [
+                [
+                  1,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 6
+            }
+          ]
+        },
+        "v717_874": {
+          "summary": {
+            "episodes": 5,
+            "complete": 1,
+            "mean_exact_prefix": 47.2,
+            "omissions": 2,
+            "extras": 2,
+            "both": 0,
+            "invalid_numeric": 0,
+            "opposing_relations": 2,
+            "error_reasons": {
+              "complete": 1,
+              "omission": 2,
+              "extra": 2
+            }
+          },
+          "cases": [
+            {
+              "seed": 9177000,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": null,
+              "exact_steps": 90,
+              "omitted": [],
+              "extra": [],
+              "reason": "complete",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 90
+            },
+            {
+              "seed": 9177071,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 9,
+              "exact_steps": 8,
+              "omitted": [
+                [
+                  3,
+                  0
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 9
+            },
+            {
+              "seed": 9177142,
+              "schedule": "alternate",
+              "amount": 3,
+              "first_error": 51,
+              "exact_steps": 50,
+              "omitted": [
+                [
+                  1,
+                  12
+                ]
+              ],
+              "extra": [],
+              "reason": "omission",
+              "invalid_numeric": false,
+              "opposing_relations": false,
+              "reference_changes_prefix": 50
+            },
+            {
+              "seed": 9177213,
+              "schedule": "alternate",
+              "amount": 1,
+              "first_error": 54,
+              "exact_steps": 53,
+              "omitted": [],
+              "extra": [
+                [
+                  0,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 54
+            },
+            {
+              "seed": 9177284,
+              "schedule": "alternate",
+              "amount": 2,
+              "first_error": 36,
+              "exact_steps": 35,
+              "omitted": [],
+              "extra": [
+                [
+                  1,
+                  17
+                ]
+              ],
+              "reason": "extra",
+              "invalid_numeric": false,
+              "opposing_relations": true,
+              "reference_changes_prefix": 36
+            }
+          ]
+        }
+      }
+    }
+  }
+}

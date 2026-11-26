@@ -1,0 +1,78 @@
+{
+  "version": "5.6 research",
+  "initial_facts": 15,
+  "steps": [
+    {
+      "action": "Action(name='unlock', args=('Anna',))",
+      "fact_count": 15,
+      "added": [],
+      "removed": []
+    },
+    {
+      "action": "Action(name='take', args=('Anna',))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='holds', args=('Anna', 'red'))"
+      ],
+      "removed": [
+        "Atom(pred='available', args=('red',))"
+      ]
+    },
+    {
+      "action": "Action(name='unlock', args=('Anna',))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='opened', args=('north',))"
+      ],
+      "removed": [
+        "Atom(pred='locked', args=('north',))"
+      ]
+    },
+    {
+      "action": "Action(name='transfer', args=('Anna', 'Ben'))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='holds', args=('Ben', 'red'))"
+      ],
+      "removed": [
+        "Atom(pred='holds', args=('Anna', 'red'))"
+      ]
+    },
+    {
+      "action": "Action(name='unlock', args=('Anna',))",
+      "fact_count": 15,
+      "added": [],
+      "removed": []
+    },
+    {
+      "action": "Action(name='unlock', args=('Ben',))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='opened', args=('west',))"
+      ],
+      "removed": [
+        "Atom(pred='locked', args=('west',))"
+      ]
+    },
+    {
+      "action": "Action(name='take', args=('Ben',))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='holds', args=('Ben', 'blue'))"
+      ],
+      "removed": [
+        "Atom(pred='available', args=('blue',))"
+      ]
+    },
+    {
+      "action": "Action(name='unlock', args=('Ben',))",
+      "fact_count": 15,
+      "added": [
+        "Atom(pred='opened', args=('east',))"
+      ],
+      "removed": [
+        "Atom(pred='locked', args=('east',))"
+      ]
+    }
+  ]
+}

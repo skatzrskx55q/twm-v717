@@ -1,0 +1,38 @@
+{
+  "seed": 2120000,
+  "total": 135,
+  "models": {
+    "821": {
+      "exact": 118,
+      "parent_exact": 118,
+      "changed_predictions": 0,
+      "corrected": 0,
+      "damaged": 0,
+      "invalid_numeric": 1
+    },
+    "822": {
+      "exact": 110,
+      "parent_exact": 110,
+      "changed_predictions": 0,
+      "corrected": 0,
+      "damaged": 0,
+      "invalid_numeric": 19
+    },
+    "823": {
+      "exact": 123,
+      "parent_exact": 123,
+      "changed_predictions": 0,
+      "corrected": 0,
+      "damaged": 0,
+      "invalid_numeric": 1
+    },
+    "824": {
+      "exact": 124,
+      "parent_exact": 122,
+      "changed_predictions": 2,
+      "corrected": 2,
+      "damaged": 0,
+      "invalid_numeric": 1
+    }
+  }
+}

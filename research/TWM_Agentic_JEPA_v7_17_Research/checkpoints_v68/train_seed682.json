@@ -1,0 +1,47 @@
+{
+  "seed": 682,
+  "parent": "checkpoints_v65/joint_mixed_seed655.pt",
+  "training_counts": {
+    "ordinary": 450,
+    "paired_base_worlds": 160,
+    "boundary": 180,
+    "onpolicy": 300
+  },
+  "onpolicy_stats": {
+    "episodes": 26,
+    "model_steps": 300,
+    "invalid_episodes": 1,
+    "changed_labels": 192,
+    "model_vs_teacher_errors": 8,
+    "initial_states": 26
+  },
+  "epochs": 3,
+  "selection": "dev ordinary + dev counterfactual; no heldout rollouts in selection",
+  "history": [
+    {
+      "epoch": 1,
+      "mean_loss": 0.005238,
+      "dev_ordinary": 99,
+      "dev_ordinary_total": 100,
+      "dev_paired": 119,
+      "dev_paired_total": 120
+    },
+    {
+      "epoch": 2,
+      "mean_loss": 0.005215,
+      "dev_ordinary": 99,
+      "dev_ordinary_total": 100,
+      "dev_paired": 119,
+      "dev_paired_total": 120
+    },
+    {
+      "epoch": 3,
+      "mean_loss": 0.005127,
+      "dev_ordinary": 99,
+      "dev_ordinary_total": 100,
+      "dev_paired": 119,
+      "dev_paired_total": 120
+    }
+  ],
+  "seconds": 11.26
+}

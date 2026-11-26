@@ -1,0 +1,76 @@
+{
+  "seed": 774,
+  "steps": 1250,
+  "worlds": 1250,
+  "seconds": 31.49,
+  "train_distribution": {
+    "total_positive": 3611,
+    "retrieval_matched": 3611,
+    "directed_pair_conflicts": 1055
+  },
+  "training_scenarios": [
+    "resource_conflict",
+    "relation_conflict",
+    "compatible",
+    "mixed"
+  ],
+  "logs": [
+    {
+      "step": 0,
+      "validation_exact": "26/240"
+    },
+    {
+      "step": 100,
+      "validation_exact": "79/240"
+    },
+    {
+      "step": 200,
+      "validation_exact": "109/240"
+    },
+    {
+      "step": 300,
+      "validation_exact": "122/240"
+    },
+    {
+      "step": 400,
+      "validation_exact": "117/240"
+    },
+    {
+      "step": 500,
+      "validation_exact": "142/240"
+    },
+    {
+      "step": 600,
+      "validation_exact": "147/240"
+    },
+    {
+      "step": 700,
+      "validation_exact": "137/240"
+    },
+    {
+      "step": 800,
+      "validation_exact": "151/240"
+    },
+    {
+      "step": 900,
+      "validation_exact": "148/240"
+    },
+    {
+      "step": 1000,
+      "validation_exact": "161/240"
+    },
+    {
+      "step": 1100,
+      "validation_exact": "134/240"
+    },
+    {
+      "step": 1200,
+      "validation_exact": "163/240"
+    },
+    {
+      "step": 1249,
+      "validation_exact": "139/240"
+    }
+  ],
+  "best_validation_exact": 163
+}

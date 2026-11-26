@@ -1,0 +1,6 @@
+multihop 1/900 loss=0.6375 mean_50=0.6375
+multihop 200/900 loss=0.0002 mean_50=0.0014
+multihop 400/900 loss=0.0000 mean_50=0.0004
+multihop 600/900 loss=0.0000 mean_50=0.0002
+multihop 800/900 loss=0.0000 mean_50=0.0001
+multihop 900/900 loss=0.0000 mean_50=0.0000

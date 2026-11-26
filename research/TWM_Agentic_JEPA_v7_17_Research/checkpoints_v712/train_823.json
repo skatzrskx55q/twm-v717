@@ -1,0 +1,120 @@
+{
+  "seed": 823,
+  "mode": "control",
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "steps": 260,
+  "episodes": 28,
+  "length": 24,
+  "train_cases": 888,
+  "main": {
+    "episodes": 28,
+    "examples": 672,
+    "teacher_changed": 672,
+    "invalid_rollout_stops": 0,
+    "by_schedule": {
+      "standard": {
+        "examples": 672,
+        "teacher_changed": 672
+      }
+    }
+  },
+  "self_rollout": {
+    "episodes": 9,
+    "examples": 216,
+    "teacher_changed": 216,
+    "invalid_rollout_stops": 0,
+    "by_schedule": {
+      "standard": {
+        "examples": 216,
+        "teacher_changed": 216
+      }
+    }
+  },
+  "validation_best_score": 203.2,
+  "validation_logs": [
+    {
+      "step": 0,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 115,
+      "mixed_total": 128,
+      "loss": 0.07022
+    },
+    {
+      "step": 30,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 117,
+      "mixed_total": 128,
+      "loss": 0.08152
+    },
+    {
+      "step": 60,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 120,
+      "mixed_total": 128,
+      "loss": 0.02304
+    },
+    {
+      "step": 90,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 118,
+      "mixed_total": 128,
+      "loss": 0.03449
+    },
+    {
+      "step": 120,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 117,
+      "mixed_total": 128,
+      "loss": 0.02537
+    },
+    {
+      "step": 150,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 116,
+      "mixed_total": 128,
+      "loss": 0.0015
+    },
+    {
+      "step": 180,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 117,
+      "mixed_total": 128,
+      "loss": 0.00898
+    },
+    {
+      "step": 210,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 113,
+      "mixed_total": 128,
+      "loss": 0.00601
+    },
+    {
+      "step": 240,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 113,
+      "mixed_total": 128,
+      "loss": 0.00227
+    },
+    {
+      "step": 259,
+      "regular_exact": 128,
+      "regular_total": 128,
+      "mixed_exact": 115,
+      "mixed_total": 128,
+      "loss": 0.01095
+    }
+  ],
+  "seconds": 11.41,
+  "train_schedules": [
+    "standard"
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "checkpoints_v68/local_seed682.pt": {
+    "full90": 1,
+    "exact90": 306,
+    "rollouts90": [
+      {
+        "seed": 2740001,
+        "length": 90,
+        "steps_run": 90,
+        "exact_steps": 36,
+        "full": false,
+        "first_error": 8,
+        "invalid_halt": null,
+        "changed_actions": 67
+      },
+      {
+        "seed": 2740002,
+        "length": 90,
+        "steps_run": 90,
+        "exact_steps": 90,
+        "full": true,
+        "first_error": null,
+        "invalid_halt": null,
+        "changed_actions": 67
+      },
+      {
+        "seed": 2740003,
+        "length": 90,
+        "steps_run": 53,
+        "exact_steps": 38,
+        "full": false,
+        "first_error": 39,
+        "invalid_halt": 53,
+        "changed_actions": 39
+      },
+      {
+        "seed": 2740004,
+        "length": 90,
+        "steps_run": 77,
+        "exact_steps": 11,
+        "full": false,
+        "first_error": 12,
+        "invalid_halt": 77,
+        "changed_actions": 57
+      },
+      {
+        "seed": 2740005,
+        "length": 90,
+        "steps_run": 90,
+        "exact_steps": 87,
+        "full": false,
+        "first_error": 88,
+        "invalid_halt": null,
+        "changed_actions": 67
+      },
+      {
+        "seed": 2740006,
+        "length": 90,
+        "steps_run": 54,
+        "exact_steps": 14,
+        "full": false,
+        "first_error": 15,
+        "invalid_halt": 54,
+        "changed_actions": 40
+      },
+      {
+        "seed": 2740007,
+        "length": 90,
+        "steps_run": 90,
+        "exact_steps": 1,
+        "full": false,
+        "first_error": 2,
+        "invalid_halt": null,
+        "changed_actions": 67
+      },
+      {
+        "seed": 2740008,
+        "length": 90,
+        "steps_run": 53,
+        "exact_steps": 29,
+        "full": false,
+        "first_error": 30,
+        "invalid_halt": 53,
+        "changed_actions": 39
+      }
+    ]
+  }
+}

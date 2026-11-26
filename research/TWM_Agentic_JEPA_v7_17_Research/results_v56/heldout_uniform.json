@@ -1,0 +1,423 @@
+{
+  "version": "v5.6",
+  "data_splits": "Quick audit 90M-97M; training seeds 0-1M; see earlier larger split results",
+  "models": {
+    "60": {
+      "conflicts": {
+        "exact": 20,
+        "total": 20,
+        "changes": 18,
+        "changed_exact": 18,
+        "no_ops": 2,
+        "no_op_exact": 2,
+        "edit_tp": 62,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "old_samepred": {
+        "exact": 30,
+        "total": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 133,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "unseen_samepred": {
+        "exact": 20,
+        "total": 20,
+        "changes": 17,
+        "changed_exact": 17,
+        "no_ops": 3,
+        "no_op_exact": 3,
+        "edit_tp": 53,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_baseline": {
+        "exact": 20,
+        "total": 20,
+        "changes": 20,
+        "changed_exact": 20,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 64,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_flip": {
+        "both_exact": 20,
+        "discriminating_pairs": 20
+      },
+      "pairs": {
+        "doors": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_pair": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_swapped": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_quad": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_alias": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 47,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "reversed_conditions": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "law_swap": {
+          "both_exact": 14,
+          "discriminating": 14,
+          "different_predictions": 14
+        }
+      },
+      "pair_ablation": {
+        "baseline_exact": 20,
+        "ablated_exact": 5,
+        "total": 20,
+        "different_predictions": 15
+      },
+      "cyclic_rollout": {
+        "correct": 24,
+        "total": 24,
+        "true_changes": 22
+      },
+      "eleven_entities": {
+        "exact": 20,
+        "total": 20,
+        "true_changes": 20
+      }
+    },
+    "61": {
+      "conflicts": {
+        "exact": 20,
+        "total": 20,
+        "changes": 18,
+        "changed_exact": 18,
+        "no_ops": 2,
+        "no_op_exact": 2,
+        "edit_tp": 62,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "old_samepred": {
+        "exact": 30,
+        "total": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 133,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "unseen_samepred": {
+        "exact": 20,
+        "total": 20,
+        "changes": 17,
+        "changed_exact": 17,
+        "no_ops": 3,
+        "no_op_exact": 3,
+        "edit_tp": 53,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_baseline": {
+        "exact": 20,
+        "total": 20,
+        "changes": 20,
+        "changed_exact": 20,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 64,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_flip": {
+        "both_exact": 20,
+        "discriminating_pairs": 20
+      },
+      "pairs": {
+        "doors": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_pair": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_swapped": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_quad": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_alias": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 47,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "reversed_conditions": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "law_swap": {
+          "both_exact": 14,
+          "discriminating": 14,
+          "different_predictions": 14
+        }
+      },
+      "pair_ablation": {
+        "baseline_exact": 20,
+        "ablated_exact": 5,
+        "total": 20,
+        "different_predictions": 15
+      },
+      "cyclic_rollout": {
+        "correct": 24,
+        "total": 24,
+        "true_changes": 22
+      },
+      "eleven_entities": {
+        "exact": 20,
+        "total": 20,
+        "true_changes": 20
+      }
+    },
+    "62": {
+      "conflicts": {
+        "exact": 20,
+        "total": 20,
+        "changes": 18,
+        "changed_exact": 18,
+        "no_ops": 2,
+        "no_op_exact": 2,
+        "edit_tp": 62,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "old_samepred": {
+        "exact": 30,
+        "total": 30,
+        "changes": 30,
+        "changed_exact": 30,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 133,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "unseen_samepred": {
+        "exact": 20,
+        "total": 20,
+        "changes": 17,
+        "changed_exact": 17,
+        "no_ops": 3,
+        "no_op_exact": 3,
+        "edit_tp": 53,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_baseline": {
+        "exact": 20,
+        "total": 20,
+        "changes": 20,
+        "changed_exact": 20,
+        "no_ops": 0,
+        "no_op_exact": 0,
+        "edit_tp": 64,
+        "edit_fp": 0,
+        "edit_fn": 0
+      },
+      "single_flip": {
+        "both_exact": 20,
+        "discriminating_pairs": 20
+      },
+      "pairs": {
+        "doors": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_pair": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_swapped": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_quad": {
+          "exact": 20,
+          "total": 20,
+          "changed": 16,
+          "changed_exact": 16,
+          "no_op": 4,
+          "noop_exact": 4,
+          "edit_tp": 43,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "rel_alias": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 47,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "reversed_conditions": {
+          "exact": 20,
+          "total": 20,
+          "changed": 17,
+          "changed_exact": 17,
+          "no_op": 3,
+          "noop_exact": 3,
+          "edit_tp": 56,
+          "edit_fp": 0,
+          "edit_fn": 0
+        },
+        "law_swap": {
+          "both_exact": 14,
+          "discriminating": 14,
+          "different_predictions": 14
+        }
+      },
+      "pair_ablation": {
+        "baseline_exact": 20,
+        "ablated_exact": 5,
+        "total": 20,
+        "different_predictions": 15
+      },
+      "cyclic_rollout": {
+        "correct": 24,
+        "total": 24,
+        "true_changes": 22
+      },
+      "eleven_entities": {
+        "exact": 20,
+        "total": 20,
+        "true_changes": 20
+      }
+    }
+  }
+}

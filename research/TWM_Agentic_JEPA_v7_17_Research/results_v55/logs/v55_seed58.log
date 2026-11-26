@@ -1,0 +1,125 @@
+{
+  "version": "v5.5 research",
+  "seed": 58,
+  "steps": 330,
+  "batch": 5,
+  "pointer_source": "checkpoints/v54_seed56_pretrained.pt",
+  "freeze_pointer": true,
+  "training_trace": [
+    [
+      0,
+      1.05708
+    ],
+    [
+      25,
+      0.91144
+    ],
+    [
+      50,
+      0.45108
+    ],
+    [
+      75,
+      0.14731
+    ],
+    [
+      100,
+      0.12518
+    ],
+    [
+      125,
+      0.05102
+    ],
+    [
+      150,
+      0.0422
+    ],
+    [
+      175,
+      0.00465
+    ],
+    [
+      200,
+      0.0104
+    ],
+    [
+      225,
+      0.00592
+    ],
+    [
+      250,
+      0.0206
+    ],
+    [
+      275,
+      0.00466
+    ],
+    [
+      300,
+      0.0015
+    ],
+    [
+      325,
+      0.00047
+    ],
+    [
+      329,
+      0.00188
+    ]
+  ],
+  "evaluation": {
+    "familiar": {
+      "exact": 100,
+      "total": 100,
+      "change_exact": 88,
+      "changes": 88,
+      "no_op_exact": 12,
+      "no_ops": 12,
+      "edit_tp": 274,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 420.1
+    },
+    "unseen_repeated": {
+      "exact": 100,
+      "total": 100,
+      "change_exact": 100,
+      "changes": 100,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 852,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "unseen_four": {
+      "exact": 100,
+      "total": 100,
+      "change_exact": 100,
+      "changes": 100,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 1047,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "unseen_single": {
+      "exact": 100,
+      "total": 100,
+      "change_exact": 100,
+      "changes": 100,
+      "no_op_exact": 0,
+      "no_ops": 0,
+      "edit_tp": 942,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "mean_pairs": 251.0
+    },
+    "eight_step_rollout": {
+      "correct_steps": 8,
+      "steps": 8,
+      "all_exact": true
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "seed": 731,
+  "parent": "checkpoints_v72/checkpoint_722.pt",
+  "steps": 360,
+  "ablation": false,
+  "per_domain": 120,
+  "train_worlds": 360,
+  "domains": [
+    "rooms",
+    "factory",
+    "warehouse"
+  ],
+  "training_amounts": [
+    1,
+    2,
+    3
+  ],
+  "seconds": 3.99,
+  "loss": [
+    {
+      "step": 0,
+      "loss": 0.0001
+    },
+    {
+      "step": 60,
+      "loss": 0.00011
+    },
+    {
+      "step": 120,
+      "loss": 0.00992
+    },
+    {
+      "step": 180,
+      "loss": 0.00106
+    },
+    {
+      "step": 240,
+      "loss": 0.00048
+    },
+    {
+      "step": 300,
+      "loss": 0.04486
+    },
+    {
+      "step": 359,
+      "loss": 0.00012
+    }
+  ]
+}

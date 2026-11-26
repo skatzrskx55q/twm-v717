@@ -1,0 +1,66 @@
+{
+  "seed671_all": {
+    "ordinary": 157,
+    "boundary": 91,
+    "full45": 2,
+    "exact45": 361,
+    "full90": 0,
+    "exact90": 250
+  },
+  "seed671_disable_edge": {
+    "ordinary": 157,
+    "boundary": 91,
+    "full45": 3,
+    "exact45": 373,
+    "full90": 0,
+    "exact90": 327
+  },
+  "seed671_disable_sign": {
+    "ordinary": 157,
+    "boundary": 91,
+    "full45": 2,
+    "exact45": 361,
+    "full90": 0,
+    "exact90": 250
+  },
+  "seed671_disable_event": {
+    "ordinary": 157,
+    "boundary": 91,
+    "full45": 2,
+    "exact45": 361,
+    "full90": 0,
+    "exact90": 250
+  },
+  "seed672_all": {
+    "ordinary": 155,
+    "boundary": 91,
+    "full45": 0,
+    "exact45": 174,
+    "full90": 0,
+    "exact90": 91
+  },
+  "seed672_disable_edge": {
+    "ordinary": 157,
+    "boundary": 91,
+    "full45": 3,
+    "exact45": 384,
+    "full90": 0,
+    "exact90": 246
+  },
+  "seed672_disable_sign": {
+    "ordinary": 155,
+    "boundary": 91,
+    "full45": 0,
+    "exact45": 174,
+    "full90": 0,
+    "exact90": 91
+  },
+  "seed672_disable_event": {
+    "ordinary": 155,
+    "boundary": 93,
+    "full45": 0,
+    "exact45": 174,
+    "full90": 0,
+    "exact90": 91
+  }
+}

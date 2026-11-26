@@ -1,0 +1,542 @@
+{
+  "version": "2.7",
+  "seed": 27113,
+  "n_per_scenario": 150,
+  "synthetic_distributions": "opaque predicates and IDs held out by split prefix",
+  "not_causal_identification": "matched controls required for interpreting effects",
+  "scenarios": {
+    "standard": {
+      "neural": {
+        "cases": 150,
+        "exact": 46,
+        "exact_rate": 0.3067,
+        "precision": 0.6438,
+        "recall": 1.0,
+        "false_positives": 166,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 36,
+        "exact_rate": 0.24,
+        "precision": 0.7149,
+        "recall": 0.5933,
+        "false_positives": 71,
+        "missed_effects": 122,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 9,
+        "exact_rate": 0.06,
+        "precision": 0.4527,
+        "recall": 0.99,
+        "false_positives": 359,
+        "missed_effects": 3,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.357,
+        "recall": 0.9067,
+        "false_positives": 490,
+        "missed_effects": 28,
+        "abstentions": 0,
+        "unseen_templates": 28
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 2,
+        "exact_rate": 0.0133,
+        "precision": 0.3409,
+        "recall": 1.0,
+        "false_positives": 580,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "dense": {
+      "neural": {
+        "cases": 150,
+        "exact": 13,
+        "exact_rate": 0.0867,
+        "precision": 0.4666,
+        "recall": 1.0,
+        "false_positives": 343,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 10,
+        "exact_rate": 0.0667,
+        "precision": 0.4521,
+        "recall": 0.3933,
+        "false_positives": 143,
+        "missed_effects": 182,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2383,
+        "recall": 0.9667,
+        "false_positives": 927,
+        "missed_effects": 10,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1639,
+        "recall": 0.88,
+        "false_positives": 1347,
+        "missed_effects": 36,
+        "abstentions": 0,
+        "unseen_templates": 36
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.171,
+        "recall": 0.9967,
+        "false_positives": 1450,
+        "missed_effects": 1,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "shifted": {
+      "neural": {
+        "cases": 150,
+        "exact": 6,
+        "exact_rate": 0.04,
+        "precision": 0.4194,
+        "recall": 0.9967,
+        "false_positives": 414,
+        "missed_effects": 1,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 14,
+        "exact_rate": 0.0933,
+        "precision": 0.4472,
+        "recall": 0.4233,
+        "false_positives": 157,
+        "missed_effects": 173,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2196,
+        "recall": 0.97,
+        "false_positives": 1034,
+        "missed_effects": 9,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1893,
+        "recall": 0.8167,
+        "false_positives": 1049,
+        "missed_effects": 55,
+        "abstentions": 0,
+        "unseen_templates": 55
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1879,
+        "recall": 0.9967,
+        "false_positives": 1292,
+        "missed_effects": 1,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "control_copy": {
+      "neural": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 91,
+        "exact_rate": 0.6067,
+        "precision": 1.0,
+        "recall": 0.7733,
+        "false_positives": 0,
+        "missed_effects": 68,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1941,
+        "recall": 0.9633,
+        "false_positives": 1200,
+        "missed_effects": 11,
+        "abstentions": 0,
+        "unseen_templates": 11
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2,
+        "recall": 1.0,
+        "false_positives": 1200,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "paired_dense": {
+      "neural": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 26,
+        "exact_rate": 0.1733,
+        "precision": 1.0,
+        "recall": 0.4267,
+        "false_positives": 0,
+        "missed_effects": 172,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 141,
+        "exact_rate": 0.94,
+        "precision": 1.0,
+        "recall": 0.9667,
+        "false_positives": 0,
+        "missed_effects": 10,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_difference": {
+        "cases": 150,
+        "exact": 141,
+        "exact_rate": 0.94,
+        "precision": 1.0,
+        "recall": 0.9667,
+        "false_positives": 0,
+        "missed_effects": 10,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_any": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1903,
+        "recall": 0.8667,
+        "false_positives": 1106,
+        "missed_effects": 40,
+        "abstentions": 0,
+        "unseen_templates": 40
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1723,
+        "recall": 0.9933,
+        "false_positives": 1432,
+        "missed_effects": 2,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "lost_pair_metadata": {
+        "cases": 150,
+        "exact": 149,
+        "exact_rate": 0.9933,
+        "precision": 1.0,
+        "recall": 0.9967,
+        "false_positives": 0,
+        "missed_effects": 1,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "paired_shifted": {
+      "neural": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 21,
+        "exact_rate": 0.14,
+        "precision": 1.0,
+        "recall": 0.4133,
+        "false_positives": 0,
+        "missed_effects": 176,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 143,
+        "exact_rate": 0.9533,
+        "precision": 1.0,
+        "recall": 0.9767,
+        "false_positives": 0,
+        "missed_effects": 7,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_difference": {
+        "cases": 150,
+        "exact": 143,
+        "exact_rate": 0.9533,
+        "precision": 1.0,
+        "recall": 0.9767,
+        "false_positives": 0,
+        "missed_effects": 7,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_any": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 2,
+        "exact_rate": 0.0133,
+        "precision": 0.3452,
+        "recall": 0.8433,
+        "false_positives": 480,
+        "missed_effects": 47,
+        "abstentions": 0,
+        "unseen_templates": 47
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.311,
+        "recall": 0.99,
+        "false_positives": 658,
+        "missed_effects": 3,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "lost_pair_metadata": {
+        "cases": 150,
+        "exact": 149,
+        "exact_rate": 0.9933,
+        "precision": 1.0,
+        "recall": 0.9967,
+        "false_positives": 0,
+        "missed_effects": 1,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "paired_control_copy": {
+      "neural": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 104,
+        "exact_rate": 0.6933,
+        "precision": 1.0,
+        "recall": 0.8133,
+        "false_positives": 0,
+        "missed_effects": 56,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_difference": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "paired_any": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "one_acted": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.1952,
+        "recall": 0.97,
+        "false_positives": 1200,
+        "missed_effects": 9,
+        "abstentions": 0,
+        "unseen_templates": 9
+      },
+      "without_controls": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2,
+        "recall": 1.0,
+        "false_positives": 1200,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "lost_pair_metadata": {
+        "cases": 150,
+        "exact": 150,
+        "exact_rate": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "false_positives": 0,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    },
+    "observational": {
+      "neural": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2222,
+        "recall": 1.0,
+        "false_positives": 1050,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "intersection": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2222,
+        "recall": 1.0,
+        "false_positives": 1050,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      },
+      "majority": {
+        "cases": 150,
+        "exact": 0,
+        "exact_rate": 0.0,
+        "precision": 0.2222,
+        "recall": 1.0,
+        "false_positives": 1050,
+        "missed_effects": 0,
+        "abstentions": 0,
+        "unseen_templates": 0
+      }
+    }
+  }
+}

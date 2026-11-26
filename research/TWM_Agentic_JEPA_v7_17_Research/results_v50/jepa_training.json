@@ -1,0 +1,59 @@
+{
+  "name": "jepa",
+  "seed": 13,
+  "epochs": 3,
+  "train_count": 4500,
+  "validation_count": 280,
+  "validation_seed_start": 75000,
+  "best_validation_exact": 280,
+  "best_flip_f1": 1.0,
+  "jepa_weight": 0.15,
+  "edges_off": false,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 31.19,
+      "edit": 28.153,
+      "jepa": 20.248,
+      "threshold": 0.35,
+      "validation": {
+        "exact": 203,
+        "worlds": 280,
+        "exact_rate": 0.725,
+        "flip_precision": 0.8144,
+        "flip_recall": 0.8881,
+        "flip_f1": 0.8497
+      }
+    },
+    {
+      "epoch": 2,
+      "loss": 6.176,
+      "edit": 5.393,
+      "jepa": 5.224,
+      "threshold": 0.35,
+      "validation": {
+        "exact": 280,
+        "worlds": 280,
+        "exact_rate": 1.0,
+        "flip_precision": 1.0,
+        "flip_recall": 1.0,
+        "flip_f1": 1.0
+      }
+    },
+    {
+      "epoch": 3,
+      "loss": 1.445,
+      "edit": 0.881,
+      "jepa": 3.755,
+      "threshold": 0.35,
+      "validation": {
+        "exact": 279,
+        "worlds": 280,
+        "exact_rate": 0.9964285714285714,
+        "flip_precision": 0.9976,
+        "flip_recall": 1.0,
+        "flip_f1": 0.9988
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+linked L 4 hop (1, 4) neural final 1.0 all prefixes 1.0 teacher_forced step 1.0 symbolic not run (separate control)
+linked L 6 hop (1, 4) neural final 1.0 all prefixes 1.0 teacher_forced step 1.0 symbolic not run (separate control)
+linked_rule_switch L 6 hop (1, 4) neural final 1.0 all prefixes 1.0 teacher_forced step 1.0 symbolic not run (separate control)
+linked L 8 hop (5, 8) neural final 1.0 all prefixes 1.0 teacher_forced step 1.0 symbolic not run (separate control)
+independent L 6 hop (1, 4) neural final 1.0 all prefixes 1.0 teacher_forced step 1.0 symbolic not run (separate control)

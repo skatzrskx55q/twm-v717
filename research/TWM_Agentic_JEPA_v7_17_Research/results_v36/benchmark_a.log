@@ -1,0 +1,62 @@
+{
+  "1_effects": {
+    "v36_rule": 44,
+    "v36_effects": 49,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "3_effects": {
+    "v36_rule": 48,
+    "v36_effects": 50,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "5_effects": {
+    "v36_rule": 47,
+    "v36_effects": 50,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "6_effects": {
+    "v36_rule": 48,
+    "v36_effects": 49,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "8_effects": {
+    "v36_rule": 45,
+    "v36_effects": 50,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "4_effects_confounded": {
+    "v36_rule": 25,
+    "v36_effects": 27,
+    "baseline_effects": 27,
+    "witnessed": 50
+  },
+  "6_effects_confounded": {
+    "v36_rule": 22,
+    "v36_effects": 22,
+    "baseline_effects": 23,
+    "witnessed": 50
+  },
+  "8_effects_confounded": {
+    "v36_rule": 25,
+    "v36_effects": 28,
+    "baseline_effects": 28,
+    "witnessed": 50
+  },
+  "6_effects_four_conditions": {
+    "v36_rule": 0,
+    "v36_effects": 49,
+    "baseline_effects": 50,
+    "witnessed": 50
+  },
+  "6_effects_four_conditions_six_failure_trials": {
+    "v36_rule": 47,
+    "v36_effects": 50,
+    "baseline_effects": 50,
+    "witnessed": 50
+  }
+}

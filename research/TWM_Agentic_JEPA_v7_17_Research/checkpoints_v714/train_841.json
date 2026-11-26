@@ -1,0 +1,108 @@
+{
+  "seed": 841,
+  "mode": "first_error",
+  "steps": 75,
+  "episodes": 24,
+  "length": 40,
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "training": {
+    "episodes": 24,
+    "first_errors": 17,
+    "anchor_states": 67,
+    "hard_states": 32,
+    "omissions": 10,
+    "extras": 7,
+    "first_steps": [
+      25,
+      9,
+      14,
+      30,
+      2,
+      6,
+      19,
+      2,
+      27,
+      29,
+      2,
+      23,
+      14,
+      3,
+      25,
+      27,
+      4
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ]
+  },
+  "validation_data": {
+    "episodes": 12,
+    "first_errors": 9,
+    "anchor_states": 32,
+    "hard_states": 18,
+    "omissions": 8,
+    "extras": 1,
+    "first_steps": [
+      12,
+      3,
+      4,
+      36,
+      14,
+      6,
+      11,
+      4,
+      4
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ]
+  },
+  "validation": [
+    {
+      "step": 0,
+      "val_hard": 7,
+      "val_hard_total": 18,
+      "val_anchor": 32,
+      "val_anchor_total": 32,
+      "loss": 1.1013
+    },
+    {
+      "step": 20,
+      "val_hard": 7,
+      "val_hard_total": 18,
+      "val_anchor": 32,
+      "val_anchor_total": 32,
+      "loss": 1.5022
+    },
+    {
+      "step": 40,
+      "val_hard": 7,
+      "val_hard_total": 18,
+      "val_anchor": 32,
+      "val_anchor_total": 32,
+      "loss": 0.1145
+    },
+    {
+      "step": 60,
+      "val_hard": 7,
+      "val_hard_total": 18,
+      "val_anchor": 32,
+      "val_anchor_total": 32,
+      "loss": 1.2018
+    },
+    {
+      "step": 74,
+      "val_hard": 9,
+      "val_hard_total": 18,
+      "val_anchor": 32,
+      "val_anchor_total": 32,
+      "loss": 0.9637
+    }
+  ],
+  "best_validation_metric": 15.4,
+  "seconds": 7.3
+}

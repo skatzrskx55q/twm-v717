@@ -1,0 +1,61 @@
+{
+  "config": {
+    "worlds_per_law": 6,
+    "seed": 928000,
+    "noise": 0.0,
+    "support": 24,
+    "horizon": 5,
+    "laws": [
+      "toggle",
+      "set",
+      "parity",
+      "clear"
+    ]
+  },
+  "results": {
+    "toggle": {
+      "direct_exact": 71,
+      "gated_exact": 72,
+      "frozen_exact": 72,
+      "queries": 72,
+      "rollout_frozen": 18,
+      "rollout_adapt": 16,
+      "rollout_gated": 18,
+      "rollouts": 18,
+      "gated_accepted": 0
+    },
+    "set": {
+      "direct_exact": 68,
+      "gated_exact": 67,
+      "frozen_exact": 35,
+      "queries": 72,
+      "rollout_frozen": 6,
+      "rollout_adapt": 14,
+      "rollout_gated": 12,
+      "rollouts": 18,
+      "gated_accepted": 6
+    },
+    "parity": {
+      "direct_exact": 62,
+      "gated_exact": 63,
+      "frozen_exact": 62,
+      "queries": 72,
+      "rollout_frozen": 11,
+      "rollout_adapt": 8,
+      "rollout_gated": 11,
+      "rollouts": 18,
+      "gated_accepted": 2
+    },
+    "clear": {
+      "direct_exact": 63,
+      "gated_exact": 61,
+      "frozen_exact": 29,
+      "queries": 72,
+      "rollout_frozen": 6,
+      "rollout_adapt": 12,
+      "rollout_gated": 9,
+      "rollouts": 18,
+      "gated_accepted": 6
+    }
+  }
+}

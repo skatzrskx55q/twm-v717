@@ -1,0 +1,18 @@
+{
+  "seed": 340001,
+  "matched_episode": true,
+  "arms": [
+    {
+      "arm": "bptt",
+      "forward_loss": 0.5041264295578003,
+      "edge_last_grad_norm": 0.1171586737036705
+    },
+    {
+      "arm": "teacher_forced",
+      "forward_loss": 0.5041264295578003,
+      "edge_last_grad_norm": 0.10968231409788132
+    }
+  ],
+  "absolute_gradient_difference": 0.007702768314629793,
+  "explanation": "Hard-forward predictions can match; ST gradient from later states changes the update direction."
+}

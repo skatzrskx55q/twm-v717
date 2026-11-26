@@ -1,0 +1,102 @@
+{
+  "seed": 832,
+  "graph": true,
+  "parent_path": "checkpoints_v711/checkpoint_812.pt",
+  "steps": 200,
+  "episodes": 16,
+  "train_cases": 396,
+  "training": {
+    "episodes": 16,
+    "rows": 288,
+    "teacher_changes": 284,
+    "invalid_model_stops": 0,
+    "onpolicy": false,
+    "schedules": [
+      "standard",
+      "phase",
+      "scrambled",
+      "crossmix"
+    ]
+  },
+  "self_rollout": {
+    "episodes": 6,
+    "rows": 108,
+    "teacher_changes": 108,
+    "invalid_model_stops": 0,
+    "onpolicy": true,
+    "schedules": [
+      "standard",
+      "phase",
+      "scrambled",
+      "crossmix"
+    ]
+  },
+  "validation": [
+    {
+      "step": 0,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 67,
+      "mixed_total": 80,
+      "loss": 0.42655
+    },
+    {
+      "step": 30,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 67,
+      "mixed_total": 80,
+      "loss": 0.08242
+    },
+    {
+      "step": 60,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 68,
+      "mixed_total": 80,
+      "loss": 0.02048
+    },
+    {
+      "step": 90,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 68,
+      "mixed_total": 80,
+      "loss": 0.06932
+    },
+    {
+      "step": 120,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 68,
+      "mixed_total": 80,
+      "loss": 0.01147
+    },
+    {
+      "step": 150,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 68,
+      "mixed_total": 80,
+      "loss": 0.00493
+    },
+    {
+      "step": 180,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 68,
+      "mixed_total": 80,
+      "loss": 0.28293
+    },
+    {
+      "step": 199,
+      "regular": 80,
+      "regular_total": 80,
+      "mixed": 67,
+      "mixed_total": 80,
+      "loss": 0.54015
+    }
+  ],
+  "best_validation_score": 108.0,
+  "seconds": 9.8
+}

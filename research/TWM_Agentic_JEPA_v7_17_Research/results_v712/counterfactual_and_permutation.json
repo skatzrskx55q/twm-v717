@@ -1,0 +1,11 @@
+{
+  "counterfactual": {
+    "discriminating": 12,
+    "both_exact": 8,
+    "prediction_changed": 12
+  },
+  "permutation": {
+    "total": 12,
+    "equivariant": 12
+  }
+}

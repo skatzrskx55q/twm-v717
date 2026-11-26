@@ -1,0 +1,79 @@
+{
+  "seed": 32777,
+  "difficulty": "imperfect",
+  "depths": [
+    3,
+    5,
+    9
+  ],
+  "n_each": 70,
+  "elapsed_seconds": 4.06,
+  "by_kind": {
+    "matched": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 69,
+      "wrong_commits": 0,
+      "abstentions": 0,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    },
+    "stable": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 70,
+      "wrong_commits": 0,
+      "abstentions": 0,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    },
+    "foreign": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 0,
+      "wrong_commits": 0,
+      "abstentions": 70,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    },
+    "without_tag": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 0,
+      "wrong_commits": 0,
+      "abstentions": 70,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    },
+    "mixed_sources": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 0,
+      "wrong_commits": 0,
+      "abstentions": 70,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    },
+    "no_control": {
+      "n": 70,
+      "gate_correct": 70,
+      "baseline_correct": 70,
+      "complete_states": 0,
+      "wrong_commits": 0,
+      "abstentions": 70,
+      "legacy_partial_exact": 0,
+      "legacy_complete_exact": 0
+    }
+  },
+  "notes": [
+    "World context markers are PUBLIC synthetic facts; regime compatibility is visible by exact predicate equality.",
+    "Unsupported/mismatched contexts are evaluated by abstention, NOT by pretending to know the hidden next state.",
+    "Simple fixed matching heuristic uses exactly the same features and can match the learned router.",
+    "No hidden rule completeness variable is inferred."
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "version": "4.10",
+  "seed": 41203,
+  "cases_per_category": 50,
+  "budget": 16,
+  "noise": 0.0,
+  "conditions": {
+    "renamed_2": {
+      "cases": 50,
+      "relation_count": 2,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 50,
+        "symbolic_active": 50,
+        "structural_only": 0,
+        "random_probe_neural": 50
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 50
+        },
+        "symbolic_active": {
+          "predicted": 50
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "predicted": 50
+        }
+      },
+      "mean_active_probes": 14.0,
+      "neural_failures_sample": []
+    },
+    "renamed_3": {
+      "cases": 50,
+      "relation_count": 3,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 50,
+        "symbolic_active": 50,
+        "structural_only": 0,
+        "random_probe_neural": 48
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 50
+        },
+        "symbolic_active": {
+          "predicted": 50
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "predicted": 48,
+          "abstained": 2
+        }
+      },
+      "mean_active_probes": 16.0,
+      "neural_failures_sample": []
+    },
+    "arity3": {
+      "cases": 50,
+      "relation_count": 3,
+      "arity": 3,
+      "category": "matched",
+      "correct": {
+        "neural_active": 50,
+        "symbolic_active": 50,
+        "structural_only": 0,
+        "random_probe_neural": 48
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 50
+        },
+        "symbolic_active": {
+          "predicted": 50
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "predicted": 48,
+          "abstained": 2
+        }
+      },
+      "mean_active_probes": 16.0,
+      "neural_failures_sample": []
+    },
+    "arity4": {
+      "cases": 50,
+      "relation_count": 3,
+      "arity": 4,
+      "category": "matched",
+      "correct": {
+        "neural_active": 49,
+        "symbolic_active": 49,
+        "structural_only": 0,
+        "random_probe_neural": 47
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 49,
+          "abstained": 1
+        },
+        "symbolic_active": {
+          "predicted": 49,
+          "abstained": 1
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "predicted": 47,
+          "abstained": 3
+        }
+      },
+      "mean_active_probes": 16.0,
+      "neural_failures_sample": [
+        {
+          "case": 41,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        }
+      ]
+    },
+    "four_candidates": {
+      "cases": 50,
+      "relation_count": 4,
+      "arity": 2,
+      "category": "matched",
+      "correct": {
+        "neural_active": 48,
+        "symbolic_active": 48,
+        "structural_only": 0,
+        "random_probe_neural": 39
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 48,
+          "abstained": 2
+        },
+        "symbolic_active": {
+          "predicted": 48,
+          "abstained": 2
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "predicted": 39,
+          "abstained": 11
+        }
+      },
+      "mean_active_probes": 16.0,
+      "neural_failures_sample": [
+        {
+          "case": 20,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        },
+        {
+          "case": 21,
+          "status": "abstained",
+          "diagnostic": {
+            "reason": "multiple_behavioral_matches",
+            "candidate_count": 2
+          }
+        }
+      ]
+    },
+    "novel_semantics": {
+      "cases": 50,
+      "relation_count": 3,
+      "arity": 2,
+      "category": "novel",
+      "correct": {
+        "neural_active": 43,
+        "symbolic_active": 43,
+        "structural_only": 50,
+        "random_probe_neural": 48
+      },
+      "statuses": {
+        "neural_active": {
+          "predicted": 7,
+          "abstained": 43
+        },
+        "symbolic_active": {
+          "predicted": 7,
+          "abstained": 43
+        },
+        "structural_only": {
+          "abstained": 50
+        },
+        "random_probe_neural": {
+          "abstained": 48,
+          "predicted": 2
+        }
+      },
+      "mean_active_probes": 16.0,
+      "neural_failures_sample": [
+        {
+          "case": 0,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 16
+          }
+        },
+        {
+          "case": 7,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 16
+          }
+        },
+        {
+          "case": 18,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 16
+          }
+        },
+        {
+          "case": 21,
+          "status": "predicted",
+          "diagnostic": {
+            "relation_found_via": "measured_interventions",
+            "target_probes": 16
+          }
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1.56,
+  "inference_truth_access": false,
+  "important": "A named relation can be experimentally activated in the target; source has complete 8-context behavior; target holdout excluded from probing. This is not arbitrary-world causal discovery."
+}

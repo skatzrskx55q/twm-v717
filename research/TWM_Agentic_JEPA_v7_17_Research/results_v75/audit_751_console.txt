@@ -1,0 +1,78 @@
+{
+  "suite": {
+    "familiar": {
+      "total": 80,
+      "exact": 69,
+      "nontrivial": 44,
+      "correct_nontrivial": 39,
+      "invalid_numeric": 0
+    },
+    "unseen_domain_names": {
+      "total": 80,
+      "exact": 72,
+      "nontrivial": 41,
+      "correct_nontrivial": 39,
+      "invalid_numeric": 0
+    },
+    "unseen_truth_tables": {
+      "total": 80,
+      "exact": 71,
+      "nontrivial": 31,
+      "correct_nontrivial": 26,
+      "invalid_numeric": 0
+    },
+    "unseen_composition_depth3": {
+      "total": 80,
+      "exact": 75,
+      "nontrivial": 47,
+      "correct_nontrivial": 45,
+      "invalid_numeric": 0
+    },
+    "four_roles_witness": {
+      "total": 80,
+      "exact": 75,
+      "nontrivial": 55,
+      "correct_nontrivial": 50,
+      "invalid_numeric": 0
+    },
+    "new_truth_tables_and_witness": {
+      "total": 80,
+      "exact": 73,
+      "nontrivial": 55,
+      "correct_nontrivial": 50,
+      "invalid_numeric": 0
+    },
+    "larger_world_10_objects": {
+      "total": 80,
+      "exact": 70,
+      "nontrivial": 42,
+      "correct_nontrivial": 35,
+      "invalid_numeric": 0
+    },
+    "ood_amount_7": {
+      "total": 80,
+      "exact": 73,
+      "nontrivial": 43,
+      "correct_nontrivial": 39,
+      "invalid_numeric": 0
+    }
+  },
+  "rollouts": {
+    "familiar": {
+      "episodes": 6,
+      "length": 45,
+      "full": 0,
+      "exact_steps": 26,
+      "nontrivial_actions": 22,
+      "invalid_steps": 6
+    },
+    "witness_heldout": {
+      "episodes": 6,
+      "length": 90,
+      "full": 0,
+      "exact_steps": 19,
+      "nontrivial_actions": 33,
+      "invalid_steps": 6
+    }
+  }
+}

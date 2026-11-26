@@ -1,0 +1,96 @@
+{
+  "heldout": {
+    "familiar_rooms": {
+      "worlds": 120,
+      "exact_state_event": 119,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 60,
+      "false_accept_worlds": 1,
+      "missed_accept_worlds": 0,
+      "pair_tp": 60,
+      "pair_fn": 0,
+      "pair_fp": 1
+    },
+    "new_magic_names": {
+      "worlds": 120,
+      "exact_state_event": 118,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 58,
+      "false_accept_worlds": 0,
+      "missed_accept_worlds": 0,
+      "pair_tp": 60,
+      "pair_fn": 0,
+      "pair_fp": 2
+    },
+    "opaque_names_10": {
+      "worlds": 120,
+      "exact_state_event": 117,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 58,
+      "false_accept_worlds": 1,
+      "missed_accept_worlds": 1,
+      "pair_tp": 59,
+      "pair_fn": 1,
+      "pair_fp": 2
+    },
+    "biology_four_clauses_12": {
+      "worlds": 120,
+      "exact_state_event": 118,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 59,
+      "false_accept_worlds": 1,
+      "missed_accept_worlds": 1,
+      "pair_tp": 59,
+      "pair_fn": 1,
+      "pair_fp": 1
+    },
+    "amount_6_ood": {
+      "worlds": 120,
+      "exact_state_event": 108,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 57,
+      "false_accept_worlds": 8,
+      "missed_accept_worlds": 0,
+      "pair_tp": 60,
+      "pair_fn": 0,
+      "pair_fp": 15
+    },
+    "amount_9_ood": {
+      "worlds": 120,
+      "exact_state_event": 108,
+      "nontrivial_worlds": 60,
+      "correct_nontrivial": 57,
+      "false_accept_worlds": 9,
+      "missed_accept_worlds": 0,
+      "pair_tp": 60,
+      "pair_fn": 0,
+      "pair_fp": 12
+    }
+  },
+  "counterfactual_relation": {
+    "pairs": 60,
+    "both_exact": 54
+  },
+  "renaming": {
+    "cases": 80,
+    "equivariant": 80
+  },
+  "rollout": {
+    "1_active_pairs": {
+      "episodes": 12,
+      "full": 2,
+      "exact_steps": 204,
+      "prefix_mean": 17.0,
+      "oracle_nontrivial": 71,
+      "invalid_states": 3
+    },
+    "2_active_pairs": {
+      "episodes": 12,
+      "full": 2,
+      "exact_steps": 204,
+      "prefix_mean": 17.0,
+      "oracle_nontrivial": 71,
+      "invalid_states": 3
+    }
+  }
+}

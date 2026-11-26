@@ -1,0 +1,110 @@
+{
+  "seed": 39871,
+  "n_per_family_depth": 30,
+  "source_probes": 6,
+  "modes_evaluated": [
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ]
+  ],
+  "threshold": 0.1,
+  "rows": [
+    {
+      "family": "binary",
+      "hops": 3,
+      "n": 30,
+      "exact_complete": 28,
+      "state_match_including_partial": 28,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 3,
+      "graph_only_exact": 10,
+      "symbolic_exact_or_correct_abstain": 26,
+      "mean_sec": 0.0039
+    },
+    {
+      "family": "binary",
+      "hops": 7,
+      "n": 30,
+      "exact_complete": 27,
+      "state_match_including_partial": 27,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 5,
+      "graph_only_exact": 15,
+      "symbolic_exact_or_correct_abstain": 28,
+      "mean_sec": 0.0048
+    },
+    {
+      "family": "ternary",
+      "hops": 3,
+      "n": 30,
+      "exact_complete": 24,
+      "state_match_including_partial": 24,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 3,
+      "graph_only_exact": 13,
+      "symbolic_exact_or_correct_abstain": 26,
+      "mean_sec": 0.0049
+    },
+    {
+      "family": "ternary",
+      "hops": 7,
+      "n": 30,
+      "exact_complete": 29,
+      "state_match_including_partial": 29,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 5,
+      "graph_only_exact": 12,
+      "symbolic_exact_or_correct_abstain": 29,
+      "mean_sec": 0.0095
+    },
+    {
+      "family": "quaternary",
+      "hops": 3,
+      "n": 30,
+      "exact_complete": 24,
+      "state_match_including_partial": 24,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 5,
+      "graph_only_exact": 13,
+      "symbolic_exact_or_correct_abstain": 24,
+      "mean_sec": 0.0078
+    },
+    {
+      "family": "quaternary",
+      "hops": 7,
+      "n": 30,
+      "exact_complete": 28,
+      "state_match_including_partial": 28,
+      "complete": 30,
+      "abstained": 0,
+      "causal_only_exact": 2,
+      "graph_only_exact": 15,
+      "symbolic_exact_or_correct_abstain": 29,
+      "mean_sec": 0.0174
+    }
+  ],
+  "elapsed_s": 4.26,
+  "note": "No target ground truth is accessible to inference; source mechanism class has 17 fixed hypotheses."
+}

@@ -1,0 +1,121 @@
+{
+  "seed": 851,
+  "parent_path": "checkpoints_v714/checkpoint_842.pt",
+  "triples": true,
+  "mode": "first_error",
+  "steps": 70,
+  "episodes": 56,
+  "length": 38,
+  "training": {
+    "episodes": 56,
+    "first_errors": 28,
+    "anchor_states": 216,
+    "hard_states": 52,
+    "omissions": 5,
+    "extras": 27,
+    "first_steps": [
+      25,
+      3,
+      20,
+      21,
+      36,
+      15,
+      16,
+      2,
+      7,
+      15,
+      5,
+      6,
+      32,
+      8,
+      4,
+      34,
+      3,
+      18,
+      7,
+      2,
+      31,
+      35,
+      14,
+      23,
+      18,
+      2,
+      27,
+      15
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 38
+  },
+  "validation_data": {
+    "episodes": 12,
+    "first_errors": 8,
+    "anchor_states": 38,
+    "hard_states": 15,
+    "omissions": 2,
+    "extras": 7,
+    "first_steps": [
+      17,
+      9,
+      3,
+      22,
+      27,
+      27,
+      13,
+      11
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ],
+    "rollout_length": 32
+  },
+  "validation": [
+    {
+      "step": 0,
+      "val_hard": 3,
+      "val_hard_total": 15,
+      "val_anchor": 38,
+      "val_anchor_total": 38,
+      "loss": 1.49455
+    },
+    {
+      "step": 20,
+      "val_hard": 4,
+      "val_hard_total": 15,
+      "val_anchor": 38,
+      "val_anchor_total": 38,
+      "loss": 2.88486
+    },
+    {
+      "step": 40,
+      "val_hard": 13,
+      "val_hard_total": 15,
+      "val_anchor": 37,
+      "val_anchor_total": 38,
+      "loss": 0.71076
+    },
+    {
+      "step": 60,
+      "val_hard": 13,
+      "val_hard_total": 15,
+      "val_anchor": 36,
+      "val_anchor_total": 38,
+      "loss": 1.32517
+    },
+    {
+      "step": 69,
+      "val_hard": 12,
+      "val_hard_total": 15,
+      "val_anchor": 38,
+      "val_anchor_total": 38,
+      "loss": 2.45062
+    }
+  ],
+  "best_validation_metric": 18.55,
+  "seconds": 19.16
+}

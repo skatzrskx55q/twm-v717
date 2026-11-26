@@ -1,0 +1,44 @@
+{
+  "release": "TWM v5.7 Research",
+  "date": "2026-10-24",
+  "status": "research; not universal world model",
+  "product_manifest": "docs/TWM_MANIFEST_CONCEPT_v1.0_RU.md; approved 2026-10-15",
+  "prior_release_archive": "TWM_Agentic_JEPA_v5_6_Research.zip",
+  "prior_archive_sha256": "379475b7b17e91fd69b7cef6988926d320f11634ecfe6100a1cb6f6fc129eb86",
+  "unchanged_prior_files": 908,
+  "changed_prior_files": 0,
+  "missing_prior_files": 0,
+  "role_retriever_seeds": [
+    7,
+    8,
+    9
+  ],
+  "frozen_transition_seeds": [
+    60,
+    61,
+    62
+  ],
+  "test_summary": "937 passed, 1 xfailed (by five groups; monolithic test process timed out)",
+  "training": {
+    "literal_pretraining_steps": 400,
+    "role_aggregation_training_steps": 500,
+    "train_worlds": 280
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pytest": "9.0.2"
+  },
+  "main_reports": [
+    "V57_README.md",
+    "V57_LOCAL_DEVELOPMENT.md",
+    "results_v57/heldout_audit.json",
+    "results_v57/adaptive_audit.json",
+    "results_v57/extra_diagnostics.json"
+  ],
+  "negative_results": [
+    "results_v57/failed_pilot.json",
+    "results_v57/heldout_audit.json#crowded_underbudget"
+  ]
+}

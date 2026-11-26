@@ -1,0 +1,66 @@
+{
+  "seed": 841,
+  "mode": "first_error",
+  "steps": 75,
+  "episodes": 24,
+  "length": 40,
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "training": {
+    "episodes": 24,
+    "first_errors": 17,
+    "anchor_states": 67,
+    "hard_states": 32,
+    "omissions": 10,
+    "extras": 7,
+    "first_steps": [
+      25,
+      9,
+      14,
+      30,
+      2,
+      6,
+      19,
+      2,
+      27,
+      29,
+      2,
+      23,
+      14,
+      3,
+      25,
+      27,
+      4
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ]
+  },
+  "validation_data": {
+    "episodes": 12,
+    "first_errors": 9,
+    "anchor_states": 32,
+    "hard_states": 18,
+    "omissions": 8,
+    "extras": 1,
+    "first_steps": [
+      12,
+      3,
+      4,
+      36,
+      14,
+      6,
+      11,
+      4,
+      4
+    ],
+    "schedules": [
+      "scrambled",
+      "crossmix",
+      "phase"
+    ]
+  },
+  "best_validation_metric": 15.4,
+  "seconds": 7.3
+}

@@ -1,0 +1,129 @@
+{
+  "version": "v5.6 research",
+  "seed": 60,
+  "base_checkpoint": "checkpoints/v55_seed57_template.pt",
+  "steps": 250,
+  "batch": 5,
+  "train_loss": [
+    [
+      0,
+      1.07217
+    ],
+    [
+      25,
+      0.70701
+    ],
+    [
+      50,
+      0.39677
+    ],
+    [
+      75,
+      0.07008
+    ],
+    [
+      100,
+      0.03926
+    ],
+    [
+      125,
+      0.02754
+    ],
+    [
+      150,
+      0.01558
+    ],
+    [
+      175,
+      0.00899
+    ],
+    [
+      200,
+      0.0044
+    ],
+    [
+      225,
+      0.00322
+    ],
+    [
+      249,
+      0.00245
+    ]
+  ],
+  "evaluation": {
+    "new_collision": {
+      "exact": 60,
+      "total": 60,
+      "changes": 50,
+      "changed_exact": 50,
+      "no_ops": 10,
+      "no_op_exact": 10,
+      "edit_tp": 167,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "original_samepred": {
+      "exact": 100,
+      "total": 100,
+      "changes": 96,
+      "changed_exact": 96,
+      "no_ops": 4,
+      "no_op_exact": 4,
+      "edit_tp": 374,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_samepred": {
+      "exact": 60,
+      "total": 60,
+      "changes": 59,
+      "changed_exact": 59,
+      "no_ops": 1,
+      "no_op_exact": 1,
+      "edit_tp": 274,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_reverse": {
+      "exact": 60,
+      "total": 60,
+      "changes": 55,
+      "changed_exact": 55,
+      "no_ops": 5,
+      "no_op_exact": 5,
+      "edit_tp": 235,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_fourth": {
+      "exact": 60,
+      "total": 60,
+      "changes": 60,
+      "changed_exact": 60,
+      "no_ops": 0,
+      "no_op_exact": 0,
+      "edit_tp": 258,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "new_familiar": {
+      "exact": 60,
+      "total": 60,
+      "changes": 49,
+      "changed_exact": 49,
+      "no_ops": 11,
+      "no_op_exact": 11,
+      "edit_tp": 147,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "flip_pairs": {
+      "both_exact": 80,
+      "discriminating_pairs": 80
+    },
+    "eight_step": {
+      "correct": 8,
+      "total": 8
+    }
+  }
+}

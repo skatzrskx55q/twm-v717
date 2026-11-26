@@ -1,0 +1,34 @@
+{
+  "version": "TWM v5.6 Research",
+  "date": "2026-10-24",
+  "status": "research; not universal neural world model",
+  "product_manifest": "docs/TWM_MANIFEST_CONCEPT_v1.0_RU.md; approved 2026-10-15",
+  "prior_release": "TWM_Agentic_JEPA_v5_5_Research.zip",
+  "prior_archive_sha256": "c94b0640be9fd84d8288f5dbe3fe0a4549ae5a37d19f5aa224bf54c92dddb2b0",
+  "unchanged_v55_files": 879,
+  "modified_prior_files": 0,
+  "missing_prior_files": 0,
+  "training_seeds": [
+    60,
+    61,
+    62
+  ],
+  "checkpoint_names": [
+    "checkpoints/v56_seed60.pt",
+    "checkpoints/v56_seed61.pt",
+    "checkpoints/v56_seed62.pt"
+  ],
+  "test_summary": "819 passed, 1 xfailed",
+  "xfail_explanation": "intentionally retained v5.5 checkpoint regression; v5.6 new tests pass",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5",
+    "pytest": "9.0.2"
+  },
+  "primary_reports": [
+    "V56_README.md",
+    "V56_LOCAL_DEVELOPMENT.md",
+    "results_v56/heldout_uniform.json"
+  ]
+}

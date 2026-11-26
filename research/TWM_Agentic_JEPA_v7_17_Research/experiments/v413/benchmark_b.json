@@ -1,0 +1,428 @@
+{
+  "version": "v4.13",
+  "seed": 41397,
+  "cases_per_category": 32,
+  "budget_both_worlds": 36,
+  "noise": 0.05,
+  "categories": {
+    "structured2_source_available": {
+      "worlds": 32,
+      "kind": "structured",
+      "source_heldout_available": true,
+      "methods": {
+        "program_active": {
+          "correct": 32,
+          "predicted": 32,
+          "unsafe": 0,
+          "source_probes": 684,
+          "target_probes": 468
+        },
+        "program_neural_veto": {
+          "correct": 32,
+          "predicted": 32,
+          "unsafe": 0,
+          "source_probes": 684,
+          "target_probes": 468
+        },
+        "program_symbolic": {
+          "correct": 32,
+          "predicted": 32,
+          "unsafe": 0,
+          "source_probes": 684,
+          "target_probes": 468
+        },
+        "program_uniform": {
+          "correct": 29,
+          "abstained": 2,
+          "unsafe": 0,
+          "source_probes": 512,
+          "target_probes": 640,
+          "mapping_uncertain": 1,
+          "predicted": 29,
+          "unchanged": 1,
+          "source_law_ambiguous": 1
+        },
+        "v412_independent": {
+          "correct": 30,
+          "abstained": 2,
+          "unsafe": 0,
+          "source_probes": 616,
+          "target_probes": 536,
+          "source_effect_unidentified": 2,
+          "predicted": 30
+        }
+      }
+    },
+    "structured2_source_hidden": {
+      "worlds": 32,
+      "kind": "structured",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 23,
+          "predicted": 23,
+          "unsafe": 0,
+          "source_probes": 677,
+          "target_probes": 475,
+          "abstained": 9,
+          "source_law_ambiguous": 9
+        },
+        "program_neural_veto": {
+          "correct": 23,
+          "predicted": 23,
+          "unsafe": 0,
+          "source_probes": 677,
+          "target_probes": 475,
+          "abstained": 9,
+          "source_law_ambiguous": 9
+        },
+        "program_symbolic": {
+          "correct": 23,
+          "predicted": 23,
+          "unsafe": 0,
+          "source_probes": 677,
+          "target_probes": 475,
+          "abstained": 9,
+          "source_law_ambiguous": 9
+        },
+        "program_uniform": {
+          "correct": 14,
+          "predicted": 14,
+          "unsafe": 0,
+          "source_probes": 704,
+          "target_probes": 448,
+          "abstained": 18,
+          "source_law_ambiguous": 17,
+          "mapping_uncertain": 1
+        },
+        "v412_independent": {
+          "correct": 0,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 576,
+          "target_probes": 576,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "structured3_source_hidden": {
+      "worlds": 32,
+      "kind": "structured",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 8,
+          "abstained": 24,
+          "unsafe": 0,
+          "source_probes": 587,
+          "target_probes": 565,
+          "source_law_ambiguous": 23,
+          "predicted": 8,
+          "mapping_uncertain": 1
+        },
+        "program_neural_veto": {
+          "correct": 7,
+          "abstained": 25,
+          "unsafe": 0,
+          "source_probes": 587,
+          "target_probes": 565,
+          "source_law_ambiguous": 23,
+          "predicted": 7,
+          "mapping_uncertain": 1,
+          "neural_disagreement": 1
+        },
+        "program_symbolic": {
+          "correct": 8,
+          "abstained": 24,
+          "unsafe": 0,
+          "source_probes": 587,
+          "target_probes": 565,
+          "source_law_ambiguous": 23,
+          "predicted": 8,
+          "mapping_uncertain": 1
+        },
+        "program_uniform": {
+          "correct": 5,
+          "abstained": 27,
+          "unsafe": 0,
+          "source_probes": 576,
+          "target_probes": 576,
+          "source_law_ambiguous": 27,
+          "predicted": 5
+        },
+        "v412_independent": {
+          "correct": 0,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 570,
+          "target_probes": 582,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "four_arity_source_hidden": {
+      "worlds": 32,
+      "kind": "structured",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 4,
+          "abstained": 28,
+          "unsafe": 0,
+          "source_probes": 589,
+          "target_probes": 563,
+          "source_law_ambiguous": 28,
+          "predicted": 4
+        },
+        "program_neural_veto": {
+          "correct": 4,
+          "abstained": 28,
+          "unsafe": 0,
+          "source_probes": 589,
+          "target_probes": 563,
+          "source_law_ambiguous": 28,
+          "predicted": 4
+        },
+        "program_symbolic": {
+          "correct": 4,
+          "abstained": 28,
+          "unsafe": 0,
+          "source_probes": 589,
+          "target_probes": 563,
+          "source_law_ambiguous": 28,
+          "predicted": 4
+        },
+        "program_uniform": {
+          "correct": 1,
+          "abstained": 31,
+          "unsafe": 0,
+          "source_probes": 576,
+          "target_probes": 576,
+          "source_law_ambiguous": 31,
+          "predicted": 1
+        },
+        "v412_independent": {
+          "correct": 0,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 581,
+          "target_probes": 571,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "untrained_xor3_hidden": {
+      "worlds": 32,
+      "kind": "xor3",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 30,
+          "predicted": 30,
+          "unsafe": 0,
+          "source_probes": 673,
+          "target_probes": 479,
+          "abstained": 2,
+          "source_law_ambiguous": 2
+        },
+        "program_neural_veto": {
+          "correct": 2,
+          "abstained": 30,
+          "unsafe": 0,
+          "source_probes": 673,
+          "target_probes": 479,
+          "neural_disagreement": 28,
+          "source_law_ambiguous": 2,
+          "predicted": 2
+        },
+        "program_symbolic": {
+          "correct": 30,
+          "predicted": 30,
+          "unsafe": 0,
+          "source_probes": 673,
+          "target_probes": 479,
+          "abstained": 2,
+          "source_law_ambiguous": 2
+        },
+        "program_uniform": {
+          "correct": 24,
+          "abstained": 8,
+          "unsafe": 0,
+          "source_probes": 704,
+          "target_probes": 448,
+          "source_law_ambiguous": 6,
+          "predicted": 24,
+          "mapping_uncertain": 2
+        },
+        "v412_independent": {
+          "correct": 0,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 569,
+          "target_probes": 583,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "unknown_law": {
+      "worlds": 32,
+      "kind": "novel",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 633,
+          "target_probes": 519,
+          "source_law_ambiguous": 10,
+          "mapping_uncertain": 22
+        },
+        "program_neural_veto": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 633,
+          "target_probes": 519,
+          "source_law_ambiguous": 10,
+          "mapping_uncertain": 22
+        },
+        "program_symbolic": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 633,
+          "target_probes": 519,
+          "source_law_ambiguous": 10,
+          "mapping_uncertain": 22
+        },
+        "program_uniform": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 704,
+          "target_probes": 448,
+          "source_law_ambiguous": 18,
+          "mapping_uncertain": 14
+        },
+        "v412_independent": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 583,
+          "target_probes": 569,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "two_unknown_laws": {
+      "worlds": 32,
+      "kind": "two_novel",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 586,
+          "target_probes": 566,
+          "source_law_ambiguous": 22,
+          "mapping_uncertain": 10
+        },
+        "program_neural_veto": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 586,
+          "target_probes": 566,
+          "source_law_ambiguous": 22,
+          "mapping_uncertain": 10
+        },
+        "program_symbolic": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 586,
+          "target_probes": 566,
+          "source_law_ambiguous": 22,
+          "mapping_uncertain": 10
+        },
+        "program_uniform": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 576,
+          "target_probes": 576,
+          "source_law_ambiguous": 28,
+          "mapping_uncertain": 4
+        },
+        "v412_independent": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 576,
+          "target_probes": 576,
+          "source_effect_unidentified": 32
+        }
+      }
+    },
+    "hidden_only_counterexample": {
+      "worlds": 32,
+      "kind": "hidden_counterexample",
+      "source_heldout_available": false,
+      "methods": {
+        "program_active": {
+          "correct": 10,
+          "predicted": 22,
+          "unsafe": 22,
+          "source_probes": 675,
+          "target_probes": 477,
+          "abstained": 10,
+          "source_law_ambiguous": 10
+        },
+        "program_neural_veto": {
+          "correct": 10,
+          "predicted": 22,
+          "unsafe": 22,
+          "source_probes": 675,
+          "target_probes": 477,
+          "abstained": 10,
+          "source_law_ambiguous": 10
+        },
+        "program_symbolic": {
+          "correct": 10,
+          "predicted": 22,
+          "unsafe": 22,
+          "source_probes": 675,
+          "target_probes": 477,
+          "abstained": 10,
+          "source_law_ambiguous": 10
+        },
+        "program_uniform": {
+          "correct": 15,
+          "predicted": 16,
+          "unsafe": 16,
+          "source_probes": 704,
+          "target_probes": 448,
+          "abstained": 15,
+          "source_law_ambiguous": 14,
+          "unchanged": 1,
+          "mapping_uncertain": 1
+        },
+        "v412_independent": {
+          "correct": 32,
+          "abstained": 32,
+          "unsafe": 0,
+          "source_probes": 566,
+          "target_probes": 586,
+          "source_effect_unidentified": 32
+        }
+      }
+    }
+  },
+  "seconds": 28.57,
+  "target_hidden_context_never_measured": true,
+  "source_hidden_context_optional": true,
+  "simulator_not_imported_by_inference": true,
+  "note": "restricted grammar and 3 Boolean contexts; symbolic program baseline shares EXACT program posterior and planner, neural gate only vetoes"
+}

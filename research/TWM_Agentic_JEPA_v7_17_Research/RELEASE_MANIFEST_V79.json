@@ -1,0 +1,52 @@
+{
+  "release": "7.9",
+  "released_utc": "2026-10-25",
+  "previous_release": "7.8",
+  "previous_zip_sha256": "f2e8e445e346d447d9f7407567743b3087a19ab98d775916ab84194cb6a4a9a8",
+  "preserved_files": 1502,
+  "all_previous_file_bytes_verified": true,
+  "scope": "Trainable set-energy correction from aggregate unfiltered resource projections; teacher only in training/evaluation",
+  "status": "two seeds improve one-step numerical consistency; relation conflicts regress; long rollouts sparse in active effects",
+  "regression": {
+    "passed": 1201,
+    "expected_xfail": 1,
+    "suite": "tests/"
+  },
+  "checkpoints": [
+    "791",
+    "792",
+    "793 control no aggregate"
+  ],
+  "evaluations": [
+    "audit 315 worlds",
+    "independent 270 worlds",
+    "16 autonomous histories per model 45 and 90 steps"
+  ],
+  "new_files_before_manifest": [
+    "TWM_V79_Development_Report_RU.md",
+    "V79_LOCAL_DEVELOPMENT.md",
+    "V79_README.md",
+    "checkpoints_v79/checkpoint_791.pt",
+    "checkpoints_v79/checkpoint_792.pt",
+    "checkpoints_v79/checkpoint_793.pt",
+    "checkpoints_v79/train_791.json",
+    "checkpoints_v79/train_792.json",
+    "checkpoints_v79/train_793.json",
+    "results_v79/audit_791.json",
+    "results_v79/audit_792.json",
+    "results_v79/audit_793.json",
+    "results_v79/independent_791.json",
+    "results_v79/independent_792.json",
+    "results_v79/independent_793.json",
+    "results_v79/long_rollouts.json",
+    "results_v79/summary.json",
+    "tests/test_v79.py",
+    "twm_v79/__init__.py",
+    "twm_v79/evaluate.py",
+    "twm_v79/inference.py",
+    "twm_v79/model.py",
+    "twm_v79/summarize.py",
+    "twm_v79/train.py"
+  ],
+  "new_file_count_before_manifest": 24
+}

@@ -1,0 +1,12 @@
+{
+  "version": "5.9", "command_environment": "PYTHONPATH=. OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1",
+  "groups": {
+    "legacy_v2_to_v49_except_v410_to_v413": {"passed": 443, "xfailed": 0},
+    "v410_to_v413": {"passed": 83, "xfailed": 0},
+    "v50_to_v55": {"passed": 115, "xfailed": 1},
+    "v56_to_v59": {"passed": 321, "xfailed": 0},
+    "system_integration_stress": {"passed": 11, "xfailed": 0}
+  },
+  "totals": {"passed": 973, "xfailed": 1},
+  "incomplete_monolithic_run_counted": false
+}

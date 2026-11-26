@@ -1,0 +1,558 @@
+{
+  "version": "7.6",
+  "protocol": "at most one law effect commits per world tick; learned selection among neural scores, priority inputs, and no-op",
+  "seed": 7600000,
+  "suite_size_per_checkpoint": 600,
+  "primary_comparison": "same fixed cases across 761, 762, 763; seed 763 uses different pretrained v7.5 checkpoint",
+  "models": {
+    "761": {
+      "summary": {
+        "total": 600,
+        "exact_full_state": 414,
+        "baseline_exact_full_state": 280,
+        "nontrivial": 394,
+        "correct_nontrivial": 242,
+        "no_op": 206,
+        "correct_no_op": 172,
+        "conflict_worlds": 236,
+        "correct_conflict": 143,
+        "invalid_numeric": 31
+      },
+      "by_suite": {
+        "familiar_three_laws": {
+          "total": 75,
+          "exact_full_state": 54,
+          "selection_exact": 53,
+          "nontrivial": 47,
+          "correct_nontrivial": 31,
+          "no_op": 28,
+          "correct_no_op": 23,
+          "conflict_worlds": 22,
+          "correct_conflict": 16,
+          "invalid_numeric": 5,
+          "baseline_exact_full_state": 30
+        },
+        "renamed_domain": {
+          "total": 75,
+          "exact_full_state": 62,
+          "selection_exact": 62,
+          "nontrivial": 52,
+          "correct_nontrivial": 41,
+          "no_op": 23,
+          "correct_no_op": 21,
+          "conflict_worlds": 27,
+          "correct_conflict": 22,
+          "invalid_numeric": 2,
+          "baseline_exact_full_state": 45
+        },
+        "heldout_boolean_tables": {
+          "total": 75,
+          "exact_full_state": 42,
+          "selection_exact": 42,
+          "nontrivial": 53,
+          "correct_nontrivial": 24,
+          "no_op": 22,
+          "correct_no_op": 18,
+          "conflict_worlds": 27,
+          "correct_conflict": 16,
+          "invalid_numeric": 6,
+          "baseline_exact_full_state": 34
+        },
+        "four_laws": {
+          "total": 75,
+          "exact_full_state": 47,
+          "selection_exact": 46,
+          "nontrivial": 54,
+          "correct_nontrivial": 34,
+          "no_op": 21,
+          "correct_no_op": 13,
+          "conflict_worlds": 34,
+          "correct_conflict": 18,
+          "invalid_numeric": 9,
+          "baseline_exact_full_state": 35
+        },
+        "large_ten_entities": {
+          "total": 75,
+          "exact_full_state": 57,
+          "selection_exact": 57,
+          "nontrivial": 49,
+          "correct_nontrivial": 38,
+          "no_op": 26,
+          "correct_no_op": 19,
+          "conflict_worlds": 26,
+          "correct_conflict": 19,
+          "invalid_numeric": 5,
+          "baseline_exact_full_state": 32
+        },
+        "amount_6_plus": {
+          "total": 75,
+          "exact_full_state": 56,
+          "selection_exact": 55,
+          "nontrivial": 30,
+          "correct_nontrivial": 12,
+          "no_op": 45,
+          "correct_no_op": 44,
+          "conflict_worlds": 13,
+          "correct_conflict": 7,
+          "invalid_numeric": 0,
+          "baseline_exact_full_state": 29
+        },
+        "priority_values_5_plus": {
+          "total": 75,
+          "exact_full_state": 48,
+          "selection_exact": 46,
+          "nontrivial": 51,
+          "correct_nontrivial": 29,
+          "no_op": 24,
+          "correct_no_op": 19,
+          "conflict_worlds": 36,
+          "correct_conflict": 17,
+          "invalid_numeric": 2,
+          "baseline_exact_full_state": 39
+        },
+        "five_laws_unseen_tables": {
+          "total": 75,
+          "exact_full_state": 48,
+          "selection_exact": 47,
+          "nontrivial": 58,
+          "correct_nontrivial": 33,
+          "no_op": 17,
+          "correct_no_op": 15,
+          "conflict_worlds": 51,
+          "correct_conflict": 28,
+          "invalid_numeric": 2,
+          "baseline_exact_full_state": 36
+        }
+      },
+      "priority_counterfactual": {
+        "discriminating_pairs": 45,
+        "both_correct": 18,
+        "prediction_changed": 21,
+        "attempts": 117
+      },
+      "opposing_same_pair": {
+        "total": 35,
+        "exact_full_state": 27,
+        "selection_exact": 27,
+        "nontrivial": 35,
+        "correct_nontrivial": 27,
+        "no_op": 0,
+        "correct_no_op": 0,
+        "conflict_worlds": 35,
+        "correct_conflict": 27,
+        "invalid_numeric": 0,
+        "baseline_exact_full_state": 29,
+        "attempted": 432
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 12,
+          "length": 45,
+          "complete": 3,
+          "exact_steps": 164,
+          "nontrivial_actions": 52,
+          "invalid_episodes": 9
+        },
+        "90": {
+          "episodes": 12,
+          "length": 90,
+          "complete": 3,
+          "exact_steps": 299,
+          "nontrivial_actions": 52,
+          "invalid_episodes": 9
+        }
+      },
+      "source": "audit_761.json"
+    },
+    "762": {
+      "summary": {
+        "total": 600,
+        "exact_full_state": 422,
+        "baseline_exact_full_state": 280,
+        "nontrivial": 394,
+        "correct_nontrivial": 257,
+        "no_op": 206,
+        "correct_no_op": 165,
+        "conflict_worlds": 236,
+        "correct_conflict": 160,
+        "invalid_numeric": 38
+      },
+      "by_suite": {
+        "familiar_three_laws": {
+          "total": 75,
+          "exact_full_state": 54,
+          "selection_exact": 53,
+          "nontrivial": 47,
+          "correct_nontrivial": 30,
+          "no_op": 28,
+          "correct_no_op": 24,
+          "conflict_worlds": 22,
+          "correct_conflict": 15,
+          "invalid_numeric": 4,
+          "baseline_exact_full_state": 30
+        },
+        "renamed_domain": {
+          "total": 75,
+          "exact_full_state": 64,
+          "selection_exact": 64,
+          "nontrivial": 52,
+          "correct_nontrivial": 44,
+          "no_op": 23,
+          "correct_no_op": 20,
+          "conflict_worlds": 27,
+          "correct_conflict": 24,
+          "invalid_numeric": 2,
+          "baseline_exact_full_state": 45
+        },
+        "heldout_boolean_tables": {
+          "total": 75,
+          "exact_full_state": 45,
+          "selection_exact": 45,
+          "nontrivial": 53,
+          "correct_nontrivial": 24,
+          "no_op": 22,
+          "correct_no_op": 21,
+          "conflict_worlds": 27,
+          "correct_conflict": 16,
+          "invalid_numeric": 3,
+          "baseline_exact_full_state": 34
+        },
+        "four_laws": {
+          "total": 75,
+          "exact_full_state": 54,
+          "selection_exact": 53,
+          "nontrivial": 54,
+          "correct_nontrivial": 39,
+          "no_op": 21,
+          "correct_no_op": 15,
+          "conflict_worlds": 34,
+          "correct_conflict": 24,
+          "invalid_numeric": 8,
+          "baseline_exact_full_state": 35
+        },
+        "large_ten_entities": {
+          "total": 75,
+          "exact_full_state": 59,
+          "selection_exact": 59,
+          "nontrivial": 49,
+          "correct_nontrivial": 38,
+          "no_op": 26,
+          "correct_no_op": 21,
+          "conflict_worlds": 26,
+          "correct_conflict": 20,
+          "invalid_numeric": 3,
+          "baseline_exact_full_state": 32
+        },
+        "amount_6_plus": {
+          "total": 75,
+          "exact_full_state": 55,
+          "selection_exact": 54,
+          "nontrivial": 30,
+          "correct_nontrivial": 12,
+          "no_op": 45,
+          "correct_no_op": 43,
+          "conflict_worlds": 13,
+          "correct_conflict": 8,
+          "invalid_numeric": 1,
+          "baseline_exact_full_state": 29
+        },
+        "priority_values_5_plus": {
+          "total": 75,
+          "exact_full_state": 43,
+          "selection_exact": 41,
+          "nontrivial": 51,
+          "correct_nontrivial": 36,
+          "no_op": 24,
+          "correct_no_op": 7,
+          "conflict_worlds": 36,
+          "correct_conflict": 24,
+          "invalid_numeric": 13,
+          "baseline_exact_full_state": 39
+        },
+        "five_laws_unseen_tables": {
+          "total": 75,
+          "exact_full_state": 48,
+          "selection_exact": 47,
+          "nontrivial": 58,
+          "correct_nontrivial": 34,
+          "no_op": 17,
+          "correct_no_op": 14,
+          "conflict_worlds": 51,
+          "correct_conflict": 29,
+          "invalid_numeric": 4,
+          "baseline_exact_full_state": 36
+        }
+      },
+      "priority_counterfactual": {
+        "discriminating_pairs": 45,
+        "both_correct": 20,
+        "prediction_changed": 27,
+        "attempts": 117
+      },
+      "opposing_same_pair": {
+        "total": 35,
+        "exact_full_state": 27,
+        "selection_exact": 27,
+        "nontrivial": 35,
+        "correct_nontrivial": 27,
+        "no_op": 0,
+        "correct_no_op": 0,
+        "conflict_worlds": 35,
+        "correct_conflict": 27,
+        "invalid_numeric": 0,
+        "baseline_exact_full_state": 29,
+        "attempted": 432
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 12,
+          "length": 45,
+          "complete": 4,
+          "exact_steps": 205,
+          "nontrivial_actions": 47,
+          "invalid_episodes": 8
+        },
+        "90": {
+          "episodes": 12,
+          "length": 90,
+          "complete": 4,
+          "exact_steps": 385,
+          "nontrivial_actions": 47,
+          "invalid_episodes": 8
+        }
+      },
+      "source": "audit_762.json"
+    },
+    "763": {
+      "summary": {
+        "total": 600,
+        "exact_full_state": 423,
+        "baseline_exact_full_state": 229,
+        "nontrivial": 394,
+        "correct_nontrivial": 257,
+        "no_op": 206,
+        "correct_no_op": 166,
+        "conflict_worlds": 236,
+        "correct_conflict": 161,
+        "invalid_numeric": 27
+      },
+      "by_suite": {
+        "familiar_three_laws": {
+          "total": 75,
+          "exact_full_state": 60,
+          "selection_exact": 59,
+          "nontrivial": 47,
+          "correct_nontrivial": 35,
+          "no_op": 28,
+          "correct_no_op": 25,
+          "conflict_worlds": 22,
+          "correct_conflict": 17,
+          "invalid_numeric": 0,
+          "baseline_exact_full_state": 26
+        },
+        "renamed_domain": {
+          "total": 75,
+          "exact_full_state": 61,
+          "selection_exact": 61,
+          "nontrivial": 52,
+          "correct_nontrivial": 40,
+          "no_op": 23,
+          "correct_no_op": 21,
+          "conflict_worlds": 27,
+          "correct_conflict": 23,
+          "invalid_numeric": 0,
+          "baseline_exact_full_state": 35
+        },
+        "heldout_boolean_tables": {
+          "total": 75,
+          "exact_full_state": 40,
+          "selection_exact": 40,
+          "nontrivial": 53,
+          "correct_nontrivial": 20,
+          "no_op": 22,
+          "correct_no_op": 20,
+          "conflict_worlds": 27,
+          "correct_conflict": 14,
+          "invalid_numeric": 3,
+          "baseline_exact_full_state": 20
+        },
+        "four_laws": {
+          "total": 75,
+          "exact_full_state": 56,
+          "selection_exact": 55,
+          "nontrivial": 54,
+          "correct_nontrivial": 41,
+          "no_op": 21,
+          "correct_no_op": 15,
+          "conflict_worlds": 34,
+          "correct_conflict": 26,
+          "invalid_numeric": 6,
+          "baseline_exact_full_state": 32
+        },
+        "large_ten_entities": {
+          "total": 75,
+          "exact_full_state": 58,
+          "selection_exact": 58,
+          "nontrivial": 49,
+          "correct_nontrivial": 36,
+          "no_op": 26,
+          "correct_no_op": 22,
+          "conflict_worlds": 26,
+          "correct_conflict": 18,
+          "invalid_numeric": 1,
+          "baseline_exact_full_state": 29
+        },
+        "amount_6_plus": {
+          "total": 75,
+          "exact_full_state": 61,
+          "selection_exact": 60,
+          "nontrivial": 30,
+          "correct_nontrivial": 17,
+          "no_op": 45,
+          "correct_no_op": 44,
+          "conflict_worlds": 13,
+          "correct_conflict": 10,
+          "invalid_numeric": 0,
+          "baseline_exact_full_state": 25
+        },
+        "priority_values_5_plus": {
+          "total": 75,
+          "exact_full_state": 44,
+          "selection_exact": 42,
+          "nontrivial": 51,
+          "correct_nontrivial": 37,
+          "no_op": 24,
+          "correct_no_op": 7,
+          "conflict_worlds": 36,
+          "correct_conflict": 26,
+          "invalid_numeric": 12,
+          "baseline_exact_full_state": 35
+        },
+        "five_laws_unseen_tables": {
+          "total": 75,
+          "exact_full_state": 43,
+          "selection_exact": 41,
+          "nontrivial": 58,
+          "correct_nontrivial": 31,
+          "no_op": 17,
+          "correct_no_op": 12,
+          "conflict_worlds": 51,
+          "correct_conflict": 27,
+          "invalid_numeric": 5,
+          "baseline_exact_full_state": 27
+        }
+      },
+      "priority_counterfactual": {
+        "discriminating_pairs": 45,
+        "both_correct": 23,
+        "prediction_changed": 29,
+        "attempts": 117
+      },
+      "opposing_same_pair": {
+        "total": 35,
+        "exact_full_state": 30,
+        "selection_exact": 29,
+        "nontrivial": 35,
+        "correct_nontrivial": 30,
+        "no_op": 0,
+        "correct_no_op": 0,
+        "conflict_worlds": 35,
+        "correct_conflict": 30,
+        "invalid_numeric": 0,
+        "baseline_exact_full_state": 28,
+        "attempted": 432
+      },
+      "renaming": {
+        "total": 35,
+        "equivariant": 35
+      },
+      "rollouts": {
+        "45": {
+          "episodes": 12,
+          "length": 45,
+          "complete": 3,
+          "exact_steps": 154,
+          "nontrivial_actions": 146,
+          "invalid_episodes": 6
+        },
+        "90": {
+          "episodes": 12,
+          "length": 90,
+          "complete": 3,
+          "exact_steps": 289,
+          "nontrivial_actions": 267,
+          "invalid_episodes": 6
+        }
+      },
+      "source": "audit_763.json"
+    }
+  },
+  "test_results": {
+    "early_versions": "526 passed",
+    "v50_v56": "282 passed + 1 xfailed",
+    "v57": "118 passed",
+    "v58_v76": "216 passed",
+    "system": "11 passed",
+    "total_passed": 1153,
+    "total_expected_xfail": 1
+  },
+  "limitations": [
+    "Structured atom lookup and typed write-back remain fixed infrastructure",
+    "One winner only: cannot simultaneously apply independent non-conflicting actions",
+    "Pretrained v7.5 gate and legality heads frozen",
+    "Performance on priority counterfactual, opposing same-pair effects and unseen truth tables is not robust",
+    "Rollout uses fixed law library, often stops early on invalid stock; full 90-step rate not general long-horizon proof"
+  ],
+  "second_independent_opposing_same_pair": {
+    "761": {
+      "total": 35,
+      "exact_full_state": 20,
+      "selection_exact": 20,
+      "nontrivial": 35,
+      "correct_nontrivial": 20,
+      "no_op": 0,
+      "correct_no_op": 0,
+      "conflict_worlds": 35,
+      "correct_conflict": 20,
+      "invalid_numeric": 0,
+      "baseline_exact_full_state": 21,
+      "attempted": 292
+    },
+    "762": {
+      "total": 35,
+      "exact_full_state": 19,
+      "selection_exact": 19,
+      "nontrivial": 35,
+      "correct_nontrivial": 19,
+      "no_op": 0,
+      "correct_no_op": 0,
+      "conflict_worlds": 35,
+      "correct_conflict": 19,
+      "invalid_numeric": 0,
+      "baseline_exact_full_state": 21,
+      "attempted": 292
+    },
+    "763": {
+      "total": 35,
+      "exact_full_state": 20,
+      "selection_exact": 20,
+      "nontrivial": 35,
+      "correct_nontrivial": 20,
+      "no_op": 0,
+      "correct_no_op": 0,
+      "conflict_worlds": 35,
+      "correct_conflict": 20,
+      "invalid_numeric": 0,
+      "baseline_exact_full_state": 20,
+      "attempted": 292
+    }
+  }
+}

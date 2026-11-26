@@ -1,0 +1,32 @@
+{
+  "seed": 27543,
+  "n_per_length": 20,
+  "validity_source": "frozen v2.5 neural head",
+  "effect_source": "new v2.7 supervised selector",
+  "outcomes": {
+    "2": {
+      "full": 20,
+      "prefix_correct": 40,
+      "prefix_total": 40,
+      "invalid": 0,
+      "abstain": 0,
+      "episodes": 20
+    },
+    "4": {
+      "full": 20,
+      "prefix_correct": 80,
+      "prefix_total": 80,
+      "invalid": 0,
+      "abstain": 0,
+      "episodes": 20
+    },
+    "6": {
+      "full": 20,
+      "prefix_correct": 120,
+      "prefix_total": 120,
+      "invalid": 0,
+      "abstain": 0,
+      "episodes": 20
+    }
+  }
+}

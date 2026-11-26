@@ -1,0 +1,16 @@
+1 valid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 2.0
+1 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 2.0
+2 valid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 2.0
+2 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 2.0
+3 valid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 3.0
+3 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 3.0
+4 valid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 4.0
+4 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 4.0
+5 valid {'v24': 0, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 6.0
+5 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 6.0
+6 valid {'v24': 0, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 7.0
+6 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 7.0
+7 valid {'v24': 0, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 8.0
+7 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 8.0
+8 valid {'v24': 0, 'v25_early': 50, 'v25_full': 50, 'noop': 0, 'symbolic_oracle_validity': 50} mean early steps 9.0
+8 invalid {'v24': 50, 'v25_early': 50, 'v25_full': 50, 'noop': 50, 'symbolic_oracle_validity': 50} mean early steps 9.0

@@ -1,0 +1,3 @@
+jepa epoch 1 val_exact 203/280 thr 0.35 flip_F1 0.8497
+jepa epoch 2 val_exact 280/280 thr 0.35 flip_F1 1.0
+jepa epoch 3 val_exact 279/280 thr 0.35 flip_F1 0.9988

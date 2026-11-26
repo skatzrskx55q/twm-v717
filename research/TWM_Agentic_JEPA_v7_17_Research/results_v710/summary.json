@@ -1,0 +1,751 @@
+{
+  "version": "7.10",
+  "status": "research",
+  "hypothesis": "joint learned energy of raw numeric + relational subset projections",
+  "baseline": "v7.9 checkpoint 791 or 792 matched to v7.10 parent",
+  "teacher_inference": false,
+  "programmatic_repair": false,
+  "max_exhaustive_proposals": 8,
+  "train_seeds": [
+    801,
+    802,
+    803
+  ],
+  "relation_ablation": 803,
+  "training_amounts": "1..3",
+  "audits": {
+    "a": {
+      "801": {
+        "worlds": 315,
+        "exact": 285,
+        "parent_exact": 251,
+        "invalid_numeric": 2,
+        "parent_invalid_numeric": 3,
+        "opposed_relations": 1,
+        "parent_opposed_relations": 32,
+        "joint_reference": 241,
+        "joint_exact": 212,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 19,
+          "prediction_changed": 25
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 30,
+            "baseline": 26,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "renamed_world": {
+            "exact": 32,
+            "baseline": 28,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "large_twelve_entities": {
+            "exact": 32,
+            "baseline": 30,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "five_laws_ood": {
+            "exact": 34,
+            "baseline": 28,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 24,
+            "baseline": 23,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 34,
+            "baseline": 33,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "simultaneous_compatible": {
+            "exact": 35,
+            "baseline": 35,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 34,
+            "baseline": 32,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 30,
+            "baseline": 16,
+            "worlds": 35,
+            "opposed": 1
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 197,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 25,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 196,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 377,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 25,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 376,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            }
+          }
+        }
+      },
+      "802": {
+        "worlds": 315,
+        "exact": 275,
+        "parent_exact": 245,
+        "invalid_numeric": 8,
+        "parent_invalid_numeric": 14,
+        "opposed_relations": 0,
+        "parent_opposed_relations": 23,
+        "joint_reference": 241,
+        "joint_exact": 204,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 20,
+          "prediction_changed": 25
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 29,
+            "baseline": 23,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "renamed_world": {
+            "exact": 33,
+            "baseline": 30,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "large_twelve_entities": {
+            "exact": 31,
+            "baseline": 31,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "five_laws_ood": {
+            "exact": 30,
+            "baseline": 27,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 27,
+            "baseline": 27,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 35,
+            "baseline": 34,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "simultaneous_compatible": {
+            "exact": 35,
+            "baseline": 35,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 26,
+            "baseline": 23,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 29,
+            "baseline": 15,
+            "worlds": 35,
+            "opposed": 0
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 8,
+              "completed": 0,
+              "exact_steps": 18,
+              "teacher_state_change_steps": 23,
+              "exact_change_steps": 18,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 1,
+              "exact_steps": 64,
+              "teacher_state_change_steps": 23,
+              "exact_change_steps": 19,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 8,
+              "completed": 0,
+              "exact_steps": 18,
+              "teacher_state_change_steps": 23,
+              "exact_change_steps": 18,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 1,
+              "exact_steps": 109,
+              "teacher_state_change_steps": 23,
+              "exact_change_steps": 19,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            }
+          }
+        }
+      },
+      "803": {
+        "worlds": 315,
+        "exact": 254,
+        "parent_exact": 251,
+        "invalid_numeric": 1,
+        "parent_invalid_numeric": 3,
+        "opposed_relations": 26,
+        "parent_opposed_relations": 32,
+        "joint_reference": 241,
+        "joint_exact": 183,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 16,
+          "prediction_changed": 24
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 27,
+            "baseline": 26,
+            "worlds": 35,
+            "opposed": 4
+          },
+          "renamed_world": {
+            "exact": 30,
+            "baseline": 28,
+            "worlds": 35,
+            "opposed": 2
+          },
+          "large_twelve_entities": {
+            "exact": 30,
+            "baseline": 30,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "five_laws_ood": {
+            "exact": 28,
+            "baseline": 28,
+            "worlds": 35,
+            "opposed": 3
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 23,
+            "baseline": 23,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 34,
+            "baseline": 33,
+            "worlds": 35,
+            "opposed": 1
+          },
+          "simultaneous_compatible": {
+            "exact": 35,
+            "baseline": 35,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 30,
+            "baseline": 32,
+            "worlds": 35,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 17,
+            "baseline": 16,
+            "worlds": 35,
+            "opposed": 16
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 195,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 23,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 196,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 375,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 23,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 8,
+              "completed": 4,
+              "exact_steps": 376,
+              "teacher_state_change_steps": 26,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 4,
+              "opposed_steps": 0
+            }
+          }
+        }
+      }
+    },
+    "b": {
+      "801": {
+        "worlds": 270,
+        "exact": 237,
+        "parent_exact": 213,
+        "invalid_numeric": 3,
+        "parent_invalid_numeric": 3,
+        "opposed_relations": 0,
+        "parent_opposed_relations": 26,
+        "joint_reference": 208,
+        "joint_exact": 178,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 20,
+          "prediction_changed": 25
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 27,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "renamed_world": {
+            "exact": 28,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "large_twelve_entities": {
+            "exact": 25,
+            "baseline": 22,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "five_laws_ood": {
+            "exact": 22,
+            "baseline": 23,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 18,
+            "baseline": 16,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 30,
+            "baseline": 29,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "simultaneous_compatible": {
+            "exact": 30,
+            "baseline": 30,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 28,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 29,
+            "baseline": 12,
+            "worlds": 30,
+            "opposed": 0
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 212,
+              "teacher_state_change_steps": 44,
+              "exact_change_steps": 39,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 191,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 392,
+              "teacher_state_change_steps": 44,
+              "exact_change_steps": 39,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 371,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            }
+          }
+        }
+      },
+      "802": {
+        "worlds": 270,
+        "exact": 220,
+        "parent_exact": 192,
+        "invalid_numeric": 15,
+        "parent_invalid_numeric": 20,
+        "opposed_relations": 0,
+        "parent_opposed_relations": 23,
+        "joint_reference": 208,
+        "joint_exact": 165,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 22,
+          "prediction_changed": 25
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 25,
+            "baseline": 24,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "renamed_world": {
+            "exact": 27,
+            "baseline": 25,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "large_twelve_entities": {
+            "exact": 25,
+            "baseline": 19,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "five_laws_ood": {
+            "exact": 22,
+            "baseline": 20,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 20,
+            "baseline": 18,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 27,
+            "baseline": 28,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "simultaneous_compatible": {
+            "exact": 29,
+            "baseline": 29,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 20,
+            "baseline": 17,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 25,
+            "baseline": 12,
+            "worlds": 30,
+            "opposed": 0
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 10,
+              "completed": 0,
+              "exact_steps": 48,
+              "teacher_state_change_steps": 40,
+              "exact_change_steps": 18,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 1,
+              "exact_steps": 97,
+              "teacher_state_change_steps": 41,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 10,
+              "completed": 0,
+              "exact_steps": 93,
+              "teacher_state_change_steps": 40,
+              "exact_change_steps": 18,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 1,
+              "exact_steps": 187,
+              "teacher_state_change_steps": 41,
+              "exact_change_steps": 24,
+              "invalid_numeric_stops": 7,
+              "opposed_steps": 0
+            }
+          }
+        }
+      },
+      "803": {
+        "worlds": 270,
+        "exact": 216,
+        "parent_exact": 213,
+        "invalid_numeric": 3,
+        "parent_invalid_numeric": 3,
+        "opposed_relations": 22,
+        "parent_opposed_relations": 26,
+        "joint_reference": 208,
+        "joint_exact": 156,
+        "counterfactual": {
+          "discriminating": 25,
+          "both_exact": 14,
+          "prediction_changed": 22
+        },
+        "permutation": {
+          "total": 20,
+          "equivariant": 20
+        },
+        "suites": {
+          "familiar_mix": {
+            "exact": 27,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 1
+          },
+          "renamed_world": {
+            "exact": 27,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 3
+          },
+          "large_twelve_entities": {
+            "exact": 22,
+            "baseline": 22,
+            "worlds": 30,
+            "opposed": 4
+          },
+          "five_laws_ood": {
+            "exact": 22,
+            "baseline": 23,
+            "worlds": 30,
+            "opposed": 2
+          },
+          "amounts_5_to_8_ood": {
+            "exact": 16,
+            "baseline": 16,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "unseen_boolean_tables": {
+            "exact": 29,
+            "baseline": 29,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "simultaneous_compatible": {
+            "exact": 30,
+            "baseline": 30,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "competing_resource": {
+            "exact": 27,
+            "baseline": 27,
+            "worlds": 30,
+            "opposed": 0
+          },
+          "opposing_relations": {
+            "exact": 16,
+            "baseline": 12,
+            "worlds": 30,
+            "opposed": 12
+          }
+        },
+        "autonomous": {
+          "45": {
+            "model": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 191,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 191,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            }
+          },
+          "90": {
+            "model": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 371,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            },
+            "baseline": {
+              "episodes": 10,
+              "completed": 4,
+              "exact_steps": 371,
+              "teacher_state_change_steps": 42,
+              "exact_change_steps": 21,
+              "invalid_numeric_stops": 5,
+              "opposed_steps": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "regression": {
+    "passed": 1215,
+    "expected_xfail": 1,
+    "scope": "tests/",
+    "groups": {
+      "A": 443,
+      "B": 151,
+      "C": 167,
+      "D": 118,
+      "E": 336
+    },
+    "note": "All disjoint groups completed; original_agentic_jepa third-party tests not included."
+  },
+  "limitations": [
+    "fixed typed decoder",
+    "not general natural-language rule execution",
+    "exhaustive exponential 2^n search n<=8",
+    "few actual changes in 90-step rollouts",
+    "no evidence of improved long-horizon autonomy across seeds",
+    "frozen parent neural candidates; name-based grouping still infrastructure"
+  ]
+}

@@ -1,0 +1,2 @@
+quaternary {"status": "complete", "valid": true, "added_facts": 1, "removed_facts": 1, "exact_if_grounded": true}
+role_scrambled {"status": "partial_ambiguous", "valid": true, "added_facts": 0, "removed_facts": 0, "exact_if_grounded": null}

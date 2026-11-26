@@ -1,0 +1,82 @@
+{
+  "seed": 871,
+  "parent_path": "checkpoints_v711/checkpoint_811.pt",
+  "use_edges": true,
+  "steps": 110,
+  "episodes": 42,
+  "training_anchor": 125,
+  "training_hard": 76,
+  "collection": {
+    "episodes": 42,
+    "errors": 38,
+    "omissions": 17,
+    "extras": 23,
+    "invalid_numeric": 0
+  },
+  "validation": {
+    "episodes": 10,
+    "errors": 8,
+    "omissions": 4,
+    "extras": 4,
+    "invalid_numeric": 0
+  },
+  "log": [
+    {
+      "step": 0,
+      "hard": 7,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.50641
+    },
+    {
+      "step": 20,
+      "hard": 7,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.41126
+    },
+    {
+      "step": 40,
+      "hard": 7,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.71948
+    },
+    {
+      "step": 60,
+      "hard": 9,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.14388
+    },
+    {
+      "step": 80,
+      "hard": 11,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.23199
+    },
+    {
+      "step": 100,
+      "hard": 11,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.50098
+    },
+    {
+      "step": 109,
+      "hard": 11,
+      "hard_n": 16,
+      "anchor": 29,
+      "anchor_n": 29,
+      "loss": 0.36322
+    }
+  ],
+  "elapsed_seconds": 10.31
+}

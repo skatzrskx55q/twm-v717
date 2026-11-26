@@ -1,0 +1,181 @@
+{
+  "ungated": {
+    "in_grammar": {
+      "exact": 865,
+      "total": 900,
+      "changed_exact": 471,
+      "changed": 471,
+      "refused_exact": 394,
+      "refused": 429
+    },
+    "larger_worlds": {
+      "exact": 868,
+      "total": 900,
+      "changed_exact": 423,
+      "changed": 423,
+      "refused_exact": 445,
+      "refused": 477
+    },
+    "very_large_worlds": {
+      "exact": 417,
+      "total": 450,
+      "changed_exact": 249,
+      "changed": 249,
+      "refused_exact": 168,
+      "refused": 201
+    },
+    "untrained_amount_6": {
+      "exact": 170,
+      "total": 450,
+      "changed_exact": 0,
+      "changed": 240,
+      "refused_exact": 170,
+      "refused": 210
+    }
+  },
+  "gated": {
+    "in_grammar": {
+      "exact": 887,
+      "total": 900,
+      "changed_exact": 469,
+      "changed": 471,
+      "refused_exact": 418,
+      "refused": 429
+    },
+    "larger_worlds": {
+      "exact": 886,
+      "total": 900,
+      "changed_exact": 419,
+      "changed": 423,
+      "refused_exact": 467,
+      "refused": 477
+    },
+    "very_large_worlds": {
+      "exact": 435,
+      "total": 450,
+      "changed_exact": 249,
+      "changed": 249,
+      "refused_exact": 186,
+      "refused": 201
+    },
+    "untrained_amount_6": {
+      "exact": 203,
+      "total": 450,
+      "changed_exact": 0,
+      "changed": 240,
+      "refused_exact": 203,
+      "refused": 210
+    }
+  },
+  "counterfactual": {
+    "ungated": {
+      "both_exact": 446,
+      "total": 450
+    },
+    "gated": {
+      "both_exact": 428,
+      "total": 450
+    }
+  },
+  "permutation": {
+    "ungated": 300,
+    "gated": 300,
+    "total_each": 300
+  },
+  "rollout": {
+    "ungated": {
+      "exact_steps": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "first_error_step": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "halted_at_step": [
+        1,
+        11,
+        1,
+        1,
+        11,
+        1,
+        1,
+        11,
+        1
+      ]
+    },
+    "gated": {
+      "exact_steps": [
+        8,
+        9,
+        10,
+        8,
+        10,
+        5,
+        8,
+        16,
+        5
+      ],
+      "first_error_step": [
+        9,
+        10,
+        11,
+        9,
+        11,
+        6,
+        9,
+        17,
+        6
+      ],
+      "halted_at_step": [
+        null,
+        null,
+        11,
+        26,
+        11,
+        6,
+        11,
+        36,
+        6
+      ]
+    }
+  },
+  "regression": {
+    "historical_early": 537,
+    "historical_recent": 456,
+    "new_v61": 16,
+    "passed_total": 1009,
+    "xfailed": 1
+  },
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5"
+  },
+  "tested_features": [
+    "transfer",
+    "consume",
+    "produce",
+    "capacities",
+    "owner relation",
+    "link relation",
+    "near relation",
+    "world law switches",
+    "consistent renumbering",
+    "autonomous no-teacher rollouts"
+  ]
+}

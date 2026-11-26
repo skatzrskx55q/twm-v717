@@ -1,0 +1,462 @@
+{
+  "experiment": "TWM v4.2 learned reliability + split conformal",
+  "calibration_split_n": 2400,
+  "target_marginal_set_coverage_ID": 0.9,
+  "experience_guard_ID_threshold": 0.9350661635398865,
+  "simple_baseline_ID_threshold": 0.7142857313156128,
+  "experience_guard_calibration_worlds": 350,
+  "conformal_qhat_learned": 0.6326907873153687,
+  "conformal_qhat_original": 0.6504579484462738,
+  "crucial_limit": "coverage guarantee is marginal and requires exchangeability; it does not transfer to shifted law families",
+  "shift_warnings": "No absolute OOD detection guarantee; both confidence and reliability models may be confidently wrong on unseen law types.",
+  "experiments": {
+    "in_distribution": {
+      "case_generation_seed": 42901,
+      "law_family": "train",
+      "n_conditions_range": [
+        3,
+        5
+      ],
+      "n_obs_range": [
+        6,
+        18
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 277,
+        "point_accuracy": 0.7914,
+        "coverage_fraction": 0.7457,
+        "accepted": 261,
+        "accepted_correct": 226,
+        "accepted_errors": 35,
+        "accepted_accuracy": 0.8659,
+        "prediction_set_coverage": 0.9,
+        "wrong_high_confidence_ge_0_8": 11,
+        "mean_confidence": 0.7566
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 277,
+        "point_accuracy": 0.7914,
+        "coverage_fraction": 0.6571,
+        "accepted": 230,
+        "accepted_correct": 199,
+        "accepted_errors": 31,
+        "accepted_accuracy": 0.8652,
+        "prediction_set_coverage": 0.9,
+        "wrong_high_confidence_ge_0_8": 11,
+        "mean_confidence": 0.7566,
+        "model_mismatch_rejected": 34,
+        "mean_observed_experience_loss": 0.4864,
+        "set_coverage_after_guard": 0.9114
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 254,
+        "accepted_errors": 34,
+        "accepted_correct": 220,
+        "model_mismatch_rejected": 18,
+        "mean_neighbor_error": 0.3125
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 276,
+        "point_accuracy": 0.7886,
+        "coverage_fraction": 0.74,
+        "accepted": 259,
+        "accepted_correct": 228,
+        "accepted_errors": 31,
+        "accepted_accuracy": 0.8803,
+        "prediction_set_coverage": 0.9114,
+        "wrong_high_confidence_ge_0_8": 12,
+        "mean_confidence": 0.7754
+      }
+    },
+    "size_shift_6_factors": {
+      "case_generation_seed": 42902,
+      "law_family": "train",
+      "n_conditions_range": [
+        6,
+        6
+      ],
+      "n_obs_range": [
+        14,
+        14
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 301,
+        "point_accuracy": 0.86,
+        "coverage_fraction": 0.8371,
+        "accepted": 293,
+        "accepted_correct": 263,
+        "accepted_errors": 30,
+        "accepted_accuracy": 0.8976,
+        "prediction_set_coverage": 0.9143,
+        "wrong_high_confidence_ge_0_8": 10,
+        "mean_confidence": 0.7896
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 301,
+        "point_accuracy": 0.86,
+        "coverage_fraction": 0.7886,
+        "accepted": 276,
+        "accepted_correct": 251,
+        "accepted_errors": 25,
+        "accepted_accuracy": 0.9094,
+        "prediction_set_coverage": 0.9143,
+        "wrong_high_confidence_ge_0_8": 10,
+        "mean_confidence": 0.7896,
+        "model_mismatch_rejected": 21,
+        "mean_observed_experience_loss": 0.4301,
+        "set_coverage_after_guard": 0.9286
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 292,
+        "accepted_errors": 30,
+        "accepted_correct": 262,
+        "model_mismatch_rejected": 1,
+        "mean_neighbor_error": 0.2639
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 298,
+        "point_accuracy": 0.8514,
+        "coverage_fraction": 0.84,
+        "accepted": 294,
+        "accepted_correct": 263,
+        "accepted_errors": 31,
+        "accepted_accuracy": 0.8946,
+        "prediction_set_coverage": 0.9114,
+        "wrong_high_confidence_ge_0_8": 13,
+        "mean_confidence": 0.8244
+      }
+    },
+    "novel_xor3_xnor3": {
+      "case_generation_seed": 42903,
+      "law_family": "ood",
+      "n_conditions_range": [
+        6,
+        6
+      ],
+      "n_obs_range": [
+        14,
+        14
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 147,
+        "point_accuracy": 0.42,
+        "coverage_fraction": 0.8371,
+        "accepted": 293,
+        "accepted_correct": 117,
+        "accepted_errors": 176,
+        "accepted_accuracy": 0.3993,
+        "prediction_set_coverage": 0.4971,
+        "wrong_high_confidence_ge_0_8": 139,
+        "mean_confidence": 0.8125
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 147,
+        "point_accuracy": 0.42,
+        "coverage_fraction": 0.1629,
+        "accepted": 57,
+        "accepted_correct": 23,
+        "accepted_errors": 34,
+        "accepted_accuracy": 0.4035,
+        "prediction_set_coverage": 0.4971,
+        "wrong_high_confidence_ge_0_8": 139,
+        "mean_confidence": 0.8125,
+        "model_mismatch_rejected": 279,
+        "mean_observed_experience_loss": 1.5467,
+        "set_coverage_after_guard": 0.9029
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 265,
+        "accepted_errors": 160,
+        "accepted_correct": 105,
+        "model_mismatch_rejected": 33,
+        "mean_neighbor_error": 0.5367
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 149,
+        "point_accuracy": 0.4257,
+        "coverage_fraction": 0.8457,
+        "accepted": 296,
+        "accepted_correct": 118,
+        "accepted_errors": 178,
+        "accepted_accuracy": 0.3986,
+        "prediction_set_coverage": 0.4914,
+        "wrong_high_confidence_ge_0_8": 148,
+        "mean_confidence": 0.8392
+      }
+    },
+    "novel_xor3_xnor3_more_evidence": {
+      "case_generation_seed": 42904,
+      "law_family": "ood",
+      "n_conditions_range": [
+        7,
+        7
+      ],
+      "n_obs_range": [
+        28,
+        28
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 159,
+        "point_accuracy": 0.4543,
+        "coverage_fraction": 0.92,
+        "accepted": 322,
+        "accepted_correct": 144,
+        "accepted_errors": 178,
+        "accepted_accuracy": 0.4472,
+        "prediction_set_coverage": 0.4914,
+        "wrong_high_confidence_ge_0_8": 139,
+        "mean_confidence": 0.8644
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 159,
+        "point_accuracy": 0.4543,
+        "coverage_fraction": 0.0914,
+        "accepted": 32,
+        "accepted_correct": 16,
+        "accepted_errors": 16,
+        "accepted_accuracy": 0.5,
+        "prediction_set_coverage": 0.4914,
+        "wrong_high_confidence_ge_0_8": 139,
+        "mean_confidence": 0.8644,
+        "model_mismatch_rejected": 314,
+        "mean_observed_experience_loss": 1.6506,
+        "set_coverage_after_guard": 0.9543
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 320,
+        "accepted_errors": 177,
+        "accepted_correct": 143,
+        "model_mismatch_rejected": 3,
+        "mean_neighbor_error": 0.4654
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 159,
+        "point_accuracy": 0.4543,
+        "coverage_fraction": 0.8486,
+        "accepted": 297,
+        "accepted_correct": 135,
+        "accepted_errors": 162,
+        "accepted_accuracy": 0.4545,
+        "prediction_set_coverage": 0.5371,
+        "wrong_high_confidence_ge_0_8": 126,
+        "mean_confidence": 0.8395
+      }
+    },
+    "more_noise_id_laws": {
+      "case_generation_seed": 42905,
+      "law_family": "train",
+      "n_conditions_range": [
+        3,
+        5
+      ],
+      "n_obs_range": [
+        6,
+        18
+      ],
+      "noise_probability": 0.12,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 246,
+        "point_accuracy": 0.7029,
+        "coverage_fraction": 0.8029,
+        "accepted": 281,
+        "accepted_correct": 212,
+        "accepted_errors": 69,
+        "accepted_accuracy": 0.7544,
+        "prediction_set_coverage": 0.8029,
+        "wrong_high_confidence_ge_0_8": 31,
+        "mean_confidence": 0.7741
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 246,
+        "point_accuracy": 0.7029,
+        "coverage_fraction": 0.5743,
+        "accepted": 201,
+        "accepted_correct": 154,
+        "accepted_errors": 47,
+        "accepted_accuracy": 0.7662,
+        "prediction_set_coverage": 0.8029,
+        "wrong_high_confidence_ge_0_8": 31,
+        "mean_confidence": 0.7741,
+        "model_mismatch_rejected": 87,
+        "mean_observed_experience_loss": 0.7518,
+        "set_coverage_after_guard": 0.8657
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 265,
+        "accepted_errors": 66,
+        "accepted_correct": 199,
+        "model_mismatch_rejected": 26,
+        "mean_neighbor_error": 0.4007
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 246,
+        "point_accuracy": 0.7029,
+        "coverage_fraction": 0.7943,
+        "accepted": 278,
+        "accepted_correct": 210,
+        "accepted_errors": 68,
+        "accepted_accuracy": 0.7554,
+        "prediction_set_coverage": 0.8057,
+        "wrong_high_confidence_ge_0_8": 40,
+        "mean_confidence": 0.7924
+      }
+    },
+    "novel_parity_4_factors": {
+      "case_generation_seed": 42906,
+      "law_family": "parity4",
+      "n_conditions_range": [
+        6,
+        6
+      ],
+      "n_obs_range": [
+        14,
+        14
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 143,
+        "point_accuracy": 0.4086,
+        "coverage_fraction": 0.84,
+        "accepted": 294,
+        "accepted_correct": 115,
+        "accepted_errors": 179,
+        "accepted_accuracy": 0.3912,
+        "prediction_set_coverage": 0.4886,
+        "wrong_high_confidence_ge_0_8": 134,
+        "mean_confidence": 0.8092
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 143,
+        "point_accuracy": 0.4086,
+        "coverage_fraction": 0.1229,
+        "accepted": 43,
+        "accepted_correct": 16,
+        "accepted_errors": 27,
+        "accepted_accuracy": 0.3721,
+        "prediction_set_coverage": 0.4886,
+        "wrong_high_confidence_ge_0_8": 134,
+        "mean_confidence": 0.8092,
+        "model_mismatch_rejected": 298,
+        "mean_observed_experience_loss": 1.7118,
+        "set_coverage_after_guard": 0.9229
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 209,
+        "accepted_errors": 128,
+        "accepted_correct": 81,
+        "model_mismatch_rejected": 99,
+        "mean_neighbor_error": 0.6471
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 144,
+        "point_accuracy": 0.4114,
+        "coverage_fraction": 0.8429,
+        "accepted": 295,
+        "accepted_correct": 115,
+        "accepted_errors": 180,
+        "accepted_accuracy": 0.3898,
+        "prediction_set_coverage": 0.4857,
+        "wrong_high_confidence_ge_0_8": 142,
+        "mean_confidence": 0.8363
+      }
+    },
+    "novel_majority_3_factors": {
+      "case_generation_seed": 42907,
+      "law_family": "majority3",
+      "n_conditions_range": [
+        6,
+        6
+      ],
+      "n_obs_range": [
+        14,
+        14
+      ],
+      "noise_probability": 0.02,
+      "unseen_queries_only": true,
+      "learned_risk": {
+        "n": 350,
+        "point_correct": 250,
+        "point_accuracy": 0.7143,
+        "coverage_fraction": 0.8257,
+        "accepted": 289,
+        "accepted_correct": 221,
+        "accepted_errors": 68,
+        "accepted_accuracy": 0.7647,
+        "prediction_set_coverage": 0.8057,
+        "wrong_high_confidence_ge_0_8": 34,
+        "mean_confidence": 0.8012
+      },
+      "experience_guarded_risk": {
+        "n": 350,
+        "point_correct": 250,
+        "point_accuracy": 0.7143,
+        "coverage_fraction": 0.7057,
+        "accepted": 247,
+        "accepted_correct": 183,
+        "accepted_errors": 64,
+        "accepted_accuracy": 0.7409,
+        "prediction_set_coverage": 0.8057,
+        "wrong_high_confidence_ge_0_8": 34,
+        "mean_confidence": 0.8012,
+        "model_mismatch_rejected": 54,
+        "mean_observed_experience_loss": 0.5971,
+        "set_coverage_after_guard": 0.8171
+      },
+      "simple_nearest_neighbor_guard_control": {
+        "threshold": 0.7142857313156128,
+        "accepted": 289,
+        "accepted_errors": 68,
+        "accepted_correct": 221,
+        "model_mismatch_rejected": 1,
+        "mean_neighbor_error": 0.2878
+      },
+      "original_v41_confidence": {
+        "n": 350,
+        "point_correct": 251,
+        "point_accuracy": 0.7171,
+        "coverage_fraction": 0.8114,
+        "accepted": 284,
+        "accepted_correct": 218,
+        "accepted_errors": 66,
+        "accepted_accuracy": 0.7676,
+        "prediction_set_coverage": 0.8114,
+        "wrong_high_confidence_ge_0_8": 42,
+        "mean_confidence": 0.8267
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "version": "v5.4",
+  "seed": 56,
+  "steps": 280,
+  "batch": 10,
+  "config": {
+    "dim": 48
+  },
+  "pretrain_steps": 240,
+  "freeze_match": true,
+  "pretrain_trace": [
+    [
+      0,
+      0.697407
+    ],
+    [
+      50,
+      0.001484
+    ],
+    [
+      100,
+      0.000227
+    ],
+    [
+      150,
+      0.000173
+    ],
+    [
+      200,
+      0.000139
+    ],
+    [
+      239,
+      0.00011
+    ]
+  ],
+  "trace": [
+    [
+      0,
+      2.24363
+    ],
+    [
+      40,
+      0.30018
+    ],
+    [
+      80,
+      0.00536
+    ],
+    [
+      120,
+      0.00193
+    ],
+    [
+      160,
+      0.00196
+    ],
+    [
+      200,
+      0.00101
+    ],
+    [
+      240,
+      0.00072
+    ],
+    [
+      279,
+      0.00042
+    ]
+  ],
+  "evaluation": {
+    "in_distribution": {
+      "exact": 160,
+      "total": 160,
+      "pointer_exact": 160,
+      "changes_exact": 147,
+      "changes_total": 147,
+      "tp": 469,
+      "fp": 0,
+      "fn": 0,
+      "pointer_precision": 1.0,
+      "pointer_recall": 1.0
+    },
+    "more_entities": {
+      "exact": 160,
+      "total": 160,
+      "pointer_exact": 160,
+      "changes_exact": 135,
+      "changes_total": 135,
+      "tp": 454,
+      "fp": 0,
+      "fn": 0,
+      "pointer_precision": 1.0,
+      "pointer_recall": 1.0
+    },
+    "new_predicate_names": {
+      "exact": 160,
+      "total": 160,
+      "pointer_exact": 160,
+      "changes_exact": 143,
+      "changes_total": 143,
+      "tp": 441,
+      "fp": 0,
+      "fn": 0,
+      "pointer_precision": 1.0,
+      "pointer_recall": 1.0
+    },
+    "arity4_structural_shift": {
+      "exact": 160,
+      "total": 160,
+      "pointer_exact": 160,
+      "changes_exact": 145,
+      "changes_total": 145,
+      "tp": 509,
+      "fp": 0,
+      "fn": 0,
+      "pointer_precision": 1.0,
+      "pointer_recall": 1.0
+    },
+    "longer_conjunctions": {
+      "exact": 160,
+      "total": 160,
+      "pointer_exact": 160,
+      "changes_exact": 117,
+      "changes_total": 117,
+      "tp": 306,
+      "fp": 0,
+      "fn": 0,
+      "pointer_precision": 1.0,
+      "pointer_recall": 1.0
+    }
+  }
+}

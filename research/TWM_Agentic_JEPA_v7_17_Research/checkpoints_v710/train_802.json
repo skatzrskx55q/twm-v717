@@ -1,0 +1,95 @@
+{
+  "seed": 802,
+  "steps": 420,
+  "worlds": 1600,
+  "parent_path": "checkpoints_v79/checkpoint_792.pt",
+  "relation_features": true,
+  "train_distribution": {
+    "worlds": 1600,
+    "teacher_positive": 3959,
+    "correct_candidates_retrieved": 3959,
+    "multi_effect_worlds": 1351
+  },
+  "validation_distribution": {
+    "worlds": 280,
+    "teacher_positive": 680,
+    "correct_candidates_retrieved": 680,
+    "multi_effect_worlds": 229
+  },
+  "best_validation_exact": 244,
+  "log": [
+    {
+      "step": 0,
+      "validation_subset_exact": 225,
+      "total": 280,
+      "loss": 0.72857
+    },
+    {
+      "step": 40,
+      "validation_subset_exact": 234,
+      "total": 280,
+      "loss": 0.74906
+    },
+    {
+      "step": 80,
+      "validation_subset_exact": 239,
+      "total": 280,
+      "loss": 0.1366
+    },
+    {
+      "step": 120,
+      "validation_subset_exact": 236,
+      "total": 280,
+      "loss": 0.42487
+    },
+    {
+      "step": 160,
+      "validation_subset_exact": 234,
+      "total": 280,
+      "loss": 0.16191
+    },
+    {
+      "step": 200,
+      "validation_subset_exact": 239,
+      "total": 280,
+      "loss": 0.32112
+    },
+    {
+      "step": 240,
+      "validation_subset_exact": 236,
+      "total": 280,
+      "loss": 0.21605
+    },
+    {
+      "step": 280,
+      "validation_subset_exact": 238,
+      "total": 280,
+      "loss": 0.20264
+    },
+    {
+      "step": 320,
+      "validation_subset_exact": 243,
+      "total": 280,
+      "loss": 0.43152
+    },
+    {
+      "step": 360,
+      "validation_subset_exact": 240,
+      "total": 280,
+      "loss": 0.16137
+    },
+    {
+      "step": 400,
+      "validation_subset_exact": 244,
+      "total": 280,
+      "loss": 0.55158
+    },
+    {
+      "step": 419,
+      "validation_subset_exact": 244,
+      "total": 280,
+      "loss": 1.33417
+    }
+  ],
+  "seconds": 18.81
+}

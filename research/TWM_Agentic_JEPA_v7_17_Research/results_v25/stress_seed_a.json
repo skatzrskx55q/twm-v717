@@ -1,0 +1,120 @@
+{
+  "seed": 73501,
+  "n": 35,
+  "rows": [
+    {
+      "hops": 2,
+      "marker": false,
+      "n": 35,
+      "counts": {
+        "exact": 0,
+        "picked_truth_endpoint": 0,
+        "tie_at_1e_5": 35,
+        "uncertain_margin_under_0_1": 35,
+        "valid": 35
+      },
+      "mean_margin": 0.0,
+      "max_margin": 0.0
+    },
+    {
+      "hops": 2,
+      "marker": true,
+      "n": 35,
+      "counts": {
+        "exact": 35,
+        "picked_truth_endpoint": 35,
+        "tie_at_1e_5": 0,
+        "uncertain_margin_under_0_1": 0,
+        "valid": 35
+      },
+      "mean_margin": 5.835949897766113,
+      "max_margin": 5.835949897766113
+    },
+    {
+      "hops": 4,
+      "marker": false,
+      "n": 35,
+      "counts": {
+        "exact": 0,
+        "picked_truth_endpoint": 0,
+        "tie_at_1e_5": 35,
+        "uncertain_margin_under_0_1": 35,
+        "valid": 35
+      },
+      "mean_margin": 0.0,
+      "max_margin": 0.0
+    },
+    {
+      "hops": 4,
+      "marker": true,
+      "n": 35,
+      "counts": {
+        "exact": 35,
+        "picked_truth_endpoint": 35,
+        "tie_at_1e_5": 0,
+        "uncertain_margin_under_0_1": 0,
+        "valid": 35
+      },
+      "mean_margin": 10.906493486676897,
+      "max_margin": 10.906494140625
+    },
+    {
+      "hops": 6,
+      "marker": false,
+      "n": 35,
+      "counts": {
+        "exact": 0,
+        "picked_truth_endpoint": 0,
+        "tie_at_1e_5": 35,
+        "uncertain_margin_under_0_1": 35,
+        "valid": 35
+      },
+      "mean_margin": 0.0,
+      "max_margin": 0.0
+    },
+    {
+      "hops": 6,
+      "marker": true,
+      "n": 35,
+      "counts": {
+        "exact": 35,
+        "picked_truth_endpoint": 35,
+        "tie_at_1e_5": 0,
+        "uncertain_margin_under_0_1": 0,
+        "valid": 35
+      },
+      "mean_margin": 10.906493868146624,
+      "max_margin": 10.906494140625
+    },
+    {
+      "hops": 8,
+      "marker": false,
+      "n": 35,
+      "counts": {
+        "exact": 0,
+        "picked_truth_endpoint": 0,
+        "tie_at_1e_5": 35,
+        "uncertain_margin_under_0_1": 35,
+        "valid": 35
+      },
+      "mean_margin": 0.0,
+      "max_margin": 0.0
+    },
+    {
+      "hops": 8,
+      "marker": true,
+      "n": 35,
+      "counts": {
+        "exact": 35,
+        "picked_truth_endpoint": 35,
+        "tie_at_1e_5": 0,
+        "uncertain_margin_under_0_1": 0,
+        "valid": 35
+      },
+      "mean_margin": 10.906493486676897,
+      "max_margin": 10.906494140625
+    }
+  ],
+  "runtime_s": 6.2,
+  "interpretation": "Unmarked twins are information-theoretically indistinguishable under node renaming; exact target choice is impossible without additional information. Marker gives identifying evidence. Do not interpret chance success on unmarked as learning."
+}

@@ -1,0 +1,791 @@
+{
+  "audits": {
+    "audit_A": {
+      "seed": 9160000,
+      "models": {
+        "parent851": {
+          "static_exact": 40,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 7,
+            "relation_conflict": 6,
+            "mixed": 6,
+            "none": 7,
+            "ordinary": 7
+          },
+          "omitted_static": 2,
+          "extra_static": 0,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 12.75,
+              "omissions": 3,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 3,
+                "extra": 1
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 23.75,
+              "omissions": 2,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 2,
+                "omission": 2
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 3,
+              "mean_exact_prefix": 67.75,
+              "omissions": 1,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 3,
+                "omission": 1
+              }
+            }
+          }
+        },
+        "trained861": {
+          "static_exact": 33,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 5,
+            "relation_conflict": 6,
+            "mixed": 5,
+            "none": 6,
+            "ordinary": 4
+          },
+          "omitted_static": 8,
+          "extra_static": 3,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 18.0,
+              "omissions": 2,
+              "extras": 3,
+              "both": 1,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "both": 1,
+                "extra": 2,
+                "omission": 1
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 16.5,
+              "omissions": 1,
+              "extras": 3,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 3,
+                "omission": 1
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 3,
+              "mean_exact_prefix": 67.75,
+              "omissions": 1,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 3,
+                "omission": 1
+              }
+            }
+          }
+        },
+        "control863": {
+          "static_exact": 40,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 7,
+            "relation_conflict": 6,
+            "mixed": 6,
+            "none": 7,
+            "ordinary": 7
+          },
+          "omitted_static": 2,
+          "extra_static": 0,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 12.75,
+              "omissions": 2,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 2,
+                "extra": 2
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 1,
+              "mean_exact_prefix": 36.5,
+              "omissions": 1,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 2,
+                "complete": 1,
+                "omission": 1
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 3,
+              "mean_exact_prefix": 67.75,
+              "omissions": 1,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 3,
+                "omission": 1
+              }
+            }
+          }
+        },
+        "parent852": {
+          "static_exact": 33,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 6,
+            "resource_conflict": 3,
+            "relation_conflict": 7,
+            "mixed": 3,
+            "none": 7,
+            "ordinary": 7
+          },
+          "omitted_static": 7,
+          "extra_static": 5,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 12.0,
+              "omissions": 0,
+              "extras": 4,
+              "both": 0,
+              "invalid_numeric": 2,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 4
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 1,
+              "mean_exact_prefix": 35.0,
+              "omissions": 0,
+              "extras": 3,
+              "both": 0,
+              "invalid_numeric": 2,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 3,
+                "complete": 1
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 2,
+              "mean_exact_prefix": 45.75,
+              "omissions": 0,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 2,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 2,
+                "extra": 2
+              }
+            }
+          }
+        },
+        "trained862": {
+          "static_exact": 39,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 6,
+            "resource_conflict": 6,
+            "relation_conflict": 7,
+            "mixed": 6,
+            "none": 7,
+            "ordinary": 7
+          },
+          "omitted_static": 2,
+          "extra_static": 1,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 12.75,
+              "omissions": 3,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 3,
+                "extra": 1
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 14.75,
+              "omissions": 3,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 3,
+                "extra": 1
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 1,
+              "mean_exact_prefix": 37.5,
+              "omissions": 2,
+              "extras": 2,
+              "both": 1,
+              "invalid_numeric": 0,
+              "opposing_relations": 1,
+              "error_reasons": {
+                "extra": 1,
+                "both": 1,
+                "omission": 1,
+                "complete": 1
+              }
+            }
+          }
+        }
+      },
+      "reference_activity": {
+        "standard": {
+          "reference_changed_steps": 360,
+          "reference_total_steps": 360,
+          "reference_activity_density": 1.0
+        },
+        "scrambled_ood": {
+          "reference_changed_steps": 356,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.9889
+        },
+        "blockmix": {
+          "reference_changed_steps": 229,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.6361
+        },
+        "alternate": {
+          "reference_changed_steps": 359,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.9972
+        }
+      }
+    },
+    "audit_B": {
+      "seed": 9260000,
+      "models": {
+        "parent851": {
+          "static_exact": 36,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 6,
+            "relation_conflict": 5,
+            "mixed": 6,
+            "none": 6,
+            "ordinary": 6
+          },
+          "omitted_static": 6,
+          "extra_static": 0,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 11.75,
+              "omissions": 4,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 4
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 8.5,
+              "omissions": 2,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 2,
+                "omission": 2
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 2,
+              "mean_exact_prefix": 55.0,
+              "omissions": 2,
+              "extras": 1,
+              "both": 1,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 2,
+                "omission": 1,
+                "both": 1
+              }
+            }
+          }
+        },
+        "trained861": {
+          "static_exact": 35,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 6,
+            "resource_conflict": 6,
+            "relation_conflict": 6,
+            "mixed": 5,
+            "none": 6,
+            "ordinary": 6
+          },
+          "omitted_static": 5,
+          "extra_static": 2,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 3,
+              "mean_exact_prefix": 68.75,
+              "omissions": 0,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 1,
+              "error_reasons": {
+                "complete": 3,
+                "extra": 1
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 22.5,
+              "omissions": 2,
+              "extras": 3,
+              "both": 1,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "both": 1,
+                "extra": 2,
+                "omission": 1
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 5.0,
+              "omissions": 2,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 2,
+                "omission": 2
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 2,
+              "mean_exact_prefix": 55.0,
+              "omissions": 2,
+              "extras": 1,
+              "both": 1,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 2,
+                "omission": 1,
+                "both": 1
+              }
+            }
+          }
+        },
+        "control863": {
+          "static_exact": 37,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 6,
+            "relation_conflict": 6,
+            "mixed": 6,
+            "none": 6,
+            "ordinary": 6
+          },
+          "omitted_static": 5,
+          "extra_static": 0,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 11.75,
+              "omissions": 4,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 4
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 8.75,
+              "omissions": 2,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 2,
+                "omission": 2
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 2,
+              "mean_exact_prefix": 65.5,
+              "omissions": 2,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 2,
+                "omission": 2
+              }
+            }
+          }
+        },
+        "parent852": {
+          "static_exact": 33,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 5,
+            "resource_conflict": 5,
+            "relation_conflict": 7,
+            "mixed": 5,
+            "none": 6,
+            "ordinary": 5
+          },
+          "omitted_static": 2,
+          "extra_static": 9,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 14.75,
+              "omissions": 1,
+              "extras": 4,
+              "both": 1,
+              "invalid_numeric": 2,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "both": 1,
+                "extra": 3
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 7.5,
+              "omissions": 1,
+              "extras": 3,
+              "both": 0,
+              "invalid_numeric": 1,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 3,
+                "omission": 1
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 2,
+              "mean_exact_prefix": 46.0,
+              "omissions": 0,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 2,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 2,
+                "extra": 2
+              }
+            }
+          }
+        },
+        "trained862": {
+          "static_exact": 38,
+          "static_total": 42,
+          "static_per_scenario": {
+            "compatible": 7,
+            "resource_conflict": 7,
+            "relation_conflict": 6,
+            "mixed": 6,
+            "none": 7,
+            "ordinary": 5
+          },
+          "omitted_static": 1,
+          "extra_static": 4,
+          "schedule": {
+            "standard": {
+              "episodes": 4,
+              "complete": 4,
+              "mean_exact_prefix": 90.0,
+              "omissions": 0,
+              "extras": 0,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "complete": 4
+              }
+            },
+            "scrambled_ood": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 15.0,
+              "omissions": 3,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 1,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "omission": 3,
+                "extra": 1
+              }
+            },
+            "blockmix": {
+              "episodes": 4,
+              "complete": 0,
+              "mean_exact_prefix": 13.5,
+              "omissions": 3,
+              "extras": 1,
+              "both": 0,
+              "invalid_numeric": 0,
+              "opposing_relations": 0,
+              "error_reasons": {
+                "extra": 1,
+                "omission": 3
+              }
+            },
+            "alternate": {
+              "episodes": 4,
+              "complete": 1,
+              "mean_exact_prefix": 25.5,
+              "omissions": 1,
+              "extras": 2,
+              "both": 0,
+              "invalid_numeric": 1,
+              "opposing_relations": 1,
+              "error_reasons": {
+                "extra": 2,
+                "omission": 1,
+                "complete": 1
+              }
+            }
+          }
+        }
+      },
+      "reference_activity": {
+        "standard": {
+          "reference_changed_steps": 360,
+          "reference_total_steps": 360,
+          "reference_activity_density": 1.0
+        },
+        "scrambled_ood": {
+          "reference_changed_steps": 353,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.9806
+        },
+        "blockmix": {
+          "reference_changed_steps": 232,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.6444
+        },
+        "alternate": {
+          "reference_changed_steps": 359,
+          "reference_total_steps": 360,
+          "reference_activity_density": 0.9972
+        }
+      }
+    }
+  },
+  "models": [
+    "parent851",
+    "trained861",
+    "control863",
+    "parent852",
+    "trained862"
+  ],
+  "training_schedules": [
+    "scrambled",
+    "crossmix",
+    "phase"
+  ],
+  "heldout_schedules": [
+    "scrambled_ood",
+    "blockmix",
+    "alternate"
+  ]
+}

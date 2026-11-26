@@ -1,0 +1,25 @@
+{
+  "seed": 45001,
+  "steps": 260,
+  "training_law_orders": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "episodes_per_step": 12,
+  "history": [
+    {
+      "step": 1,
+      "loss": 1.468762
+    },
+    {
+      "step": 100,
+      "loss": 0.000953
+    },
+    {
+      "step": 200,
+      "loss": 0.000361
+    }
+  ]
+}

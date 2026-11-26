@@ -1,0 +1,91 @@
+{
+  "groups": {
+    "rooms": {
+      "worlds": 100,
+      "exact_state_event": 99,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 50,
+      "invalid_states": 0
+    },
+    "magic_new_names": {
+      "worlds": 100,
+      "exact_state_event": 100,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 50,
+      "invalid_states": 0
+    },
+    "opaque_12_entities": {
+      "worlds": 100,
+      "exact_state_event": 97,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 49,
+      "invalid_states": 1
+    },
+    "biology_four_clauses": {
+      "worlds": 100,
+      "exact_state_event": 100,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 50,
+      "invalid_states": 0
+    },
+    "warehouse_amount_6": {
+      "worlds": 100,
+      "exact_state_event": 99,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 50,
+      "invalid_states": 1
+    },
+    "factory_amount_9": {
+      "worlds": 100,
+      "exact_state_event": 93,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 45,
+      "invalid_states": 2
+    },
+    "opaque_20_entities": {
+      "worlds": 100,
+      "exact_state_event": 99,
+      "nontrivial_worlds": 50,
+      "correct_nontrivial": 50,
+      "invalid_states": 0
+    }
+  },
+  "counterfactual": {
+    "pairs": 30,
+    "both_correct": 29
+  },
+  "renaming": {
+    "cases": 30,
+    "equivariant": 30
+  },
+  "histories": {
+    "35_steps_1_pairs": {
+      "episodes": 12,
+      "fully_correct": 6,
+      "total_exact_steps": 242,
+      "mean_prefix": 20.17,
+      "invalid_states": 6
+    },
+    "35_steps_2_pairs": {
+      "episodes": 12,
+      "fully_correct": 6,
+      "total_exact_steps": 242,
+      "mean_prefix": 20.17,
+      "invalid_states": 6
+    },
+    "90_steps_1_pairs": {
+      "episodes": 12,
+      "fully_correct": 6,
+      "total_exact_steps": 572,
+      "mean_prefix": 47.67,
+      "invalid_states": 6
+    },
+    "90_steps_2_pairs": {
+      "episodes": 12,
+      "fully_correct": 6,
+      "total_exact_steps": 572,
+      "mean_prefix": 47.67,
+      "invalid_states": 6
+    }
+  }
+}

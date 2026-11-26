@@ -1,0 +1,97 @@
+{
+  "version": "v5.3-research",
+  "seed": 53,
+  "steps": 260,
+  "batch_size": 24,
+  "positive_weight": 12.0,
+  "loss": [
+    [
+      0,
+      1.49383
+    ],
+    [
+      50,
+      0.39591
+    ],
+    [
+      100,
+      0.00408
+    ],
+    [
+      150,
+      0.00767
+    ],
+    [
+      200,
+      0.01489
+    ],
+    [
+      250,
+      0.00153
+    ],
+    [
+      259,
+      0.01508
+    ]
+  ],
+  "generic": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "50/50",
+    "noop_exact": "150/150",
+    "edit_tp": 68,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 21,
+    "candidate_max": 52,
+    "candidate_avg": 45.84
+  },
+  "renamed": {
+    "exact": 200,
+    "total": 200,
+    "exact_rate": 1.0,
+    "changes_exact": "59/59",
+    "noop_exact": "141/141",
+    "edit_tp": 82,
+    "edit_fp": 0,
+    "edit_fn": 0,
+    "edit_precision": 1.0,
+    "edit_recall": 1.0,
+    "candidate_min": 26,
+    "candidate_max": 52,
+    "candidate_avg": 46.05
+  },
+  "keys": {
+    "exact": 173,
+    "total": 200,
+    "exact_rate": 0.865,
+    "changes_exact": "40/64",
+    "noop_exact": "133/136",
+    "edit_tp": 73,
+    "edit_fp": 13,
+    "edit_fn": 14,
+    "edit_precision": 0.8488,
+    "edit_recall": 0.8391,
+    "candidate_min": 22,
+    "candidate_max": 46,
+    "candidate_avg": 40.78
+  },
+  "counterfactual": {
+    "pairs": 100,
+    "both_exact": 100,
+    "original_exact": 100,
+    "changed_exact": 100,
+    "different_predictions": 100
+  },
+  "key_door_probe": {
+    "success_exact": true,
+    "failure_exact": true,
+    "north_open": true,
+    "west_preserved": true,
+    "universe": 32,
+    "bad_universe": 32
+  }
+}

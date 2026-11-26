@@ -1,0 +1,98 @@
+{
+  "intact": {
+    "new_generic_200": {
+      "exact": 200,
+      "total": 200,
+      "exact_rate": 1.0,
+      "changes_exact": "62/62",
+      "noop_exact": "138/138",
+      "edit_tp": 77,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "edit_precision": 1.0,
+      "edit_recall": 1.0,
+      "candidate_min": 26,
+      "candidate_max": 52,
+      "candidate_avg": 46.09
+    },
+    "new_keys_200": {
+      "exact": 200,
+      "total": 200,
+      "exact_rate": 1.0,
+      "changes_exact": "54/54",
+      "noop_exact": "146/146",
+      "edit_tp": 77,
+      "edit_fp": 0,
+      "edit_fn": 0,
+      "edit_precision": 1.0,
+      "edit_recall": 1.0,
+      "candidate_min": 23,
+      "candidate_max": 46,
+      "candidate_avg": 39.85
+    }
+  },
+  "effect_removed": {
+    "new_generic_200": {
+      "exact": 138,
+      "total": 200,
+      "exact_rate": 0.69,
+      "changes_exact": "0/62",
+      "noop_exact": "138/138",
+      "edit_tp": 0,
+      "edit_fp": 0,
+      "edit_fn": 77,
+      "edit_precision": 0.0,
+      "edit_recall": 0.0,
+      "candidate_min": 26,
+      "candidate_max": 52,
+      "candidate_avg": 46.09
+    },
+    "new_keys_200": {
+      "exact": 146,
+      "total": 200,
+      "exact_rate": 0.73,
+      "changes_exact": "0/54",
+      "noop_exact": "146/146",
+      "edit_tp": 0,
+      "edit_fp": 0,
+      "edit_fn": 77,
+      "edit_precision": 0.0,
+      "edit_recall": 0.0,
+      "candidate_min": 23,
+      "candidate_max": 46,
+      "candidate_avg": 39.85
+    }
+  },
+  "condition_trivialized": {
+    "new_generic_200": {
+      "exact": 126,
+      "total": 200,
+      "exact_rate": 0.63,
+      "changes_exact": "62/62",
+      "noop_exact": "64/138",
+      "edit_tp": 77,
+      "edit_fp": 100,
+      "edit_fn": 0,
+      "edit_precision": 0.435,
+      "edit_recall": 1.0,
+      "candidate_min": 26,
+      "candidate_max": 52,
+      "candidate_avg": 46.09
+    },
+    "new_keys_200": {
+      "exact": 121,
+      "total": 200,
+      "exact_rate": 0.605,
+      "changes_exact": "54/54",
+      "noop_exact": "67/146",
+      "edit_tp": 77,
+      "edit_fp": 114,
+      "edit_fn": 0,
+      "edit_precision": 0.4031,
+      "edit_recall": 1.0,
+      "candidate_min": 23,
+      "candidate_max": 46,
+      "candidate_avg": 39.85
+    }
+  }
+}

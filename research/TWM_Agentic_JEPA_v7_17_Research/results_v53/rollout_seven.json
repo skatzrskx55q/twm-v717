@@ -1,0 +1,88 @@
+[
+  {
+    "step": 1,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red",
+      "north"
+    ],
+    "correct": true,
+    "neural_edits": []
+  },
+  {
+    "step": 2,
+    "action": "take",
+    "args": [
+      "Anna",
+      "red"
+    ],
+    "correct": true,
+    "neural_edits": [
+      "Atom(pred='holds', args=('Anna', 'red'))"
+    ]
+  },
+  {
+    "step": 3,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red",
+      "north"
+    ],
+    "correct": true,
+    "neural_edits": [
+      "Atom(pred='locked', args=('north',))"
+    ]
+  },
+  {
+    "step": 4,
+    "action": "transfer",
+    "args": [
+      "Anna",
+      "Ben",
+      "red"
+    ],
+    "correct": true,
+    "neural_edits": [
+      "Atom(pred='holds', args=('Anna', 'red'))",
+      "Atom(pred='holds', args=('Ben', 'red'))"
+    ]
+  },
+  {
+    "step": 5,
+    "action": "unlock",
+    "args": [
+      "Anna",
+      "red",
+      "west"
+    ],
+    "correct": true,
+    "neural_edits": []
+  },
+  {
+    "step": 6,
+    "action": "unlock",
+    "args": [
+      "Ben",
+      "red",
+      "west"
+    ],
+    "correct": true,
+    "neural_edits": [
+      "Atom(pred='locked', args=('west',))"
+    ]
+  },
+  {
+    "step": 7,
+    "action": "take",
+    "args": [
+      "Anna",
+      "blue"
+    ],
+    "correct": true,
+    "neural_edits": [
+      "Atom(pred='holds', args=('Anna', 'blue'))"
+    ]
+  }
+]

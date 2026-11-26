@@ -1,0 +1,284 @@
+{
+  "protocol": "v61_holdout_2026-10-24",
+  "inference_teacher_free": true,
+  "train_amounts": "1-5",
+  "teacher_for_scoring_only": true,
+  "checkpoints": {
+    "quant_seed61": {
+      "checkpoint": "checkpoints_v61/quant_seed61.pt",
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 288,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 131,
+          "false_changes": 12,
+          "unchanged_fields": 1744,
+          "unchanged_fields_correct": 1729,
+          "invalid_forecasts": 11
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 291,
+          "changed": 141,
+          "changed_exact": 141,
+          "refused": 159,
+          "refused_exact": 150,
+          "false_changes": 9,
+          "unchanged_fields": 4576,
+          "unchanged_fields_correct": 4566,
+          "invalid_forecasts": 7
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 139,
+          "changed": 83,
+          "changed_exact": 83,
+          "refused": 67,
+          "refused_exact": 56,
+          "false_changes": 11,
+          "unchanged_fields": 4363,
+          "unchanged_fields_correct": 4349,
+          "invalid_forecasts": 9
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 57,
+          "changed": 80,
+          "changed_exact": 0,
+          "refused": 70,
+          "refused_exact": 57,
+          "false_changes": 13,
+          "unchanged_fields": 1891,
+          "unchanged_fields_correct": 1874,
+          "invalid_forecasts": 8
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 149,
+        "neural_predictions_differ": 150
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100,
+        "correct_both": 99
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 11,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 8,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 11
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        }
+      ]
+    },
+    "quant_seed62": {
+      "checkpoint": "checkpoints_v61/quant_seed62.pt",
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 290,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 133,
+          "false_changes": 10,
+          "unchanged_fields": 1744,
+          "unchanged_fields_correct": 1730,
+          "invalid_forecasts": 10
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 287,
+          "changed": 141,
+          "changed_exact": 141,
+          "refused": 159,
+          "refused_exact": 146,
+          "false_changes": 13,
+          "unchanged_fields": 4576,
+          "unchanged_fields_correct": 4560,
+          "invalid_forecasts": 13
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 139,
+          "changed": 83,
+          "changed_exact": 83,
+          "refused": 67,
+          "refused_exact": 56,
+          "false_changes": 11,
+          "unchanged_fields": 4363,
+          "unchanged_fields_correct": 4347,
+          "invalid_forecasts": 11
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 54,
+          "changed": 80,
+          "changed_exact": 0,
+          "refused": 70,
+          "refused_exact": 54,
+          "false_changes": 16,
+          "unchanged_fields": 1891,
+          "unchanged_fields_correct": 1860,
+          "invalid_forecasts": 9
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 148,
+        "neural_predictions_differ": 148
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100,
+        "correct_both": 97
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 11,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 8,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 11
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        }
+      ]
+    },
+    "quant_seed63": {
+      "checkpoint": "checkpoints_v61/quant_seed63.pt",
+      "datasets": {
+        "in_grammar": {
+          "worlds": 300,
+          "exact": 287,
+          "changed": 157,
+          "changed_exact": 157,
+          "refused": 143,
+          "refused_exact": 130,
+          "false_changes": 13,
+          "unchanged_fields": 1744,
+          "unchanged_fields_correct": 1727,
+          "invalid_forecasts": 12
+        },
+        "larger_worlds": {
+          "worlds": 300,
+          "exact": 290,
+          "changed": 141,
+          "changed_exact": 141,
+          "refused": 159,
+          "refused_exact": 149,
+          "false_changes": 10,
+          "unchanged_fields": 4576,
+          "unchanged_fields_correct": 4563,
+          "invalid_forecasts": 9
+        },
+        "very_large_worlds": {
+          "worlds": 150,
+          "exact": 139,
+          "changed": 83,
+          "changed_exact": 83,
+          "refused": 67,
+          "refused_exact": 56,
+          "false_changes": 11,
+          "unchanged_fields": 4363,
+          "unchanged_fields_correct": 4347,
+          "invalid_forecasts": 11
+        },
+        "untrained_amount_6": {
+          "worlds": 150,
+          "exact": 59,
+          "changed": 80,
+          "changed_exact": 0,
+          "refused": 70,
+          "refused_exact": 59,
+          "false_changes": 11,
+          "unchanged_fields": 1891,
+          "unchanged_fields_correct": 1877,
+          "invalid_forecasts": 8
+        }
+      },
+      "counterfactual": {
+        "pairs": 150,
+        "both_exact": 149,
+        "neural_predictions_differ": 149
+      },
+      "permutation": {
+        "pairs": 100,
+        "equivariant": 100,
+        "correct_both": 96
+      },
+      "rollout": [
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 11,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 8,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 11
+        },
+        {
+          "length_requested": 60,
+          "steps_run": 1,
+          "exact_steps": 0,
+          "teacher_changed_steps_observed": 0,
+          "first_error_step": 1,
+          "invalid_forecasts": 1,
+          "halted_at_step": 1
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,518 @@
+{
+  "support_observations": 24,
+  "heldout_queries": 12,
+  "frozen_exact": 7,
+  "adapted_exact": 10,
+  "fit": {
+    "support": 24,
+    "steps": 35,
+    "final_bce": 0.001491350936703384,
+    "mode": "full"
+  },
+  "examples": [
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "action": [
+        0,
+        2
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1
+      ],
+      "action": [
+        0,
+        1
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "frozen_correct": false,
+      "adapted_correct": false
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "action": [
+        0,
+        0
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "action": [
+        0,
+        1
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "action": [
+        0,
+        0
+      ],
+      "after_truth_eval_only": [
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "action": [
+        0,
+        1
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "frozen_correct": false,
+      "adapted_correct": false
+    },
+    {
+      "before": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "action": [
+        0,
+        2
+      ],
+      "after_truth_eval_only": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "frozen_correct": false,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "action": [
+        0,
+        1
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "frozen_correct": false,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "action": [
+        0,
+        2
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "action": [
+        0,
+        2
+      ],
+      "after_truth_eval_only": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "frozen_correct": false,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "action": [
+        0,
+        2
+      ],
+      "after_truth_eval_only": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    },
+    {
+      "before": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "action": [
+        2,
+        1
+      ],
+      "after_truth_eval_only": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      "frozen_correct": true,
+      "adapted_correct": true
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Start: {'law_0': 0.25, 'law_1': 0.25, 'law_2': 0.25, 'law_3': 0.25}
+Probe 1: probe_5_demo_run_333333 expected_gain=1.000 status=updated posterior={'law_0': 0.01, 'law_1': 0.49, 'law_2': 0.01, 'law_3': 0.49}
+Probe 2: probe_3_demo_run_333333 expected_gain=1.000 status=updated posterior={'law_0': 0.0004, 'law_1': 0.9604, 'law_2': 0.0196, 'law_3': 0.0196}
+Truth: law_1 Best: ('law_1', 0.9604)

@@ -1,0 +1,387 @@
+{
+  "release": "TWM v7.15 Research",
+  "research_question": "Do explicit learned triple-effect interactions improve transfer to unseen active law sequences?",
+  "result": "No robust improvement confirmed. One isolated blockmix success was not replicated; scrambled active sequences remain 0/3 complete in both audits.",
+  "inference_boundary": {
+    "reference_teacher_called_at_inference": false,
+    "programmatic_conflict_resolution": false,
+    "resource_clipping_or_state_repair": false
+  },
+  "models": {
+    "851": {
+      "parent_checkpoint": "checkpoints_v714/checkpoint_842.pt",
+      "triples": true,
+      "mode": "first_error",
+      "steps": 70,
+      "episodes": 56,
+      "rollout_length": 38,
+      "training_first_errors": 28,
+      "training_anchor_states": 216,
+      "training_hard_states": 52,
+      "training_omission_cases": 5,
+      "training_extra_cases": 27,
+      "best_validation_metric": 18.55,
+      "training_seconds": 19.16,
+      "audits": {
+        "A": {
+          "seed": 3650000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 3,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": null
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.9926,
+              "model_first_error_mean": 17.0,
+              "parent_first_error_mean": 20.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6074,
+              "model_first_error_mean": 14.67,
+              "parent_first_error_mean": 19.33
+            },
+            "alternate": {
+              "complete": 1,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.5,
+              "parent_first_error_mean": 2.0
+            }
+          },
+          "static_correct": 42,
+          "static_parent_correct": 44,
+          "static_total": 48
+        },
+        "B": {
+          "seed": 3750000,
+          "schedules": {
+            "standard": {
+              "complete": 3,
+              "parent_complete": 3,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": null,
+              "parent_first_error_mean": null
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.963,
+              "model_first_error_mean": 16.33,
+              "parent_first_error_mean": 21.0
+            },
+            "blockmix": {
+              "complete": 1,
+              "parent_complete": 0,
+              "reference_change_density": 0.6556,
+              "model_first_error_mean": 18.5,
+              "parent_first_error_mean": 16.67
+            },
+            "alternate": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.0,
+              "parent_first_error_mean": 9.0
+            }
+          },
+          "static_correct": 44,
+          "static_parent_correct": 43,
+          "static_total": 48
+        }
+      }
+    },
+    "852": {
+      "parent_checkpoint": "checkpoints_v714/checkpoint_844.pt",
+      "triples": true,
+      "mode": "first_error",
+      "steps": 70,
+      "episodes": 56,
+      "rollout_length": 38,
+      "training_first_errors": 45,
+      "training_anchor_states": 161,
+      "training_hard_states": 78,
+      "training_omission_cases": 18,
+      "training_extra_cases": 41,
+      "best_validation_metric": 13.95,
+      "training_seconds": 13.99,
+      "audits": {
+        "A": {
+          "seed": 3650000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": 9.0
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.9926,
+              "model_first_error_mean": 18.67,
+              "parent_first_error_mean": 17.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6074,
+              "model_first_error_mean": 15.0,
+              "parent_first_error_mean": 14.33
+            },
+            "alternate": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.0,
+              "parent_first_error_mean": 2.0
+            }
+          },
+          "static_correct": 36,
+          "static_parent_correct": 35,
+          "static_total": 48
+        },
+        "B": {
+          "seed": 3750000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": 9.0
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.963,
+              "model_first_error_mean": 7.33,
+              "parent_first_error_mean": 12.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6556,
+              "model_first_error_mean": 14.0,
+              "parent_first_error_mean": 14.0
+            },
+            "alternate": {
+              "complete": 1,
+              "parent_complete": 1,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 4.5,
+              "parent_first_error_mean": 4.5
+            }
+          },
+          "static_correct": 37,
+          "static_parent_correct": 37,
+          "static_total": 48
+        }
+      }
+    },
+    "853": {
+      "parent_checkpoint": "checkpoints_v714/checkpoint_842.pt",
+      "triples": false,
+      "mode": "first_error",
+      "steps": 70,
+      "episodes": 56,
+      "rollout_length": 38,
+      "training_first_errors": 37,
+      "training_anchor_states": 183,
+      "training_hard_states": 67,
+      "training_omission_cases": 11,
+      "training_extra_cases": 32,
+      "best_validation_metric": 16.1,
+      "training_seconds": 14.92,
+      "audits": {
+        "A": {
+          "seed": 3650000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 3,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": null
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.9926,
+              "model_first_error_mean": 14.33,
+              "parent_first_error_mean": 20.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6074,
+              "model_first_error_mean": 12.33,
+              "parent_first_error_mean": 19.33
+            },
+            "alternate": {
+              "complete": 1,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.5,
+              "parent_first_error_mean": 2.0
+            }
+          },
+          "static_correct": 44,
+          "static_parent_correct": 44,
+          "static_total": 48
+        },
+        "B": {
+          "seed": 3750000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 3,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": null
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.963,
+              "model_first_error_mean": 16.0,
+              "parent_first_error_mean": 21.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6556,
+              "model_first_error_mean": 15.33,
+              "parent_first_error_mean": 16.67
+            },
+            "alternate": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.0,
+              "parent_first_error_mean": 9.0
+            }
+          },
+          "static_correct": 41,
+          "static_parent_correct": 43,
+          "static_total": 48
+        }
+      }
+    },
+    "854": {
+      "parent_checkpoint": "checkpoints_v714/checkpoint_842.pt",
+      "triples": true,
+      "mode": "control",
+      "steps": 70,
+      "episodes": 56,
+      "rollout_length": 38,
+      "training_first_errors": 33,
+      "training_anchor_states": 199,
+      "training_hard_states": 61,
+      "training_omission_cases": 7,
+      "training_extra_cases": 28,
+      "best_validation_metric": 10.399999999999999,
+      "training_seconds": 16.2,
+      "audits": {
+        "A": {
+          "seed": 3650000,
+          "schedules": {
+            "standard": {
+              "complete": 2,
+              "parent_complete": 3,
+              "reference_change_density": 1.0,
+              "model_first_error_mean": 9.0,
+              "parent_first_error_mean": null
+            },
+            "scrambled_ood": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.9926,
+              "model_first_error_mean": 16.67,
+              "parent_first_error_mean": 20.0
+            },
+            "blockmix": {
+              "complete": 0,
+              "parent_complete": 0,
+              "reference_change_density": 0.6074,
+              "model_first_error_mean": 19.33,
+              "parent_first_error_mean": 19.33
+            },
+            "alternate": {
+              "complete": 2,
+              "parent_complete": 2,
+              "reference_change_density": 0.9963,
+              "model_first_error_mean": 2.0,
+              "parent_first_error_mean": 2.0
+            }
+          },
+          "static_correct": 40,
+          "static_parent_correct": 44,
+          "static_total": 48
+        }
+      }
+    }
+  },
+  "permutation_equivariance": {
+    "worlds": 10,
+    "permutations_per_world": 24,
+    "comparisons": 240,
+    "max_absolute_score_difference": 1.9073486328125e-06,
+    "failures_over_1e-5": 0,
+    "passed": true
+  },
+  "audit_protocol": {
+    "audits": {
+      "A": 3650000,
+      "B": 3750000
+    },
+    "episodes_per_schedule": 3,
+    "steps_per_episode": 90,
+    "static_cases_per_scenario": 8,
+    "static_scenarios": 6,
+    "change_density_ranges": {
+      "standard": [
+        1.0,
+        1.0
+      ],
+      "scrambled_ood": [
+        0.963,
+        0.9926
+      ],
+      "blockmix": [
+        0.6074,
+        0.6556
+      ],
+      "alternate": [
+        0.9963,
+        0.9963
+      ]
+    }
+  },
+  "regression": {
+    "early_v2_v4": 526,
+    "v5_excluding_v57_passed": 436,
+    "v5_excluding_v57_xfailed": 1,
+    "v57": 118,
+    "v6_and_system": 112,
+    "v75_v79_and_v710_v715": 157,
+    "v70_v74": 57,
+    "total_passed": 1406,
+    "expected_xfail": 1,
+    "monolithic_run": "timed out at 79%; not counted; all groups were run separately to completion"
+  },
+  "initial_signed_difference_attempt": "Archived under results_v715/pre_equivariance_fix; excluded from final model comparison.",
+  "release_smoke": {
+    "tests_from_extracted_zip": "10 passed",
+    "internal_sha256_entries_verified": 1743,
+    "audit_851_B_reproduced_exactly": true,
+    "reproduced_audit_file": "results_v715/release_repro_851_B.json"
+  }
+}

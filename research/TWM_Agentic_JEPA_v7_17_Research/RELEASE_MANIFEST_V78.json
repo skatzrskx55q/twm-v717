@@ -1,0 +1,48 @@
+{
+  "release": "7.8",
+  "released_utc": "2026-10-25",
+  "previous_release": "v7.7",
+  "previous_zip_sha256": "2a625a815afdfc30b931cb1df7d0a184b006745854fac1450458e5c2a36170e9",
+  "preserved_file_count": 1475,
+  "previous_member_hashes_verified": true,
+  "new_files_before_manifest": [
+    "TWM_V78_Development_Report_RU.md",
+    "V78_LOCAL_DEVELOPMENT.md",
+    "V78_README.md",
+    "checkpoints_v78/checkpoint_781.pt",
+    "checkpoints_v78/checkpoint_782.pt",
+    "checkpoints_v78/checkpoint_783.pt",
+    "checkpoints_v78/train_781.json",
+    "checkpoints_v78/train_782.json",
+    "checkpoints_v78/train_783.json",
+    "results_v78/audit_781.json",
+    "results_v78/audit_782.json",
+    "results_v78/audit_783.json",
+    "results_v78/audit_parent_773_rollouts.json",
+    "results_v78/independent_781.json",
+    "results_v78/independent_782.json",
+    "results_v78/independent_783.json",
+    "results_v78/independent_parent_773_rollouts.json",
+    "results_v78/summary.json",
+    "tests/test_v78.py",
+    "twm_v78/__init__.py",
+    "twm_v78/evaluate.py",
+    "twm_v78/inference.py",
+    "twm_v78/model.py",
+    "twm_v78/parent.py",
+    "twm_v78/train.py"
+  ],
+  "new_file_count_before_manifest": 25,
+  "experiments": [
+    "seed 781 full subset energy",
+    "seed 782 independent full subset energy",
+    "seed 783 without pair interactions"
+  ],
+  "research_status": "improves one-step joint effect selection; no reliable long-horizon rollouts",
+  "source_limitations": [
+    "frozen neural binding proposer v7.7",
+    "typed effect decoder",
+    "8 max candidate subset search",
+    "no symbolic conflict or numeric legality checks in inference"
+  ]
+}

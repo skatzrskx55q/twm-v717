@@ -1,0 +1,39 @@
+{
+  "seed": 745,
+  "steps": 550,
+  "parent_checkpoint": "checkpoints_v74/checkpoint_742.pt",
+  "training_worlds": 330,
+  "mined_errors": 94,
+  "mining_training_only": true,
+  "seconds": 9.14,
+  "history": [
+    {
+      "step": 0,
+      "batch_total_loss": 1.41349
+    },
+    {
+      "step": 100,
+      "batch_total_loss": 0.41748
+    },
+    {
+      "step": 200,
+      "batch_total_loss": 0.62235
+    },
+    {
+      "step": 300,
+      "batch_total_loss": 0.41277
+    },
+    {
+      "step": 400,
+      "batch_total_loss": 0.45768
+    },
+    {
+      "step": 500,
+      "batch_total_loss": 0.27271
+    },
+    {
+      "step": 549,
+      "batch_total_loss": 0.39409
+    }
+  ]
+}

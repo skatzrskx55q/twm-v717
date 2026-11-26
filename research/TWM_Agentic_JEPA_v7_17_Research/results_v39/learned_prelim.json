@@ -1,0 +1,212 @@
+{
+  "seed": 39010,
+  "n_per_family_depth": 12,
+  "source_probes": 8,
+  "modes_evaluated": [
+    [
+      true,
+      false,
+      false
+    ],
+    [
+      true,
+      true,
+      false
+    ],
+    [
+      true,
+      false,
+      true
+    ],
+    [
+      true,
+      true,
+      true
+    ]
+  ],
+  "threshold": 0.1,
+  "rows": [
+    {
+      "family": "binary",
+      "hops": 2,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 2,
+      "graph_only_exact": 5,
+      "mean_sec": 0.0036
+    },
+    {
+      "family": "binary",
+      "hops": 4,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 1,
+      "graph_only_exact": 5,
+      "mean_sec": 0.0037
+    },
+    {
+      "family": "binary",
+      "hops": 7,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 2,
+      "graph_only_exact": 5,
+      "mean_sec": 0.0043
+    },
+    {
+      "family": "ternary",
+      "hops": 2,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 1,
+      "graph_only_exact": 3,
+      "mean_sec": 0.0038
+    },
+    {
+      "family": "ternary",
+      "hops": 4,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 1,
+      "graph_only_exact": 4,
+      "mean_sec": 0.0056
+    },
+    {
+      "family": "ternary",
+      "hops": 7,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 1,
+      "graph_only_exact": 7,
+      "mean_sec": 0.0094
+    },
+    {
+      "family": "quaternary",
+      "hops": 2,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 2,
+      "graph_only_exact": 4,
+      "mean_sec": 0.0055
+    },
+    {
+      "family": "quaternary",
+      "hops": 4,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 0,
+      "graph_only_exact": 5,
+      "mean_sec": 0.0092
+    },
+    {
+      "family": "quaternary",
+      "hops": 7,
+      "n": 12,
+      "exact_complete": 12,
+      "state_match_including_partial": 12,
+      "complete": 12,
+      "abstained": 0,
+      "causal_only_exact": 1,
+      "graph_only_exact": 4,
+      "mean_sec": 0.0172
+    },
+    {
+      "family": "broken",
+      "hops": 2,
+      "n": 12,
+      "exact_complete": 10,
+      "state_match_including_partial": 0,
+      "complete": 2,
+      "abstained": 10,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0035
+    },
+    {
+      "family": "broken",
+      "hops": 4,
+      "n": 12,
+      "exact_complete": 9,
+      "state_match_including_partial": 0,
+      "complete": 3,
+      "abstained": 9,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0038
+    },
+    {
+      "family": "broken",
+      "hops": 7,
+      "n": 12,
+      "exact_complete": 10,
+      "state_match_including_partial": 0,
+      "complete": 2,
+      "abstained": 10,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0042
+    },
+    {
+      "family": "tied",
+      "hops": 2,
+      "n": 12,
+      "exact_complete": 11,
+      "state_match_including_partial": 0,
+      "complete": 1,
+      "abstained": 11,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0034
+    },
+    {
+      "family": "tied",
+      "hops": 4,
+      "n": 12,
+      "exact_complete": 10,
+      "state_match_including_partial": 0,
+      "complete": 2,
+      "abstained": 10,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0039
+    },
+    {
+      "family": "tied",
+      "hops": 7,
+      "n": 12,
+      "exact_complete": 10,
+      "state_match_including_partial": 0,
+      "complete": 2,
+      "abstained": 10,
+      "causal_only_exact": 0,
+      "graph_only_exact": 0,
+      "mean_sec": 0.0049
+    }
+  ],
+  "elapsed_s": 2.56,
+  "note": "No target ground truth is accessible to inference; source mechanism class has 17 fixed hypotheses."
+}

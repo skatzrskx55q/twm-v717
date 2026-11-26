@@ -1,0 +1,40 @@
+{
+  "seed": 28113,
+  "difficulty": "paired",
+  "n_per_depth": 35,
+  "rows": [
+    {
+      "hops": 2,
+      "n": 35,
+      "v28_exact": 35,
+      "v27_direct_exact": 0,
+      "abstentions": 0,
+      "mean_applied": 2.0
+    },
+    {
+      "hops": 4,
+      "n": 35,
+      "v28_exact": 35,
+      "v27_direct_exact": 0,
+      "abstentions": 0,
+      "mean_applied": 2.0
+    },
+    {
+      "hops": 7,
+      "n": 35,
+      "v28_exact": 35,
+      "v27_direct_exact": 0,
+      "abstentions": 0,
+      "mean_applied": 2.0
+    },
+    {
+      "hops": 9,
+      "n": 35,
+      "v28_exact": 35,
+      "v27_direct_exact": 0,
+      "abstentions": 0,
+      "mean_applied": 2.0
+    }
+  ],
+  "seconds": 18.88
+}

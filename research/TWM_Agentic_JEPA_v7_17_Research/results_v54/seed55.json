@@ -1,0 +1,125 @@
+{
+  "version": "v5.4",
+  "seed": 55,
+  "steps": 450,
+  "batch": 10,
+  "config": {
+    "dim": 48
+  },
+  "trace": [
+    [
+      0,
+      1.82884
+    ],
+    [
+      40,
+      1.45987
+    ],
+    [
+      80,
+      1.44902
+    ],
+    [
+      120,
+      1.50035
+    ],
+    [
+      160,
+      1.50252
+    ],
+    [
+      200,
+      1.52469
+    ],
+    [
+      240,
+      1.48956
+    ],
+    [
+      280,
+      1.54797
+    ],
+    [
+      320,
+      1.46432
+    ],
+    [
+      360,
+      1.4291
+    ],
+    [
+      400,
+      1.43432
+    ],
+    [
+      440,
+      1.56638
+    ],
+    [
+      449,
+      1.47599
+    ]
+  ],
+  "evaluation": {
+    "in_distribution": {
+      "exact": 2,
+      "total": 160,
+      "pointer_exact": 0,
+      "changes_exact": 2,
+      "changes_total": 147,
+      "tp": 469,
+      "fp": 1133,
+      "fn": 0,
+      "pointer_precision": 0.2928,
+      "pointer_recall": 1.0
+    },
+    "more_entities": {
+      "exact": 0,
+      "total": 160,
+      "pointer_exact": 0,
+      "changes_exact": 0,
+      "changes_total": 135,
+      "tp": 454,
+      "fp": 2122,
+      "fn": 0,
+      "pointer_precision": 0.1762,
+      "pointer_recall": 1.0
+    },
+    "new_predicate_names": {
+      "exact": 0,
+      "total": 160,
+      "pointer_exact": 0,
+      "changes_exact": 0,
+      "changes_total": 143,
+      "tp": 441,
+      "fp": 1478,
+      "fn": 0,
+      "pointer_precision": 0.2298,
+      "pointer_recall": 1.0
+    },
+    "arity4_structural_shift": {
+      "exact": 0,
+      "total": 160,
+      "pointer_exact": 0,
+      "changes_exact": 0,
+      "changes_total": 145,
+      "tp": 509,
+      "fp": 1425,
+      "fn": 0,
+      "pointer_precision": 0.2632,
+      "pointer_recall": 1.0
+    },
+    "longer_conjunctions": {
+      "exact": 0,
+      "total": 160,
+      "pointer_exact": 0,
+      "changes_exact": 0,
+      "changes_total": 117,
+      "tp": 306,
+      "fp": 1621,
+      "fn": 0,
+      "pointer_precision": 0.1588,
+      "pointer_recall": 1.0
+    }
+  }
+}

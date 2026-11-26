@@ -1,0 +1,33 @@
+{
+  "release": "v6.3 Research",
+  "date": "2026-10-24",
+  "parent": "v6.2 Research",
+  "parent_zip_sha256": "86afe252becda36ebb549228c209e957875eaf8c7f78d82f7d71b617ea0bba98",
+  "parent_file_count": 1041,
+  "unchanged_parent_files": 1041,
+  "new_model_checkpoints": [
+    "checkpoints_v63/joint_seed91.pt",
+    "checkpoints_v63/joint_seed92.pt",
+    "checkpoints_v63/joint_rollout_seed92.pt"
+  ],
+  "test_run": {
+    "passed": 1026,
+    "xfailed": 1,
+    "full_suite_split": [
+      "908 passed 1 xfailed",
+      "118 passed"
+    ]
+  },
+  "fresh_audit_best": {
+    "full_world_exact": 351,
+    "total_worlds": 360,
+    "autonomous_complete": 0,
+    "autonomous_histories": 3
+  },
+  "limitations": [
+    "Only preset structural relation modes",
+    "Numeric bounds inherited from v6.2",
+    "All 3*N*N relation candidates scanned",
+    "Long rollout stability not solved"
+  ]
+}

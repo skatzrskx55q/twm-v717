@@ -1,0 +1,3 @@
+91 {'epoch': 1, 'train_loss': 0.35416, 'val_joint_exact': 93, 'val_numeric_exact': 119, 'val_relations_exact': 93, 'val_relation_changed_exact': 11, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 2, 'train_loss': 0.11753, 'val_joint_exact': 80, 'val_numeric_exact': 119, 'val_relations_exact': 80, 'val_relation_changed_exact': 13, 'val_relation_changed_count': 37, 'validation_worlds': 120}
+91 {'epoch': 3, 'train_loss': 0.07968, 'val_joint_exact': 85, 'val_numeric_exact': 118, 'val_relations_exact': 85, 'val_relation_changed_exact': 20, 'val_relation_changed_count': 37, 'validation_worlds': 120}

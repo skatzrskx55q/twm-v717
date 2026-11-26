@@ -1,0 +1,4 @@
+curriculum {'epoch': 1, 'ordinary_dev_exact': 84, 'trajectory_dev_exact': 88, 'train_loss': 0.04622}
+curriculum {'epoch': 2, 'ordinary_dev_exact': 88, 'trajectory_dev_exact': 87, 'train_loss': 0.04271}
+curriculum {'epoch': 3, 'ordinary_dev_exact': 87, 'trajectory_dev_exact': 90, 'train_loss': 0.04051}
+curriculum {'epoch': 4, 'ordinary_dev_exact': 87, 'trajectory_dev_exact': 90, 'train_loss': 0.03917}

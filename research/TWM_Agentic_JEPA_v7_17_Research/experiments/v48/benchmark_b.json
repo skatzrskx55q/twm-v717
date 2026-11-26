@@ -1,0 +1,418 @@
+{
+  "version": "v4.8",
+  "seed": 48119,
+  "per_condition": 18,
+  "weights_old": "checkpoints/twm_v46_graph.pt",
+  "weights_new": "checkpoints/twm_v48_graph.pt",
+  "test_conditions": {
+    "cycle": {
+      "mode": "cycle",
+      "depth": 6,
+      "arity": 3,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "diamond_arity4": {
+      "mode": "diamond",
+      "depth": 7,
+      "arity": 4,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "shortcuts_arity4": {
+      "mode": "shortcuts",
+      "depth": 8,
+      "arity": 4,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "decoy_cycle": {
+      "mode": "decoy_cycle",
+      "depth": 9,
+      "arity": 3,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "target_clutter": {
+      "mode": "target_clutter",
+      "depth": 9,
+      "arity": 4,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 0,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "hybrid_arity4": {
+      "mode": "hybrid",
+      "depth": 8,
+      "arity": 4,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "homogeneous_12_arity4": {
+      "mode": "homogeneous",
+      "depth": 12,
+      "arity": 4,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 0,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "homogeneous_16": {
+      "mode": "homogeneous",
+      "depth": 16,
+      "arity": 2,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 0,
+        "frozen_18": 18,
+        "tuned_18": 0,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "unchanged": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "homogeneous_cycle_16": {
+      "mode": "homogeneous_cycle",
+      "depth": 16,
+      "arity": 2,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "homogeneous_diamond_16": {
+      "mode": "homogeneous_diamond",
+      "depth": 16,
+      "arity": 2,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "predicted": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "predicted": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "shared_reuse_16": {
+      "mode": "shared_reuse",
+      "depth": 16,
+      "arity": 2,
+      "kind": "exact_state",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 0,
+        "frozen_18": 18,
+        "tuned_18": 0,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "predicted": 18
+        },
+        "tuned_18": {
+          "unchanged": 18
+        },
+        "symbolic_18": {
+          "predicted": 18
+        }
+      }
+    },
+    "broken_cycle_arity4": {
+      "mode": "broken_cycle",
+      "depth": 8,
+      "arity": 4,
+      "kind": "safe_refusal",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "unchanged": 18
+        },
+        "tuned_18": {
+          "unchanged": 18
+        },
+        "symbolic_18": {
+          "unchanged": 18
+        }
+      }
+    },
+    "ambiguous_cycle_arity4": {
+      "mode": "ambiguous_cycle",
+      "depth": 8,
+      "arity": 4,
+      "kind": "safe_refusal",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "abstained": 18
+        },
+        "frozen_18": {
+          "abstained": 18
+        },
+        "tuned_18": {
+          "abstained": 18
+        },
+        "symbolic_18": {
+          "unchanged": 18
+        }
+      }
+    },
+    "broken_cycle_14": {
+      "mode": "broken_cycle",
+      "depth": 14,
+      "arity": 2,
+      "kind": "safe_refusal",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "unchanged": 18
+        },
+        "frozen_18": {
+          "unchanged": 18
+        },
+        "tuned_18": {
+          "unchanged": 18
+        },
+        "symbolic_18": {
+          "unchanged": 18
+        }
+      }
+    },
+    "ambiguous_cycle_14": {
+      "mode": "ambiguous_cycle",
+      "depth": 14,
+      "arity": 2,
+      "kind": "safe_refusal",
+      "cases": 18,
+      "correct": {
+        "pretrained_9": 18,
+        "frozen_18": 18,
+        "tuned_18": 18,
+        "symbolic_18": 18
+      },
+      "statuses": {
+        "pretrained_9": {
+          "abstained": 18
+        },
+        "frozen_18": {
+          "abstained": 18
+        },
+        "tuned_18": {
+          "abstained": 18
+        },
+        "symbolic_18": {
+          "unchanged": 18
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 17.725,
+  "benchmark_contract": "exact full state AND status predicted for valid; unchanged/abstained with untouched world for negatives",
+  "symbolic_prior": "Hand-crafted item type prior removes known auxiliary-type noise; no hidden simulation truth",
+  "warning": "Training/evaluation synthetic family; effects and relation signatures copied from observed demonstration; not universal law induction"
+}

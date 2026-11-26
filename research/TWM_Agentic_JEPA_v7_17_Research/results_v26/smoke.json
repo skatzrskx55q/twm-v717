@@ -1,0 +1,114 @@
+{
+  "version": "v2.6_rollout_audit",
+  "seed": 26011,
+  "n_per_family": 5,
+  "families": [
+    {
+      "n_episodes": 5,
+      "length_actions": 4,
+      "steps_per_episode": 4,
+      "total_step_predictions": 20,
+      "hop_range": [
+        1,
+        4
+      ],
+      "distractors": 1,
+      "kind": "linked",
+      "seed": 26011,
+      "counts": {
+        "neural_exact_final": 5,
+        "symbolic_exact_final": 5,
+        "neural_exact_all_prefixes": 5,
+        "symbolic_exact_all_prefixes": 5,
+        "neural_prefix_steps_exact": 20,
+        "symbolic_prefix_steps_exact": 20,
+        "neural_valid_correct": 20,
+        "symbolic_valid_correct": 20,
+        "teacher_forced_step_exact": 20,
+        "teacher_forced_valid_correct": 20,
+        "neural_complete_runs": 5,
+        "neural_ambiguous_runs": 0,
+        "neural_abstained_edits": 0,
+        "symbolic_ambiguous_runs": 5,
+        "noop_exact_final": 0,
+        "required_trigger_steps": 20
+      },
+      "rates": {
+        "neural_exact_final": 1.0,
+        "symbolic_exact_final": 1.0,
+        "neural_exact_all_prefixes": 1.0,
+        "symbolic_exact_all_prefixes": 1.0,
+        "neural_prefix_steps_exact": 1.0,
+        "symbolic_prefix_steps_exact": 1.0,
+        "neural_valid_correct": 1.0,
+        "symbolic_valid_correct": 1.0,
+        "teacher_forced_step_exact": 1.0,
+        "teacher_forced_valid_correct": 1.0,
+        "neural_complete_runs": 1.0,
+        "neural_ambiguous_runs": 0.0,
+        "symbolic_ambiguous_runs": 1.0,
+        "noop_exact_final": 0.0
+      },
+      "median_runtime_s_per_rollout": 0.0734
+    },
+    {
+      "n_episodes": 5,
+      "length_actions": 6,
+      "steps_per_episode": 6,
+      "total_step_predictions": 30,
+      "hop_range": [
+        1,
+        4
+      ],
+      "distractors": 2,
+      "kind": "linked",
+      "seed": 37014,
+      "counts": {
+        "neural_exact_final": 5,
+        "symbolic_exact_final": 5,
+        "neural_exact_all_prefixes": 5,
+        "symbolic_exact_all_prefixes": 5,
+        "neural_prefix_steps_exact": 30,
+        "symbolic_prefix_steps_exact": 30,
+        "neural_valid_correct": 30,
+        "symbolic_valid_correct": 30,
+        "teacher_forced_step_exact": 30,
+        "teacher_forced_valid_correct": 30,
+        "neural_complete_runs": 5,
+        "neural_ambiguous_runs": 0,
+        "neural_abstained_edits": 0,
+        "symbolic_ambiguous_runs": 5,
+        "noop_exact_final": 0,
+        "required_trigger_steps": 30
+      },
+      "rates": {
+        "neural_exact_final": 1.0,
+        "symbolic_exact_final": 1.0,
+        "neural_exact_all_prefixes": 1.0,
+        "symbolic_exact_all_prefixes": 1.0,
+        "neural_prefix_steps_exact": 1.0,
+        "symbolic_prefix_steps_exact": 1.0,
+        "neural_valid_correct": 1.0,
+        "symbolic_valid_correct": 1.0,
+        "teacher_forced_step_exact": 1.0,
+        "teacher_forced_valid_correct": 1.0,
+        "neural_complete_runs": 1.0,
+        "neural_ambiguous_runs": 0.0,
+        "symbolic_ambiguous_runs": 1.0,
+        "noop_exact_final": 0.0
+      },
+      "median_runtime_s_per_rollout": 0.2107
+    }
+  ],
+  "elapsed_s": 4.4,
+  "training": "NO new v2.6 weights trained; frozen v2.5 checkpoint reused",
+  "benchmark_design": [
+    "Models receive initial state and support demonstration for each action; no truth states fed during autonomous inference.",
+    "Teacher-forced metric explicitly DOES supply truth previous state for diagnosis, and must not be described as autonomous.",
+    "Causal dependencies: each action adds the next action precondition; no-op cannot solve these.",
+    "Public rule switches are explicitly externally supplied, not inferred by a neural law model.",
+    "New labels and entity IDs per episode; generator grammar shared with v2.5.",
+    "Symbolic comparator is an evaluation-only handwritten graph-matching algorithm and is not used by neural rollout.",
+    "All metric counts on synthetic formal worlds; not evidence of physical-world reasoning."
+  ]
+}

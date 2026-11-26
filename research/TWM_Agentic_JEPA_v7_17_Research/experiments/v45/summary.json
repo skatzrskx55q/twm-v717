@@ -1,0 +1,66 @@
+{
+  "version": "4.5",
+  "type": "research_hybrid_symbolic_candidate_neural_scoring",
+  "train_seed": 45001,
+  "training_steps": 260,
+  "train_orders": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "evaluation_seeds": [
+    45678,
+    45991
+  ],
+  "episodes_per_category": 80,
+  "hidden_queries_per_category": 640,
+  "results": {
+    "parity3_seen": {
+      "meta_correct": 640,
+      "symbolic_correct": 640,
+      "meta_accepted": 640
+    },
+    "parity5_heldout": {
+      "meta_correct": 640,
+      "symbolic_correct": 640,
+      "meta_accepted": 640
+    },
+    "parity6_heldout": {
+      "meta_correct": 640,
+      "symbolic_correct": 640,
+      "meta_accepted": 640
+    },
+    "parity7_nine_factors": {
+      "meta_correct": 640,
+      "symbolic_correct": 640,
+      "meta_accepted": 640
+    },
+    "majority5_ood": {
+      "meta_correct": 416,
+      "symbolic_correct": 404,
+      "meta_accepted": 8
+    },
+    "and5_ood": {
+      "meta_correct": 616,
+      "symbolic_correct": 616,
+      "meta_accepted": 640
+    },
+    "parity6_noisy_10pct": {
+      "meta_correct": 631,
+      "symbolic_correct": 640,
+      "meta_accepted": 280
+    },
+    "parity6_few_samples": {
+      "meta_correct": 320,
+      "symbolic_correct": 335,
+      "meta_accepted": 338
+    },
+    "random_boolean_ood": {
+      "meta_correct": 327,
+      "symbolic_correct": 329,
+      "meta_accepted": 0
+    }
+  },
+  "critical_limitation": "Enumerates all XOR hypotheses; miscalibrated on AND family; no general neural world dynamics"
+}

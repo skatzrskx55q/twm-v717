@@ -1,0 +1,98 @@
+{
+  "seed": 722,
+  "steps": 1450,
+  "worlds": 2400,
+  "train_domains": [
+    "rooms",
+    "factory",
+    "warehouse"
+  ],
+  "amounts": [
+    1,
+    2,
+    3
+  ],
+  "history": [
+    {
+      "step": 0,
+      "loss": 4.07168,
+      "exact_batch": 0.0
+    },
+    {
+      "step": 100,
+      "loss": 0.64064,
+      "exact_batch": 0.90625
+    },
+    {
+      "step": 200,
+      "loss": 0.40118,
+      "exact_batch": 0.95833
+    },
+    {
+      "step": 300,
+      "loss": 0.3672,
+      "exact_batch": 0.95833
+    },
+    {
+      "step": 400,
+      "loss": 0.34608,
+      "exact_batch": 0.97135
+    },
+    {
+      "step": 500,
+      "loss": 0.20081,
+      "exact_batch": 0.97656
+    },
+    {
+      "step": 600,
+      "loss": 0.19895,
+      "exact_batch": 0.98177
+    },
+    {
+      "step": 700,
+      "loss": 0.08577,
+      "exact_batch": 0.9974
+    },
+    {
+      "step": 800,
+      "loss": 0.05524,
+      "exact_batch": 0.99219
+    },
+    {
+      "step": 900,
+      "loss": 0.10827,
+      "exact_batch": 0.99479
+    },
+    {
+      "step": 1000,
+      "loss": 0.06586,
+      "exact_batch": 0.99219
+    },
+    {
+      "step": 1100,
+      "loss": 0.01155,
+      "exact_batch": 1.0
+    },
+    {
+      "step": 1200,
+      "loss": 0.02871,
+      "exact_batch": 0.99479
+    },
+    {
+      "step": 1300,
+      "loss": 0.08513,
+      "exact_batch": 0.99479
+    },
+    {
+      "step": 1400,
+      "loss": 0.01729,
+      "exact_batch": 0.9974
+    },
+    {
+      "step": 1449,
+      "loss": 0.039,
+      "exact_batch": 0.9974
+    }
+  ],
+  "seconds": 15.0
+}

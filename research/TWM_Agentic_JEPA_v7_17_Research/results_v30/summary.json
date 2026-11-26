@@ -1,0 +1,17 @@
+{
+  "version": "3.0",
+  "date": "2026-10-22",
+  "split": "train/validation on 0..3 conditions, 1..3 arity; test on 2/4/6/8 conditions, arity 1..4",
+  "exact_cases": 3360,
+  "total_cases": 3360,
+  "both_correct_pairs": 1680,
+  "total_pairs": 1680,
+  "source": [
+    "ood_benchmark.json",
+    "ood_benchmark_seed_330977.json"
+  ],
+  "pytest": "149 passed (test count includes all previous versions)",
+  "label_generation": "twm.oracle.step train/eval only",
+  "inference_does_not_use_oracle": true,
+  "important": "Explicit symbolic rules declare possible effects, no unknown-effect generation; single rule per action, conjunctive positive conditions"
+}

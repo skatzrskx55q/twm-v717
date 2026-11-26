@@ -1,0 +1,91 @@
+{
+  "heldout_seed": 1926600,
+  "train_and_dev_seeds": "< 1,400,000",
+  "risk_path": "checkpoints_v66/risk_seed666.pt",
+  "trained_for_model": "checkpoints_v65/joint_mixed_seed654.pt",
+  "semantics": "uncertainty reporting only; no state repair or threshold-based semantic changes",
+  "models": {
+    "joint_mixed_seed654": {
+      "ordinary": {
+        "count": 500,
+        "errors": 5,
+        "error_rate": 0.009999999776482582,
+        "roc_auc": 0.983030303030303,
+        "risk_covered80": 0.0,
+        "coverage": 0.8,
+        "errors_covered80": 0,
+        "mean_risk": 0.12256588786840439,
+        "mean_confidence_good": 0.11843498051166534,
+        "mean_confidence_bad": 0.5315252542495728,
+        "event_uncertainty_auc": 0.7054545454545454
+      },
+      "boundary": {
+        "count": 300,
+        "errors": 29,
+        "error_rate": 0.09666666388511658,
+        "roc_auc": 0.8230054714340247,
+        "risk_covered80": 0.0416666679084301,
+        "coverage": 0.8,
+        "errors_covered80": 10,
+        "mean_risk": 0.33459344506263733,
+        "mean_confidence_good": 0.30545327067375183,
+        "mean_confidence_bad": 0.6069035530090332,
+        "event_uncertainty_auc": 0.8145438350935233
+      },
+      "model_states": {
+        "count": 300,
+        "errors": 1,
+        "error_rate": 0.0033333334140479565,
+        "roc_auc": 0.9163879598662207,
+        "risk_covered80": 0.0,
+        "coverage": 0.8,
+        "errors_covered80": 0,
+        "mean_risk": 0.15457873046398163,
+        "mean_confidence_good": 0.15396752953529358,
+        "mean_confidence_bad": 0.33732154965400696,
+        "event_uncertainty_auc": 0.25752508361204013
+      }
+    },
+    "joint_mixed_seed655": {
+      "ordinary": {
+        "count": 500,
+        "errors": 10,
+        "error_rate": 0.019999999552965164,
+        "roc_auc": 0.9436734693877551,
+        "risk_covered80": 0.0024999999441206455,
+        "coverage": 0.8,
+        "errors_covered80": 1,
+        "mean_risk": 0.13759268820285797,
+        "mean_confidence_good": 0.12958894670009613,
+        "mean_confidence_bad": 0.5297756791114807,
+        "event_uncertainty_auc": 0.8293877551020408
+      },
+      "boundary": {
+        "count": 300,
+        "errors": 38,
+        "error_rate": 0.12666666507720947,
+        "roc_auc": 0.874949779027722,
+        "risk_covered80": 0.04583333432674408,
+        "coverage": 0.8,
+        "errors_covered80": 11,
+        "mean_risk": 0.3578451871871948,
+        "mean_confidence_good": 0.31123077869415283,
+        "mean_confidence_bad": 0.6792393922805786,
+        "event_uncertainty_auc": 0.8803736440337485
+      },
+      "model_states": {
+        "count": 300,
+        "errors": 7,
+        "error_rate": 0.023333333432674408,
+        "roc_auc": 0.8771331058020477,
+        "risk_covered80": 0.008333333767950535,
+        "coverage": 0.8,
+        "errors_covered80": 2,
+        "mean_risk": 0.16713042557239532,
+        "mean_confidence_good": 0.162070631980896,
+        "mean_confidence_bad": 0.37891942262649536,
+        "event_uncertainty_auc": 0.46587030716723554
+      }
+    }
+  }
+}

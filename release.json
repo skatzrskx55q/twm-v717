@@ -1,0 +1,47 @@
+{
+  "release": "0.1.0-research",
+  "id": "twm-v717",
+  "original_archive": "TWM_Agentic_JEPA_v7_17_Research.zip",
+  "original_archive_sha256": "6f807d485636fea4666780b6ab11bb7be5a0c3fd5bc3c861203de368925c4b9f",
+  "native_directory": "research/TWM_Agentic_JEPA_v7_17_Research",
+  "commands": {
+    "check": [
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "tests/test_v717.py"
+    ],
+    "demo": [
+      "-m",
+      "twm_v717.evaluate",
+      "--seed",
+      "9171000",
+      "--episodes",
+      "5",
+      "--statics",
+      "12",
+      "--out",
+      "results_v717/reproduced_A.json"
+    ]
+  },
+  "current_check": {
+    "name": "v717",
+    "exit_code": 0,
+    "seconds": 8.65,
+    "command": [
+      "python",
+      "-m",
+      "pytest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "tests/test_v717.py"
+    ]
+  },
+  "historical_status": "Negative research result; parent retained",
+  "source_licenses": [
+    "TWM_Agentic_JEPA_v7_17_Research/LICENSE"
+  ]
+}

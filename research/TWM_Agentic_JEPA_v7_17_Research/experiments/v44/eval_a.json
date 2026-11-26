@@ -1,0 +1,103 @@
+{
+  "title": "v4.4 on-episode training, strict heldout outcomes",
+  "seed": 44001,
+  "worlds_per_family": 40,
+  "n_factors": 5,
+  "initial_observations": 10,
+  "reserved_never_probed": 5,
+  "max_new_experiments": 3,
+  "fit": {
+    "steps": 120,
+    "lr": 0.12,
+    "l1": 0.025,
+    "l2": 0.004,
+    "order": 4
+  },
+  "caution": "Restricted 2..8 binary-factor synthetic tasks, not general graph world modelling. Local gradient updates do not prove meta-causal understanding.",
+  "families": {
+    "xor3": {
+      "worlds": 40,
+      "queries": 200,
+      "frozen_before": 67,
+      "frozen_after": 68,
+      "neural_before": 199,
+      "neural_after": 200,
+      "kernel_after": 68,
+      "full_world_frozen_after": 0,
+      "full_world_neural_after": 40,
+      "full_world_kernel_after": 0,
+      "probes_measured": 120,
+      "counterexamples": 92
+    },
+    "xor4": {
+      "worlds": 40,
+      "queries": 200,
+      "frozen_before": 60,
+      "frozen_after": 56,
+      "neural_before": 198,
+      "neural_after": 200,
+      "kernel_after": 48,
+      "full_world_frozen_after": 0,
+      "full_world_neural_after": 40,
+      "full_world_kernel_after": 0,
+      "probes_measured": 120,
+      "counterexamples": 55
+    },
+    "majority3": {
+      "worlds": 40,
+      "queries": 200,
+      "frozen_before": 143,
+      "frozen_after": 151,
+      "neural_before": 145,
+      "neural_after": 195,
+      "kernel_after": 161,
+      "full_world_frozen_after": 9,
+      "full_world_neural_after": 37,
+      "full_world_kernel_after": 13,
+      "probes_measured": 120,
+      "counterexamples": 63
+    },
+    "majority4": {
+      "worlds": 40,
+      "queries": 200,
+      "frozen_before": 141,
+      "frozen_after": 131,
+      "neural_before": 135,
+      "neural_after": 129,
+      "kernel_after": 133,
+      "full_world_frozen_after": 2,
+      "full_world_neural_after": 5,
+      "full_world_kernel_after": 3,
+      "probes_measured": 120,
+      "counterexamples": 46
+    },
+    "conjunction": {
+      "worlds": 40,
+      "queries": 200,
+      "frozen_before": 174,
+      "frozen_after": 175,
+      "neural_before": 161,
+      "neural_after": 162,
+      "kernel_after": 171,
+      "full_world_frozen_after": 21,
+      "full_world_neural_after": 12,
+      "full_world_kernel_after": 19,
+      "probes_measured": 120,
+      "counterexamples": 18
+    }
+  },
+  "total": {
+    "worlds": 200,
+    "queries": 1000,
+    "frozen_before": 585,
+    "frozen_after": 581,
+    "neural_before": 838,
+    "neural_after": 886,
+    "kernel_after": 581,
+    "full_world_frozen_after": 32,
+    "full_world_neural_after": 134,
+    "full_world_kernel_after": 35,
+    "probes_measured": 600,
+    "counterexamples": 274
+  }
+}

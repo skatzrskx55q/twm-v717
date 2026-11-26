@@ -1,0 +1,50 @@
+{
+  "seed": 701,
+  "training": [
+    {
+      "step": 100,
+      "loss": 0.138154,
+      "training_batch_accuracy": 0.93359
+    },
+    {
+      "step": 200,
+      "loss": 0.023797,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 300,
+      "loss": 0.006216,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 400,
+      "loss": 0.003055,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 500,
+      "loss": 0.001772,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 600,
+      "loss": 0.00128,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 700,
+      "loss": 0.000785,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 800,
+      "loss": 0.000615,
+      "training_batch_accuracy": 1.0
+    },
+    {
+      "step": 900,
+      "loss": 0.000546,
+      "training_batch_accuracy": 1.0
+    }
+  ]
+}

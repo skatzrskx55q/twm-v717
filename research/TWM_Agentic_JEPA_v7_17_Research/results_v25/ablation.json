@@ -1,0 +1,79 @@
+{
+  "seed": 75025,
+  "n_per_depth": 35,
+  "rows": [
+    {
+      "depth": 1,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 35,
+        "random_10": 35
+      }
+    },
+    {
+      "depth": 2,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 35,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 3,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 35,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 4,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 35,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 5,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 0,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 6,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 0,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 7,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 0,
+        "random_10": 0
+      }
+    },
+    {
+      "depth": 8,
+      "n": 35,
+      "exact": {
+        "trained_10": 35,
+        "trained_cap4": 0,
+        "random_10": 0
+      }
+    }
+  ],
+  "disclaimer": "Same frozen v2.3 components, different trained/shared aligner. 4-step cap is an intentional compute ablation. This does not prove neural advantage over symbolic graph matching."
+}

@@ -1,0 +1,4 @@
+HARD 683 {'epoch': 1, 'dev_exact': 156, 'dev_total': 160, 'counterfactual_exact': 176, 'counterfactual_total': 180, 'loss': 0.02388628199696541}
+HARD 683 {'epoch': 2, 'dev_exact': 156, 'dev_total': 160, 'counterfactual_exact': 176, 'counterfactual_total': 180, 'loss': 0.023634873760434296}
+HARD 683 {'epoch': 3, 'dev_exact': 156, 'dev_total': 160, 'counterfactual_exact': 176, 'counterfactual_total': 180, 'loss': 0.02319973879135572}
+HARD 683 {'epoch': 4, 'dev_exact': 156, 'dev_total': 160, 'counterfactual_exact': 176, 'counterfactual_total': 180, 'loss': 0.022553733191811122}

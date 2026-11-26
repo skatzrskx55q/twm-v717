@@ -1,0 +1,6 @@
+joint_mixed_seed654 scores [('ordinary', 148, 150), ('larger', 60, 60), ('amount6', 58, 60), ('boundary', 75, 80)] cf 34 / 35 45 2 / 6 90 0 / 6 90steps 273 90invalid 2
+joint_mixed_seed655 scores [('ordinary', 147, 150), ('larger', 60, 60), ('amount6', 57, 60), ('boundary', 75, 80)] cf 34 / 35 45 1 / 6 90 0 / 6 90steps 284 90invalid 2
+joint_onpolicy_seed661 scores [('ordinary', 147, 150), ('larger', 60, 60), ('amount6', 57, 60), ('boundary', 76, 80)] cf 33 / 35 45 1 / 6 90 0 / 6 90steps 189 90invalid 2
+joint_onpolicy_frozen_seed662 scores [('ordinary', 145, 150), ('larger', 59, 60), ('amount6', 55, 60), ('boundary', 71, 80)] cf 32 / 35 45 1 / 6 90 0 / 6 90steps 153 90invalid 3
+joint_onpolicy_distill_seed664 scores [('ordinary', 149, 150), ('larger', 59, 60), ('amount6', 58, 60), ('boundary', 77, 80)] cf 34 / 35 45 1 / 6 90 1 / 6 90steps 322 90invalid 2
+ensemble_joint_mixed_seed654_joint_mixed_seed655 scores [('ordinary', 148, 150), ('larger', 60, 60), ('amount6', 58, 60), ('boundary', 75, 80)] cf 34 / 35 45 1 / 6 90 0 / 6 90steps 284 90invalid 2

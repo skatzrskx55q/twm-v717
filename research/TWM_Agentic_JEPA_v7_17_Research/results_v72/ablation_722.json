@@ -1,0 +1,12 @@
+{
+  "heldout_worlds": 120,
+  "positive_candidate_bindings": 60,
+  "normal": {
+    "TP": 60,
+    "FP": 0
+  },
+  "without_fact_presence": {
+    "TP": 0,
+    "FP": 0
+  }
+}

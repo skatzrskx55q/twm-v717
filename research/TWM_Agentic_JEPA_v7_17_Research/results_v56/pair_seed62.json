@@ -1,0 +1,81 @@
+{
+  "pair_evaluation": {
+    "doors": {
+      "exact": 100,
+      "total": 100,
+      "changed": 69,
+      "changed_exact": 69,
+      "no_op": 31,
+      "noop_exact": 31,
+      "edit_tp": 212,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "rel_pair": {
+      "exact": 100,
+      "total": 100,
+      "changed": 63,
+      "changed_exact": 63,
+      "no_op": 37,
+      "noop_exact": 37,
+      "edit_tp": 153,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "rel_swapped": {
+      "exact": 100,
+      "total": 100,
+      "changed": 63,
+      "changed_exact": 63,
+      "no_op": 37,
+      "noop_exact": 37,
+      "edit_tp": 153,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "rel_quad": {
+      "exact": 100,
+      "total": 100,
+      "changed": 63,
+      "changed_exact": 63,
+      "no_op": 37,
+      "noop_exact": 37,
+      "edit_tp": 153,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "rel_alias": {
+      "exact": 100,
+      "total": 100,
+      "changed": 73,
+      "changed_exact": 73,
+      "no_op": 27,
+      "noop_exact": 27,
+      "edit_tp": 192,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "reversed_conditions": {
+      "exact": 100,
+      "total": 100,
+      "changed": 69,
+      "changed_exact": 69,
+      "no_op": 31,
+      "noop_exact": 31,
+      "edit_tp": 212,
+      "edit_fp": 0,
+      "edit_fn": 0
+    },
+    "law_swap": {
+      "both_exact": 74,
+      "discriminating": 74,
+      "different_predictions": 74
+    }
+  },
+  "ablation": {
+    "baseline_exact": 60,
+    "ablated_exact": 15,
+    "total": 60,
+    "different_predictions": 45
+  }
+}

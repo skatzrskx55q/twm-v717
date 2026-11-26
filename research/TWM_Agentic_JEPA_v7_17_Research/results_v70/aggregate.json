@@ -1,0 +1,132 @@
+{
+  "version": "7.0 Research",
+  "runs": [
+    {
+      "seed": 700,
+      "world_correct": 270,
+      "world_total": 270,
+      "changed_worlds": 238,
+      "changed_correct": 238,
+      "four_condition_correct": 60,
+      "four_condition_total": 60,
+      "permutation_correct": 30,
+      "effect_counterfactual_both": 30,
+      "condition_counterfactual_both": 30,
+      "rollout": {
+        "complete_episodes": 16,
+        "episodes": 16,
+        "horizon": 35,
+        "exact_states": 560,
+        "total_states": 560,
+        "oracle_changed_steps": 410,
+        "first_error_step": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "teacher_forcing": false,
+        "supports_only_bounded_binary_relational_rules": true
+      }
+    },
+    {
+      "seed": 701,
+      "world_correct": 270,
+      "world_total": 270,
+      "changed_worlds": 238,
+      "changed_correct": 238,
+      "four_condition_correct": 60,
+      "four_condition_total": 60,
+      "permutation_correct": 30,
+      "effect_counterfactual_both": 30,
+      "condition_counterfactual_both": 30,
+      "rollout": {
+        "complete_episodes": 16,
+        "episodes": 16,
+        "horizon": 35,
+        "exact_states": 560,
+        "total_states": 560,
+        "oracle_changed_steps": 410,
+        "first_error_step": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "teacher_forcing": false,
+        "supports_only_bounded_binary_relational_rules": true
+      }
+    },
+    {
+      "seed": 702,
+      "world_correct": 270,
+      "world_total": 270,
+      "changed_worlds": 238,
+      "changed_correct": 238,
+      "four_condition_correct": 60,
+      "four_condition_total": 60,
+      "permutation_correct": 30,
+      "effect_counterfactual_both": 30,
+      "condition_counterfactual_both": 30,
+      "rollout": {
+        "complete_episodes": 16,
+        "episodes": 16,
+        "horizon": 35,
+        "exact_states": 560,
+        "total_states": 560,
+        "oracle_changed_steps": 410,
+        "first_error_step": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "teacher_forcing": false,
+        "supports_only_bounded_binary_relational_rules": true
+      }
+    }
+  ],
+  "no_op_baseline_exact_per_270": 32,
+  "notes": {
+    "world_accuracies": "Within a shared hand-specified binary grammar, not full domain law generalization",
+    "rule_binding": "The input compiler retrieves observed atomic fact presence and enumerates effect target address (x,y), but does not compute conjunction or semantic transition",
+    "evaluation": "Independent held-out worlds; no teacher-state injection during autonomous rollouts",
+    "comparison": "Cannot compare numerically to v6.5/v6.9, different benchmarks and capabilities."
+  }
+}

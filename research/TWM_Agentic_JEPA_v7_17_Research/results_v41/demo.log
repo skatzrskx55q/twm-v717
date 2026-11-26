@@ -1,0 +1,26 @@
+{
+  "observed_cases": 7,
+  "query": [
+    1,
+    1,
+    0
+  ],
+  "provisional_prediction": {
+    "effect_probability": 0.6283276677131653,
+    "prediction": 1,
+    "uncertainty_proxy": 1.8052908182144165,
+    "observed_query": false,
+    "status": "provisional_unobserved",
+    "may_update_world": false
+  },
+  "next_probe": {
+    "query": [
+      1,
+      1,
+      0
+    ],
+    "score": 1.4341280460357666,
+    "status": "proposed_experiment_requires_external_measurement"
+  },
+  "ground_truth_NOT_USED_IN_INFERENCE": 1
+}

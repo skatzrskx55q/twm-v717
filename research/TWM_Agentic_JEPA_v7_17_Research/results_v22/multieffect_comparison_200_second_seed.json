@@ -1,0 +1,102 @@
+{
+  "base": {
+    "seed": 845980,
+    "results": [
+      {
+        "conditions": 1,
+        "additions": 2,
+        "removals": 2,
+        "distractors": 16,
+        "n": 200,
+        "validity_accuracy": 0.91,
+        "exact_state_accuracy": 0.955,
+        "edit_precision": 0.9174311926605505,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 3,
+        "additions": 4,
+        "removals": 4,
+        "distractors": 30,
+        "n": 200,
+        "validity_accuracy": 0.91,
+        "exact_state_accuracy": 0.945,
+        "edit_precision": 0.9009009009009009,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 8,
+        "additions": 6,
+        "removals": 6,
+        "distractors": 60,
+        "n": 200,
+        "validity_accuracy": 0.925,
+        "exact_state_accuracy": 0.955,
+        "edit_precision": 0.9174311926605505,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 12,
+        "additions": 8,
+        "removals": 8,
+        "distractors": 100,
+        "n": 200,
+        "validity_accuracy": 0.92,
+        "exact_state_accuracy": 0.965,
+        "edit_precision": 0.9389671361502347,
+        "edit_recall": 1.0
+      }
+    ],
+    "note": "Held-out grammar with 2..8 effects of each kind. Effects still must be specified in rules."
+  },
+  "new": {
+    "seed": 845980,
+    "results": [
+      {
+        "conditions": 1,
+        "additions": 2,
+        "removals": 2,
+        "distractors": 16,
+        "n": 200,
+        "validity_accuracy": 0.995,
+        "exact_state_accuracy": 0.995,
+        "edit_precision": 0.9900990099009901,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 3,
+        "additions": 4,
+        "removals": 4,
+        "distractors": 30,
+        "n": 200,
+        "validity_accuracy": 0.99,
+        "exact_state_accuracy": 0.99,
+        "edit_precision": 0.9803921568627451,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 8,
+        "additions": 6,
+        "removals": 6,
+        "distractors": 60,
+        "n": 200,
+        "validity_accuracy": 1.0,
+        "exact_state_accuracy": 1.0,
+        "edit_precision": 1.0,
+        "edit_recall": 1.0
+      },
+      {
+        "conditions": 12,
+        "additions": 8,
+        "removals": 8,
+        "distractors": 100,
+        "n": 200,
+        "validity_accuracy": 0.995,
+        "exact_state_accuracy": 0.995,
+        "edit_precision": 0.9900990099009901,
+        "edit_recall": 1.0
+      }
+    ],
+    "note": "Held-out grammar with 2..8 effects of each kind. Effects still must be specified in rules."
+  }
+}

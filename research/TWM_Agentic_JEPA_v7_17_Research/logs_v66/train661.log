@@ -1,0 +1,2 @@
+v66 661 control False {'epoch': 1, 'loss': 0.0708, 'ordinary': 100, 'boundary': 65, 'rollout_steps': 97, 'rollout_full': 0, 'rollout_invalid': 1}
+v66 661 control False {'epoch': 2, 'loss': 0.06628, 'ordinary': 100, 'boundary': 65, 'rollout_steps': 108, 'rollout_full': 0, 'rollout_invalid': 1}

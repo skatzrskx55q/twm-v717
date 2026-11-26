@@ -1,0 +1,1426 @@
+{
+  "seed": 2250000,
+  "episodes": 3,
+  "amounts": [
+    1,
+    2
+  ],
+  "lengths": [
+    45,
+    90
+  ],
+  "schedules": [
+    "standard",
+    "scrambled_ood",
+    "blockmix",
+    "alternate"
+  ],
+  "world_family": "joint multi-effect synthetic",
+  "reference_only_for_evaluation": true,
+  "rollouts": {
+    "standard_45": {
+      "model": {
+        "episodes": 6,
+        "full": 6,
+        "sum_exact_pre_error": 270,
+        "ref_changes": 270,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 6,
+        "sum_exact_pre_error": 270,
+        "ref_changes": 270,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    },
+    "standard_90": {
+      "model": {
+        "episodes": 6,
+        "full": 6,
+        "sum_exact_pre_error": 540,
+        "ref_changes": 540,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 6,
+        "sum_exact_pre_error": 540,
+        "ref_changes": 540,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    },
+    "scrambled_ood_45": {
+      "model": {
+        "episodes": 6,
+        "full": 2,
+        "sum_exact_pre_error": 189,
+        "ref_changes": 268,
+        "ref_density": 0.9925925925925926,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          31,
+          5,
+          22,
+          45
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 44,
+            "exact_steps": 45,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 45,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 5,
+            "executed": 5,
+            "reference_changes": 44,
+            "exact_steps": 4,
+            "exact_change_steps": 4,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 22,
+            "executed": 22,
+            "reference_changes": 45,
+            "exact_steps": 21,
+            "exact_change_steps": 21,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 45,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 44,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 2,
+        "sum_exact_pre_error": 185,
+        "ref_changes": 268,
+        "ref_density": 0.9925925925925926,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          31,
+          5,
+          18,
+          45
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 44,
+            "exact_steps": 45,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 45,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 5,
+            "executed": 5,
+            "reference_changes": 44,
+            "exact_steps": 4,
+            "exact_change_steps": 4,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 18,
+            "executed": 18,
+            "reference_changes": 45,
+            "exact_steps": 17,
+            "exact_change_steps": 17,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 45,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 44,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    },
+    "scrambled_ood_90": {
+      "model": {
+        "episodes": 6,
+        "full": 1,
+        "sum_exact_pre_error": 252,
+        "ref_changes": 528,
+        "ref_density": 0.9777777777777777,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          64,
+          31,
+          5,
+          22,
+          45
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 64,
+            "executed": 64,
+            "reference_changes": 86,
+            "exact_steps": 63,
+            "exact_change_steps": 62,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 89,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 5,
+            "executed": 5,
+            "reference_changes": 86,
+            "exact_steps": 4,
+            "exact_change_steps": 4,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 22,
+            "executed": 22,
+            "reference_changes": 89,
+            "exact_steps": 21,
+            "exact_change_steps": 21,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 45,
+            "executed": 45,
+            "reference_changes": 88,
+            "exact_steps": 44,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 0,
+        "sum_exact_pre_error": 224,
+        "ref_changes": 528,
+        "ref_density": 0.9777777777777777,
+        "invalid": 0,
+        "first_errors": [
+          67,
+          64,
+          31,
+          5,
+          18,
+          45
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 67,
+            "executed": 67,
+            "reference_changes": 90,
+            "exact_steps": 66,
+            "exact_change_steps": 66,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 64,
+            "executed": 64,
+            "reference_changes": 86,
+            "exact_steps": 63,
+            "exact_change_steps": 62,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 89,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 5,
+            "executed": 5,
+            "reference_changes": 86,
+            "exact_steps": 4,
+            "exact_change_steps": 4,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 18,
+            "executed": 18,
+            "reference_changes": 89,
+            "exact_steps": 17,
+            "exact_change_steps": 17,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 45,
+            "executed": 45,
+            "reference_changes": 88,
+            "exact_steps": 44,
+            "exact_change_steps": 44,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      }
+    },
+    "blockmix_45": {
+      "model": {
+        "episodes": 6,
+        "full": 1,
+        "sum_exact_pre_error": 117,
+        "ref_changes": 174,
+        "ref_density": 0.6444444444444445,
+        "invalid": 0,
+        "first_errors": [
+          16,
+          16,
+          31,
+          8,
+          null,
+          6
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 27,
+            "exact_steps": 15,
+            "exact_change_steps": 11,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 32,
+            "exact_steps": 15,
+            "exact_change_steps": 13,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 32,
+            "exact_steps": 30,
+            "exact_change_steps": 21,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 8,
+            "executed": 8,
+            "reference_changes": 29,
+            "exact_steps": 7,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 30,
+            "exact_steps": 45,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 6,
+            "reference_changes": 24,
+            "exact_steps": 5,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 0,
+        "sum_exact_pre_error": 85,
+        "ref_changes": 174,
+        "ref_density": 0.6444444444444445,
+        "invalid": 0,
+        "first_errors": [
+          9,
+          14,
+          28,
+          8,
+          26,
+          6
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 9,
+            "reference_changes": 27,
+            "exact_steps": 8,
+            "exact_change_steps": 7,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 14,
+            "executed": 14,
+            "reference_changes": 32,
+            "exact_steps": 13,
+            "exact_change_steps": 11,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 28,
+            "executed": 28,
+            "reference_changes": 32,
+            "exact_steps": 27,
+            "exact_change_steps": 20,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 8,
+            "executed": 8,
+            "reference_changes": 29,
+            "exact_steps": 7,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 26,
+            "reference_changes": 30,
+            "exact_steps": 25,
+            "exact_change_steps": 19,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 6,
+            "reference_changes": 24,
+            "exact_steps": 5,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      }
+    },
+    "blockmix_90": {
+      "model": {
+        "episodes": 6,
+        "full": 0,
+        "sum_exact_pre_error": 124,
+        "ref_changes": 339,
+        "ref_density": 0.6277777777777778,
+        "invalid": 0,
+        "first_errors": [
+          16,
+          16,
+          31,
+          8,
+          53,
+          6
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 54,
+            "exact_steps": 15,
+            "exact_change_steps": 11,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 16,
+            "reference_changes": 60,
+            "exact_steps": 15,
+            "exact_change_steps": 13,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 31,
+            "executed": 31,
+            "reference_changes": 59,
+            "exact_steps": 30,
+            "exact_change_steps": 21,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 8,
+            "executed": 8,
+            "reference_changes": 58,
+            "exact_steps": 7,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 53,
+            "executed": 53,
+            "reference_changes": 61,
+            "exact_steps": 52,
+            "exact_change_steps": 37,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 6,
+            "reference_changes": 47,
+            "exact_steps": 5,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 0,
+        "sum_exact_pre_error": 85,
+        "ref_changes": 339,
+        "ref_density": 0.6277777777777778,
+        "invalid": 0,
+        "first_errors": [
+          9,
+          14,
+          28,
+          8,
+          26,
+          6
+        ],
+        "details": [
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 9,
+            "reference_changes": 54,
+            "exact_steps": 8,
+            "exact_change_steps": 7,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 14,
+            "executed": 14,
+            "reference_changes": 60,
+            "exact_steps": 13,
+            "exact_change_steps": 11,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 28,
+            "executed": 28,
+            "reference_changes": 59,
+            "exact_steps": 27,
+            "exact_change_steps": 20,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 8,
+            "executed": 8,
+            "reference_changes": 58,
+            "exact_steps": 7,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 26,
+            "reference_changes": 61,
+            "exact_steps": 25,
+            "exact_change_steps": 19,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 6,
+            "reference_changes": 47,
+            "exact_steps": 5,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          }
+        ]
+      }
+    },
+    "alternate_45": {
+      "model": {
+        "episodes": 6,
+        "full": 5,
+        "sum_exact_pre_error": 227,
+        "ref_changes": 270,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          3,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 3,
+            "executed": 3,
+            "reference_changes": 45,
+            "exact_steps": 2,
+            "exact_change_steps": 2,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 5,
+        "sum_exact_pre_error": 227,
+        "ref_changes": 270,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          3,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 3,
+            "executed": 3,
+            "reference_changes": 45,
+            "exact_steps": 2,
+            "exact_change_steps": 2,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "reference_changes": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    },
+    "alternate_90": {
+      "model": {
+        "episodes": 6,
+        "full": 5,
+        "sum_exact_pre_error": 452,
+        "ref_changes": 540,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          3,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 3,
+            "executed": 3,
+            "reference_changes": 90,
+            "exact_steps": 2,
+            "exact_change_steps": 2,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "full": 5,
+        "sum_exact_pre_error": 452,
+        "ref_changes": 540,
+        "ref_density": 1.0,
+        "invalid": 0,
+        "first_errors": [
+          null,
+          null,
+          null,
+          3,
+          null,
+          null
+        ],
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": false,
+            "first_error": 3,
+            "executed": 3,
+            "reference_changes": 90,
+            "exact_steps": 2,
+            "exact_change_steps": 2,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": true
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "reference_changes": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0,
+            "stopped_after_first_error": false
+          }
+        ]
+      }
+    }
+  },
+  "one_step": [
+    {
+      "scenario": "compatible",
+      "n": 48,
+      "model": 46,
+      "baseline": 48,
+      "both": 46
+    },
+    {
+      "scenario": "resource_conflict",
+      "n": 48,
+      "model": 47,
+      "baseline": 47,
+      "both": 47
+    },
+    {
+      "scenario": "relation_conflict",
+      "n": 48,
+      "model": 44,
+      "baseline": 46,
+      "both": 44
+    },
+    {
+      "scenario": "mixed",
+      "n": 48,
+      "model": 44,
+      "baseline": 46,
+      "both": 44
+    },
+    {
+      "scenario": "none",
+      "n": 48,
+      "model": 48,
+      "baseline": 48,
+      "both": 48
+    },
+    {
+      "scenario": "ordinary",
+      "n": 48,
+      "model": 46,
+      "baseline": 46,
+      "both": 46
+    }
+  ]
+}

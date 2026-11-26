@@ -1,0 +1,1141 @@
+{
+  "version": "7.8",
+  "date": "2026-10-25",
+  "status": "research_success_one_step_failure_long_rollouts",
+  "baseline": "v7.7 seed 773",
+  "seed_781": "learned_joint_subset_energy_with_pair_interactions",
+  "seed_782": "independent_retraining_with_pair_interactions",
+  "seed_783": "ablation_no_learned_pair_interactions",
+  "method": "exhaustive subset enumeration n<=8, neural-set energy learned on teacher labels; no symbolic compatibility check during inference",
+  "audits": {
+    "audit": {
+      "781": {
+        "total": 540,
+        "exact": 386,
+        "parent_exact": 339,
+        "invalid": 34,
+        "parent_invalid": 58,
+        "opposed": 33,
+        "parent_opposed": 39,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 15,
+          "prediction_changed": 38
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 12,
+            "completed": 0,
+            "exact_steps": 31,
+            "nontrivial_steps": 43,
+            "invalid_episodes": 12
+          },
+          "90": {
+            "episodes": 12,
+            "completed": 0,
+            "exact_steps": 31,
+            "nontrivial_steps": 43,
+            "invalid_episodes": 12
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 50,
+            "parent": 44,
+            "new_invalid": 3,
+            "parent_invalid": 5,
+            "new_opposed": 1,
+            "parent_opposed": 2,
+            "retrieval": "147/147"
+          },
+          "renamed_world": {
+            "correct": 42,
+            "parent": 48,
+            "new_invalid": 3,
+            "parent_invalid": 3,
+            "new_opposed": 4,
+            "parent_opposed": 2,
+            "retrieval": "146/146"
+          },
+          "large_twelve_entities": {
+            "correct": 47,
+            "parent": 41,
+            "new_invalid": 4,
+            "parent_invalid": 10,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "133/133"
+          },
+          "five_laws_ood": {
+            "correct": 43,
+            "parent": 38,
+            "new_invalid": 5,
+            "parent_invalid": 8,
+            "new_opposed": 4,
+            "parent_opposed": 7,
+            "retrieval": "167/167"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 30,
+            "parent": 28,
+            "new_invalid": 1,
+            "parent_invalid": 4,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "123/123"
+          },
+          "unseen_boolean_tables": {
+            "correct": 56,
+            "parent": 54,
+            "new_invalid": 2,
+            "parent_invalid": 5,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "81/81"
+          },
+          "simultaneous_compatible": {
+            "correct": 52,
+            "parent": 51,
+            "new_invalid": 0,
+            "parent_invalid": 0,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "215/215"
+          },
+          "competing_resource": {
+            "correct": 35,
+            "parent": 25,
+            "new_invalid": 15,
+            "parent_invalid": 17,
+            "new_opposed": 1,
+            "parent_opposed": 0,
+            "retrieval": "149/149"
+          },
+          "opposing_relations": {
+            "correct": 31,
+            "parent": 10,
+            "new_invalid": 1,
+            "parent_invalid": 6,
+            "new_opposed": 19,
+            "parent_opposed": 22,
+            "retrieval": "157/157"
+          }
+        }
+      },
+      "782": {
+        "total": 540,
+        "exact": 376,
+        "parent_exact": 339,
+        "invalid": 30,
+        "parent_invalid": 58,
+        "opposed": 25,
+        "parent_opposed": 39,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 16,
+          "prediction_changed": 38
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 12,
+            "completed": 1,
+            "exact_steps": 76,
+            "nontrivial_steps": 45,
+            "invalid_episodes": 11
+          },
+          "90": {
+            "episodes": 12,
+            "completed": 1,
+            "exact_steps": 121,
+            "nontrivial_steps": 45,
+            "invalid_episodes": 11
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 46,
+            "parent": 44,
+            "new_invalid": 2,
+            "parent_invalid": 5,
+            "new_opposed": 1,
+            "parent_opposed": 2,
+            "retrieval": "147/147"
+          },
+          "renamed_world": {
+            "correct": 41,
+            "parent": 48,
+            "new_invalid": 2,
+            "parent_invalid": 3,
+            "new_opposed": 3,
+            "parent_opposed": 2,
+            "retrieval": "146/146"
+          },
+          "large_twelve_entities": {
+            "correct": 46,
+            "parent": 41,
+            "new_invalid": 5,
+            "parent_invalid": 10,
+            "new_opposed": 4,
+            "parent_opposed": 3,
+            "retrieval": "133/133"
+          },
+          "five_laws_ood": {
+            "correct": 42,
+            "parent": 38,
+            "new_invalid": 3,
+            "parent_invalid": 8,
+            "new_opposed": 4,
+            "parent_opposed": 7,
+            "retrieval": "167/167"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 29,
+            "parent": 28,
+            "new_invalid": 1,
+            "parent_invalid": 4,
+            "new_opposed": 1,
+            "parent_opposed": 3,
+            "retrieval": "123/123"
+          },
+          "unseen_boolean_tables": {
+            "correct": 55,
+            "parent": 54,
+            "new_invalid": 3,
+            "parent_invalid": 5,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "81/81"
+          },
+          "simultaneous_compatible": {
+            "correct": 54,
+            "parent": 51,
+            "new_invalid": 0,
+            "parent_invalid": 0,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "215/215"
+          },
+          "competing_resource": {
+            "correct": 32,
+            "parent": 25,
+            "new_invalid": 12,
+            "parent_invalid": 17,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "149/149"
+          },
+          "opposing_relations": {
+            "correct": 31,
+            "parent": 10,
+            "new_invalid": 2,
+            "parent_invalid": 6,
+            "new_opposed": 12,
+            "parent_opposed": 22,
+            "retrieval": "157/157"
+          }
+        }
+      },
+      "783": {
+        "total": 540,
+        "exact": 372,
+        "parent_exact": 339,
+        "invalid": 40,
+        "parent_invalid": 58,
+        "opposed": 40,
+        "parent_opposed": 39,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 3,
+          "prediction_changed": 35
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 12,
+            "completed": 1,
+            "exact_steps": 74,
+            "nontrivial_steps": 49,
+            "invalid_episodes": 11
+          },
+          "90": {
+            "episodes": 12,
+            "completed": 1,
+            "exact_steps": 119,
+            "nontrivial_steps": 49,
+            "invalid_episodes": 11
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 43,
+            "parent": 44,
+            "new_invalid": 4,
+            "parent_invalid": 5,
+            "new_opposed": 3,
+            "parent_opposed": 2,
+            "retrieval": "147/147"
+          },
+          "renamed_world": {
+            "correct": 45,
+            "parent": 48,
+            "new_invalid": 3,
+            "parent_invalid": 3,
+            "new_opposed": 2,
+            "parent_opposed": 2,
+            "retrieval": "146/146"
+          },
+          "large_twelve_entities": {
+            "correct": 44,
+            "parent": 41,
+            "new_invalid": 6,
+            "parent_invalid": 10,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "133/133"
+          },
+          "five_laws_ood": {
+            "correct": 41,
+            "parent": 38,
+            "new_invalid": 4,
+            "parent_invalid": 8,
+            "new_opposed": 6,
+            "parent_opposed": 7,
+            "retrieval": "167/167"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 33,
+            "parent": 28,
+            "new_invalid": 1,
+            "parent_invalid": 4,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "123/123"
+          },
+          "unseen_boolean_tables": {
+            "correct": 56,
+            "parent": 54,
+            "new_invalid": 1,
+            "parent_invalid": 5,
+            "new_opposed": 1,
+            "parent_opposed": 0,
+            "retrieval": "81/81"
+          },
+          "simultaneous_compatible": {
+            "correct": 54,
+            "parent": 51,
+            "new_invalid": 0,
+            "parent_invalid": 0,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "215/215"
+          },
+          "competing_resource": {
+            "correct": 27,
+            "parent": 25,
+            "new_invalid": 18,
+            "parent_invalid": 17,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "149/149"
+          },
+          "opposing_relations": {
+            "correct": 29,
+            "parent": 10,
+            "new_invalid": 3,
+            "parent_invalid": 6,
+            "new_opposed": 24,
+            "parent_opposed": 22,
+            "retrieval": "157/157"
+          }
+        }
+      },
+      "parent_autonomous": {
+        "45": {
+          "completed": 0,
+          "episodes": 12,
+          "exact_steps": 31,
+          "invalid_episodes": 12,
+          "nontrivial_steps": 41,
+          "details": [
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 11,
+              "full": false,
+              "first_error": 11,
+              "exact_steps": 10,
+              "nontrivial_steps": 10,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 5,
+              "full": false,
+              "first_error": 5,
+              "exact_steps": 4,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 2,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 2,
+              "full": false,
+              "first_error": 2,
+              "exact_steps": 1,
+              "nontrivial_steps": 2,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 5,
+              "full": false,
+              "first_error": 5,
+              "exact_steps": 4,
+              "nontrivial_steps": 5,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 4,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 1,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 6,
+              "full": false,
+              "first_error": 6,
+              "exact_steps": 5,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 4,
+              "full": false,
+              "first_error": 4,
+              "exact_steps": 3,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 2,
+              "full": false,
+              "first_error": 2,
+              "exact_steps": 1,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            }
+          ]
+        },
+        "90": {
+          "completed": 0,
+          "episodes": 12,
+          "exact_steps": 31,
+          "invalid_episodes": 12,
+          "nontrivial_steps": 41,
+          "details": [
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 11,
+              "full": false,
+              "first_error": 11,
+              "exact_steps": 10,
+              "nontrivial_steps": 10,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 5,
+              "full": false,
+              "first_error": 5,
+              "exact_steps": 4,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 2,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 2,
+              "full": false,
+              "first_error": 2,
+              "exact_steps": 1,
+              "nontrivial_steps": 2,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 5,
+              "full": false,
+              "first_error": 5,
+              "exact_steps": 4,
+              "nontrivial_steps": 5,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 4,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 1,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 6,
+              "full": false,
+              "first_error": 6,
+              "exact_steps": 5,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 4,
+              "full": false,
+              "first_error": 4,
+              "exact_steps": 3,
+              "nontrivial_steps": 4,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 2,
+              "full": false,
+              "first_error": 2,
+              "exact_steps": 1,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            }
+          ]
+        }
+      }
+    },
+    "independent": {
+      "781": {
+        "total": 360,
+        "exact": 247,
+        "parent_exact": 224,
+        "invalid": 40,
+        "parent_invalid": 43,
+        "opposed": 16,
+        "parent_opposed": 26,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 17,
+          "prediction_changed": 40
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 8,
+            "completed": 0,
+            "exact_steps": 63,
+            "nontrivial_steps": 28,
+            "invalid_episodes": 7
+          },
+          "90": {
+            "episodes": 8,
+            "completed": 0,
+            "exact_steps": 108,
+            "nontrivial_steps": 28,
+            "invalid_episodes": 7
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 30,
+            "parent": 28,
+            "new_invalid": 5,
+            "parent_invalid": 5,
+            "new_opposed": 1,
+            "parent_opposed": 3,
+            "retrieval": "83/83"
+          },
+          "renamed_world": {
+            "correct": 30,
+            "parent": 28,
+            "new_invalid": 5,
+            "parent_invalid": 3,
+            "new_opposed": 0,
+            "parent_opposed": 1,
+            "retrieval": "96/96"
+          },
+          "large_twelve_entities": {
+            "correct": 26,
+            "parent": 26,
+            "new_invalid": 8,
+            "parent_invalid": 5,
+            "new_opposed": 4,
+            "parent_opposed": 4,
+            "retrieval": "86/86"
+          },
+          "five_laws_ood": {
+            "correct": 26,
+            "parent": 24,
+            "new_invalid": 3,
+            "parent_invalid": 7,
+            "new_opposed": 5,
+            "parent_opposed": 3,
+            "retrieval": "111/111"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 19,
+            "parent": 16,
+            "new_invalid": 4,
+            "parent_invalid": 7,
+            "new_opposed": 0,
+            "parent_opposed": 2,
+            "retrieval": "84/84"
+          },
+          "unseen_boolean_tables": {
+            "correct": 35,
+            "parent": 35,
+            "new_invalid": 3,
+            "parent_invalid": 3,
+            "new_opposed": 0,
+            "parent_opposed": 1,
+            "retrieval": "39/39"
+          },
+          "simultaneous_compatible": {
+            "correct": 31,
+            "parent": 33,
+            "new_invalid": 1,
+            "parent_invalid": 1,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "138/138"
+          },
+          "competing_resource": {
+            "correct": 25,
+            "parent": 20,
+            "new_invalid": 9,
+            "parent_invalid": 10,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "98/98"
+          },
+          "opposing_relations": {
+            "correct": 25,
+            "parent": 14,
+            "new_invalid": 2,
+            "parent_invalid": 2,
+            "new_opposed": 6,
+            "parent_opposed": 12,
+            "retrieval": "105/105"
+          }
+        }
+      },
+      "782": {
+        "total": 360,
+        "exact": 248,
+        "parent_exact": 224,
+        "invalid": 33,
+        "parent_invalid": 43,
+        "opposed": 14,
+        "parent_opposed": 26,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 13,
+          "prediction_changed": 40
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 8,
+            "completed": 0,
+            "exact_steps": 61,
+            "nontrivial_steps": 28,
+            "invalid_episodes": 7
+          },
+          "90": {
+            "episodes": 8,
+            "completed": 0,
+            "exact_steps": 106,
+            "nontrivial_steps": 28,
+            "invalid_episodes": 7
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 31,
+            "parent": 28,
+            "new_invalid": 4,
+            "parent_invalid": 5,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "83/83"
+          },
+          "renamed_world": {
+            "correct": 32,
+            "parent": 28,
+            "new_invalid": 4,
+            "parent_invalid": 3,
+            "new_opposed": 0,
+            "parent_opposed": 1,
+            "retrieval": "96/96"
+          },
+          "large_twelve_entities": {
+            "correct": 27,
+            "parent": 26,
+            "new_invalid": 7,
+            "parent_invalid": 5,
+            "new_opposed": 2,
+            "parent_opposed": 4,
+            "retrieval": "86/86"
+          },
+          "five_laws_ood": {
+            "correct": 24,
+            "parent": 24,
+            "new_invalid": 3,
+            "parent_invalid": 7,
+            "new_opposed": 4,
+            "parent_opposed": 3,
+            "retrieval": "111/111"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 16,
+            "parent": 16,
+            "new_invalid": 5,
+            "parent_invalid": 7,
+            "new_opposed": 1,
+            "parent_opposed": 2,
+            "retrieval": "84/84"
+          },
+          "unseen_boolean_tables": {
+            "correct": 35,
+            "parent": 35,
+            "new_invalid": 3,
+            "parent_invalid": 3,
+            "new_opposed": 0,
+            "parent_opposed": 1,
+            "retrieval": "39/39"
+          },
+          "simultaneous_compatible": {
+            "correct": 35,
+            "parent": 33,
+            "new_invalid": 0,
+            "parent_invalid": 1,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "138/138"
+          },
+          "competing_resource": {
+            "correct": 24,
+            "parent": 20,
+            "new_invalid": 6,
+            "parent_invalid": 10,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "98/98"
+          },
+          "opposing_relations": {
+            "correct": 24,
+            "parent": 14,
+            "new_invalid": 1,
+            "parent_invalid": 2,
+            "new_opposed": 5,
+            "parent_opposed": 12,
+            "retrieval": "105/105"
+          }
+        }
+      },
+      "783": {
+        "total": 360,
+        "exact": 250,
+        "parent_exact": 224,
+        "invalid": 39,
+        "parent_invalid": 43,
+        "opposed": 26,
+        "parent_opposed": 26,
+        "counterfactual": {
+          "discriminating": 40,
+          "both_exact": 7,
+          "prediction_changed": 36
+        },
+        "permutation": {
+          "total": 35,
+          "equivariant": 35
+        },
+        "rollouts": {
+          "45": {
+            "episodes": 8,
+            "completed": 1,
+            "exact_steps": 69,
+            "nontrivial_steps": 32,
+            "invalid_episodes": 7
+          },
+          "90": {
+            "episodes": 8,
+            "completed": 1,
+            "exact_steps": 114,
+            "nontrivial_steps": 32,
+            "invalid_episodes": 7
+          }
+        },
+        "suites": {
+          "familiar_mix": {
+            "correct": 30,
+            "parent": 28,
+            "new_invalid": 5,
+            "parent_invalid": 5,
+            "new_opposed": 2,
+            "parent_opposed": 3,
+            "retrieval": "83/83"
+          },
+          "renamed_world": {
+            "correct": 34,
+            "parent": 28,
+            "new_invalid": 2,
+            "parent_invalid": 3,
+            "new_opposed": 0,
+            "parent_opposed": 1,
+            "retrieval": "96/96"
+          },
+          "large_twelve_entities": {
+            "correct": 26,
+            "parent": 26,
+            "new_invalid": 7,
+            "parent_invalid": 5,
+            "new_opposed": 2,
+            "parent_opposed": 4,
+            "retrieval": "86/86"
+          },
+          "five_laws_ood": {
+            "correct": 27,
+            "parent": 24,
+            "new_invalid": 5,
+            "parent_invalid": 7,
+            "new_opposed": 6,
+            "parent_opposed": 3,
+            "retrieval": "111/111"
+          },
+          "amounts_5_to_8_ood": {
+            "correct": 18,
+            "parent": 16,
+            "new_invalid": 4,
+            "parent_invalid": 7,
+            "new_opposed": 2,
+            "parent_opposed": 2,
+            "retrieval": "84/84"
+          },
+          "unseen_boolean_tables": {
+            "correct": 35,
+            "parent": 35,
+            "new_invalid": 3,
+            "parent_invalid": 3,
+            "new_opposed": 1,
+            "parent_opposed": 1,
+            "retrieval": "39/39"
+          },
+          "simultaneous_compatible": {
+            "correct": 35,
+            "parent": 33,
+            "new_invalid": 0,
+            "parent_invalid": 1,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "138/138"
+          },
+          "competing_resource": {
+            "correct": 22,
+            "parent": 20,
+            "new_invalid": 12,
+            "parent_invalid": 10,
+            "new_opposed": 0,
+            "parent_opposed": 0,
+            "retrieval": "98/98"
+          },
+          "opposing_relations": {
+            "correct": 23,
+            "parent": 14,
+            "new_invalid": 1,
+            "parent_invalid": 2,
+            "new_opposed": 13,
+            "parent_opposed": 12,
+            "retrieval": "105/105"
+          }
+        }
+      },
+      "parent_autonomous": {
+        "45": {
+          "completed": 1,
+          "episodes": 8,
+          "exact_steps": 63,
+          "invalid_episodes": 7,
+          "nontrivial_steps": 28,
+          "details": [
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 3,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 7,
+              "full": false,
+              "first_error": 7,
+              "exact_steps": 6,
+              "nontrivial_steps": 7,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 6,
+              "full": false,
+              "first_error": 6,
+              "exact_steps": 5,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 45,
+              "full": true,
+              "first_error": null,
+              "exact_steps": 45,
+              "nontrivial_steps": 3,
+              "invalid": false,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 7,
+              "full": false,
+              "first_error": 4,
+              "exact_steps": 3,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            }
+          ]
+        },
+        "90": {
+          "completed": 1,
+          "episodes": 8,
+          "exact_steps": 108,
+          "invalid_episodes": 7,
+          "nontrivial_steps": 28,
+          "details": [
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 3,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 7,
+              "full": false,
+              "first_error": 7,
+              "exact_steps": 6,
+              "nontrivial_steps": 7,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 1,
+              "full": false,
+              "first_error": 1,
+              "exact_steps": 0,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 6,
+              "full": false,
+              "first_error": 6,
+              "exact_steps": 5,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 3,
+              "full": false,
+              "first_error": 3,
+              "exact_steps": 2,
+              "nontrivial_steps": 1,
+              "invalid": true,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 90,
+              "full": true,
+              "first_error": null,
+              "exact_steps": 90,
+              "nontrivial_steps": 3,
+              "invalid": false,
+              "opposed_steps": 0
+            },
+            {
+              "executed": 7,
+              "full": false,
+              "first_error": 4,
+              "exact_steps": 3,
+              "nontrivial_steps": 6,
+              "invalid": true,
+              "opposed_steps": 0
+            }
+          ]
+        }
+      }
+    }
+  },
+  "tests": {
+    "main_pytest_passed": 1189,
+    "main_pytest_expected_xfail": 1,
+    "groups": [
+      {
+        "passed": 808,
+        "xfail": 1
+      },
+      {
+        "passed": 118
+      },
+      {
+        "passed": 263
+      }
+    ]
+  },
+  "limitations": [
+    "full set enumeration is exponential, research limit n<=8; evaluated 4/5 laws",
+    "frozen v7.7 neural candidate binding and typed effect decoder",
+    "no guaranteed numerical or relation consistency",
+    "no natural language or novel law grammar",
+    "long autonomous histories still fail frequently"
+  ]
+}

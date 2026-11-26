@@ -1,0 +1,37 @@
+{
+  "train_size": 6000,
+  "independent_calibration_size": 2400,
+  "known_calibration_qhat": 0.6326907873153687,
+  "raw_calibration_qhat": 0.6504579484462738,
+  "experience_guard_threshold": 0.9350661635398865,
+  "nearest_neighbor_baseline_threshold": 0.7142857313156128,
+  "experience_guard_calibration_size": 350,
+  "calibration_alpha": 0.1,
+  "train_correctness_rate": 0.7831666469573975,
+  "steps": 600,
+  "seed": 4201,
+  "seconds": 3.01,
+  "notes": "ID marginal conformal coverage conditional on exchangeability only",
+  "history": [
+    {
+      "step": 120,
+      "train_loss": 0.46444
+    },
+    {
+      "step": 240,
+      "train_loss": 0.48142
+    },
+    {
+      "step": 360,
+      "train_loss": 0.47018
+    },
+    {
+      "step": 480,
+      "train_loss": 0.61095
+    },
+    {
+      "step": 600,
+      "train_loss": 0.46627
+    }
+  ]
+}

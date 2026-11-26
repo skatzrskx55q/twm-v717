@@ -1,0 +1,12 @@
+tests/test_release_integration.py
+tests/test_v22.py
+tests/test_v26.py
+tests/test_v30.py
+tests/test_v34.py
+tests/test_v38.py
+tests/test_v410.py
+tests/test_v42.py
+tests/test_v46.py
+tests/test_v50.py
+tests/test_v54.py
+tests/test_v58.py

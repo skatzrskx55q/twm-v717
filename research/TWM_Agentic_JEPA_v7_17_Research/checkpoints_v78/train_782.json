@@ -1,0 +1,131 @@
+{
+  "seed": 782,
+  "steps": 850,
+  "worlds": 2600,
+  "training": {
+    "worlds": 2600,
+    "teacher_positive": 6066,
+    "retrieved_positive": 6066,
+    "multiple_effect_worlds": 1986
+  },
+  "validation": {
+    "worlds": 300,
+    "teacher_positive": 708,
+    "retrieved_positive": 708,
+    "multiple_effect_worlds": 238
+  },
+  "logs": [
+    {
+      "step": 0,
+      "validation_exact": 204,
+      "total": 300,
+      "last_batch_loss": 1.0294
+    },
+    {
+      "step": 50,
+      "validation_exact": 205,
+      "total": 300,
+      "last_batch_loss": 1.0258
+    },
+    {
+      "step": 100,
+      "validation_exact": 206,
+      "total": 300,
+      "last_batch_loss": 0.8693
+    },
+    {
+      "step": 150,
+      "validation_exact": 213,
+      "total": 300,
+      "last_batch_loss": 0.7785
+    },
+    {
+      "step": 200,
+      "validation_exact": 212,
+      "total": 300,
+      "last_batch_loss": 0.8441
+    },
+    {
+      "step": 250,
+      "validation_exact": 214,
+      "total": 300,
+      "last_batch_loss": 0.5763
+    },
+    {
+      "step": 300,
+      "validation_exact": 211,
+      "total": 300,
+      "last_batch_loss": 0.667
+    },
+    {
+      "step": 350,
+      "validation_exact": 220,
+      "total": 300,
+      "last_batch_loss": 0.5863
+    },
+    {
+      "step": 400,
+      "validation_exact": 216,
+      "total": 300,
+      "last_batch_loss": 0.8558
+    },
+    {
+      "step": 450,
+      "validation_exact": 217,
+      "total": 300,
+      "last_batch_loss": 0.4274
+    },
+    {
+      "step": 500,
+      "validation_exact": 213,
+      "total": 300,
+      "last_batch_loss": 0.6295
+    },
+    {
+      "step": 550,
+      "validation_exact": 220,
+      "total": 300,
+      "last_batch_loss": 0.4193
+    },
+    {
+      "step": 600,
+      "validation_exact": 217,
+      "total": 300,
+      "last_batch_loss": 0.8492
+    },
+    {
+      "step": 650,
+      "validation_exact": 227,
+      "total": 300,
+      "last_batch_loss": 0.639
+    },
+    {
+      "step": 700,
+      "validation_exact": 227,
+      "total": 300,
+      "last_batch_loss": 0.5612
+    },
+    {
+      "step": 750,
+      "validation_exact": 222,
+      "total": 300,
+      "last_batch_loss": 0.8238
+    },
+    {
+      "step": 800,
+      "validation_exact": 220,
+      "total": 300,
+      "last_batch_loss": 0.5645
+    },
+    {
+      "step": 849,
+      "validation_exact": 223,
+      "total": 300,
+      "last_batch_loss": 0.9232
+    }
+  ],
+  "best_validation_exact": 227,
+  "seconds": 26.833,
+  "parent_path": "checkpoints_v77/checkpoint_773.pt",
+  "interactions": true
+}

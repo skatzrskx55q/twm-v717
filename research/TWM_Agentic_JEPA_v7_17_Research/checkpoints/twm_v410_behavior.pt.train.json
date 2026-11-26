@@ -1,0 +1,104 @@
+{
+  "seed": 41001,
+  "steps": 2600,
+  "contexts": 8,
+  "training_families": "random binary 3-condition truth vectors, not named gate catalogue",
+  "observation_counts": "1..8",
+  "history": [
+    {
+      "step": 1,
+      "loss": 0.6943,
+      "batch_accuracy": 0.5
+    },
+    {
+      "step": 151,
+      "loss": 0.2506,
+      "batch_accuracy": 0.9062
+    },
+    {
+      "step": 301,
+      "loss": 0.2557,
+      "batch_accuracy": 0.8958
+    },
+    {
+      "step": 451,
+      "loss": 0.2939,
+      "batch_accuracy": 0.849
+    },
+    {
+      "step": 601,
+      "loss": 0.2386,
+      "batch_accuracy": 0.8958
+    },
+    {
+      "step": 751,
+      "loss": 0.2036,
+      "batch_accuracy": 0.9062
+    },
+    {
+      "step": 901,
+      "loss": 0.2658,
+      "batch_accuracy": 0.8906
+    },
+    {
+      "step": 1051,
+      "loss": 0.246,
+      "batch_accuracy": 0.8906
+    },
+    {
+      "step": 1201,
+      "loss": 0.2944,
+      "batch_accuracy": 0.875
+    },
+    {
+      "step": 1351,
+      "loss": 0.2076,
+      "batch_accuracy": 0.9323
+    },
+    {
+      "step": 1501,
+      "loss": 0.2573,
+      "batch_accuracy": 0.8854
+    },
+    {
+      "step": 1651,
+      "loss": 0.2612,
+      "batch_accuracy": 0.9062
+    },
+    {
+      "step": 1801,
+      "loss": 0.2488,
+      "batch_accuracy": 0.901
+    },
+    {
+      "step": 1951,
+      "loss": 0.2638,
+      "batch_accuracy": 0.8542
+    },
+    {
+      "step": 2101,
+      "loss": 0.259,
+      "batch_accuracy": 0.8854
+    },
+    {
+      "step": 2251,
+      "loss": 0.2573,
+      "batch_accuracy": 0.8802
+    },
+    {
+      "step": 2401,
+      "loss": 0.1981,
+      "batch_accuracy": 0.8958
+    },
+    {
+      "step": 2551,
+      "loss": 0.2993,
+      "batch_accuracy": 0.875
+    },
+    {
+      "step": 2600,
+      "loss": 0.2473,
+      "batch_accuracy": 0.8854
+    }
+  ]
+}

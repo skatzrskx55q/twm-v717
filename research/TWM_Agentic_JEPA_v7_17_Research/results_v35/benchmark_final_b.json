@@ -1,0 +1,87 @@
+{
+  "n_per_scenario": 35,
+  "seed": 987777,
+  "scenarios": {
+    "one_effect": {
+      "n": 35,
+      "representable": 34,
+      "set_neural_correct": 34,
+      "old_neural_correct": 29,
+      "mdl_correct": 29,
+      "set_neural_pred_correct": 8,
+      "old_neural_pred_correct": 8,
+      "mdl_pred_correct": 8,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 101.94
+    },
+    "two_effects": {
+      "n": 35,
+      "representable": 34,
+      "set_neural_correct": 34,
+      "old_neural_correct": 31,
+      "mdl_correct": 31,
+      "set_neural_pred_correct": 8,
+      "old_neural_pred_correct": 7,
+      "mdl_pred_correct": 7,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 245.49
+    },
+    "three_effects": {
+      "n": 35,
+      "representable": 35,
+      "set_neural_correct": 34,
+      "old_neural_correct": 8,
+      "mdl_correct": 28,
+      "set_neural_pred_correct": 8,
+      "old_neural_pred_correct": 6,
+      "mdl_pred_correct": 8,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 378.97
+    },
+    "four_effects_seen_in_training": {
+      "n": 35,
+      "representable": 35,
+      "set_neural_correct": 35,
+      "old_neural_correct": 0,
+      "mdl_correct": 29,
+      "set_neural_pred_correct": 8,
+      "old_neural_pred_correct": 4,
+      "mdl_pred_correct": 8,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 488.69
+    },
+    "four_effects_with_correlated_noise": {
+      "n": 35,
+      "representable": 34,
+      "set_neural_correct": 16,
+      "old_neural_correct": 0,
+      "mdl_correct": 15,
+      "set_neural_pred_correct": 7,
+      "old_neural_pred_correct": 4,
+      "mdl_pred_correct": 7,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 496.0
+    },
+    "five_effects_unseen_in_training": {
+      "n": 35,
+      "representable": 35,
+      "set_neural_correct": 35,
+      "old_neural_correct": 0,
+      "mdl_correct": 31,
+      "set_neural_pred_correct": 8,
+      "old_neural_pred_correct": 4,
+      "mdl_pred_correct": 8,
+      "predictions_per_evaluated_world": 2,
+      "evaluated_worlds": 4,
+      "average_candidates": 496.0
+    }
+  },
+  "train_val_seed_overlap": false,
+  "candidate_pool_limit": 5,
+  "note": "All three methods score the identical candidate pool; heldout transitions predicted by frozen v3.0 neural transition."
+}

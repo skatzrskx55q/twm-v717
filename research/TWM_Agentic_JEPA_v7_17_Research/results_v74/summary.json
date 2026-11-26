@@ -1,0 +1,766 @@
+{
+  "version": "7.4",
+  "experiment": "learned role grounding from scratch",
+  "status": "negative relative to v7.2 baseline",
+  "dataset_seed": 974000,
+  "train_seeds": [
+    741,
+    742,
+    743,
+    745,
+    746
+  ],
+  "training_initializations": {
+    "741": "scratch",
+    "742": "scratch",
+    "743": "scratch",
+    "745": "fine-tuned 742 on separately mined train errors",
+    "746": "scratch with neural coupled logits"
+  },
+  "reference_only_in_training_and_evaluation": true,
+  "results": {
+    "v73_scratch": {
+      "exact_total": 174,
+      "total_worlds": 280,
+      "invalid_total": 57,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 24
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 6
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 20,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 11,
+          "invalid_states": 8
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 24,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 15,
+          "invalid_states": 10
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 13,
+          "invalid_states": 3
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 15,
+          "invalid_states": 10
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 12
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 25,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 8
+        }
+      }
+    },
+    "741": {
+      "exact_total": 189,
+      "total_worlds": 280,
+      "invalid_total": 91,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 27
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 11
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 13
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 14
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 11
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 13
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 23,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 17
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 28,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 12
+        }
+      },
+      "learned_role_attention": [
+        [
+          0.8954526782035828,
+          0.0534040667116642,
+          0.05114319175481796
+        ],
+        [
+          0.06461630761623383,
+          0.9084078669548035,
+          0.026975860819220543
+        ],
+        [
+          0.03638570010662079,
+          0.05468457564711571,
+          0.9089297652244568
+        ]
+      ]
+    },
+    "742": {
+      "exact_total": 195,
+      "total_worlds": 280,
+      "invalid_total": 73,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 25
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 28,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 10
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 9
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 12
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 9
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 10
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 11
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 12
+        }
+      },
+      "learned_role_attention": [
+        [
+          0.9848722219467163,
+          0.0083055654540658,
+          0.006822166033089161
+        ],
+        [
+          0.0029520427342504263,
+          0.9920555949211121,
+          0.004992337431758642
+        ],
+        [
+          0.010856092907488346,
+          0.004977379459887743,
+          0.9841665029525757
+        ]
+      ]
+    },
+    "743": {
+      "exact_total": 190,
+      "total_worlds": 280,
+      "invalid_total": 77,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 27
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 8
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 9
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 13
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 7
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 12
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 23,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 17
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 11
+        }
+      },
+      "learned_role_attention": [
+        [
+          0.9965307116508484,
+          0.001379608060233295,
+          0.002089698566123843
+        ],
+        [
+          0.0013415308203548193,
+          0.9968242645263672,
+          0.001834281487390399
+        ],
+        [
+          0.008199190720915794,
+          0.0023159347474575043,
+          0.9894848465919495
+        ]
+      ]
+    },
+    "745": {
+      "exact_total": 180,
+      "total_worlds": 280,
+      "invalid_total": 27,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 7
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 2,
+          "mean_prefix": 0.67,
+          "invalid_states": 0
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 2,
+          "mean_prefix": 0.67,
+          "invalid_states": 0
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 2,
+          "mean_prefix": 0.67,
+          "invalid_states": 0
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 2,
+          "mean_prefix": 0.67,
+          "invalid_states": 0
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 8,
+          "invalid_states": 1
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 8,
+          "invalid_states": 1
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 28,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 12,
+          "invalid_states": 3
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 28,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 10,
+          "invalid_states": 2
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 26,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 13,
+          "invalid_states": 9
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 20,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 10,
+          "invalid_states": 11
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 25,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 7,
+          "invalid_states": 0
+        }
+      },
+      "learned_role_attention": [
+        [
+          0.9908483028411865,
+          0.005051210522651672,
+          0.004100473131984472
+        ],
+        [
+          0.0017370586283504963,
+          0.9953304529190063,
+          0.002932473551481962
+        ],
+        [
+          0.00611704308539629,
+          0.002775929868221283,
+          0.9911070466041565
+        ]
+      ]
+    },
+    "746": {
+      "exact_total": 189,
+      "total_worlds": 280,
+      "invalid_total": 87,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 27
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 0,
+          "total_exact_steps": 14,
+          "mean_prefix": 4.67,
+          "invalid_states": 3
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 10
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 13
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 25,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 14
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 29,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 10
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 27,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 12
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 24,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 16,
+          "invalid_states": 16
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 28,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 12
+        }
+      },
+      "learned_role_attention": [
+        [
+          0.9743295311927795,
+          0.01883411593735218,
+          0.00683631794527173
+        ],
+        [
+          0.004992926958948374,
+          0.99003005027771,
+          0.00497709633782506
+        ],
+        [
+          0.0049033211544156075,
+          0.005042246077209711,
+          0.9900543689727783
+        ]
+      ]
+    },
+    "v72_722": {
+      "exact_total": 272,
+      "total_worlds": 280,
+      "invalid_total": 2,
+      "counterfactual": {
+        "pairs": 30,
+        "both_correct": 30
+      },
+      "renaming": {
+        "cases": 30,
+        "equivariant": 30
+      },
+      "histories": {
+        "35_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 1,
+          "total_exact_steps": 70,
+          "mean_prefix": 17.0,
+          "invalid_states": 1
+        },
+        "35_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 1,
+          "total_exact_steps": 70,
+          "mean_prefix": 17.0,
+          "invalid_states": 1
+        },
+        "90_steps_1_pairs": {
+          "episodes": 3,
+          "fully_correct": 1,
+          "total_exact_steps": 180,
+          "mean_prefix": 35.33,
+          "invalid_states": 1
+        },
+        "90_steps_2_pairs": {
+          "episodes": 3,
+          "fully_correct": 1,
+          "total_exact_steps": 180,
+          "mean_prefix": 35.33,
+          "invalid_states": 1
+        }
+      },
+      "groups": {
+        "rooms": {
+          "worlds": 40,
+          "exact_state_event": 40,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 0
+        },
+        "magic_new_names": {
+          "worlds": 40,
+          "exact_state_event": 39,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 0
+        },
+        "opaque_12_entities": {
+          "worlds": 40,
+          "exact_state_event": 38,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 18,
+          "invalid_states": 1
+        },
+        "biology_four_clauses": {
+          "worlds": 40,
+          "exact_state_event": 39,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 0
+        },
+        "warehouse_amount_6": {
+          "worlds": 40,
+          "exact_state_event": 39,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 19,
+          "invalid_states": 1
+        },
+        "factory_amount_9": {
+          "worlds": 40,
+          "exact_state_event": 37,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 17,
+          "invalid_states": 0
+        },
+        "opaque_20_entities": {
+          "worlds": 40,
+          "exact_state_event": 40,
+          "nontrivial_worlds": 20,
+          "correct_nontrivial": 20,
+          "invalid_states": 0
+        }
+      }
+    }
+  }
+}

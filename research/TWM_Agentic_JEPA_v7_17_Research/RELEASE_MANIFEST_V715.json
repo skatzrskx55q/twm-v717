@@ -1,0 +1,104 @@
+{
+  "release": "7.15",
+  "previous_release": "7.14",
+  "previous_archive_sha256": "a2896f564afcae8690ecce5449e5d3fb3df3d87b80837943cfca854dfed38c53",
+  "previous_file_count": 1695,
+  "all_previous_files_verified_byte_exact": true,
+  "new_files_excluding_release_manifest_and_sha_manifest": [
+    "TWM_V715_Development_Report_RU.md",
+    "TWM_V715_Results.json",
+    "V715_README.md",
+    "checkpoints_v715/checkpoint_851.pt",
+    "checkpoints_v715/checkpoint_852.pt",
+    "checkpoints_v715/checkpoint_853.pt",
+    "checkpoints_v715/checkpoint_854.pt",
+    "checkpoints_v715/train_851.json",
+    "checkpoints_v715/train_852.json",
+    "checkpoints_v715/train_853.json",
+    "checkpoints_v715/train_854.json",
+    "results_v715/audit_851_A.json",
+    "results_v715/audit_851_B.json",
+    "results_v715/audit_852_A.json",
+    "results_v715/audit_852_B.json",
+    "results_v715/audit_853_A.json",
+    "results_v715/audit_853_B.json",
+    "results_v715/audit_854_A.json",
+    "results_v715/build_summary.py",
+    "results_v715/permutation_equivariance.json",
+    "results_v715/pre_equivariance_fix/audit_851_A.json",
+    "results_v715/pre_equivariance_fix/audit_852_A.json",
+    "results_v715/pre_equivariance_fix/audit_853_A.json",
+    "results_v715/pre_equivariance_fix/audit_854_A.json",
+    "results_v715/pre_equivariance_fix/checkpoints/checkpoint_851.pt",
+    "results_v715/pre_equivariance_fix/checkpoints/checkpoint_852.pt",
+    "results_v715/pre_equivariance_fix/checkpoints/checkpoint_853.pt",
+    "results_v715/pre_equivariance_fix/checkpoints/checkpoint_854.pt",
+    "results_v715/pre_equivariance_fix/train_851.json",
+    "results_v715/pre_equivariance_fix/train_852.json",
+    "results_v715/pre_equivariance_fix/train_853.json",
+    "results_v715/pre_equivariance_fix/train_854.json",
+    "results_v715/regression_early.log",
+    "results_v715/regression_main.log",
+    "results_v715/regression_recent_v7.log",
+    "results_v715/regression_v5.log",
+    "results_v715/regression_v57.log",
+    "results_v715/regression_v6_and_system.log",
+    "results_v715/regression_v70_v74.log",
+    "results_v715/release_repro_851_B.json",
+    "results_v715/release_smoke.log",
+    "results_v715/train_852.stdout.json",
+    "results_v715/train_853.stdout.json",
+    "tests/test_v715.py",
+    "twm_v715/__init__.py",
+    "twm_v715/evaluate.py",
+    "twm_v715/inference.py",
+    "twm_v715/model.py",
+    "twm_v715/train.py"
+  ],
+  "research_status": "explicit pairwise/triple effect interaction implemented; robust transfer to unseen active sequences not demonstrated",
+  "final_checkpoints": [
+    {
+      "seed": 851,
+      "parent": "checkpoints_v714/checkpoint_842.pt",
+      "triples": true,
+      "mode": "first_error"
+    },
+    {
+      "seed": 852,
+      "parent": "checkpoints_v714/checkpoint_844.pt",
+      "triples": true,
+      "mode": "first_error"
+    },
+    {
+      "seed": 853,
+      "parent": "checkpoints_v714/checkpoint_842.pt",
+      "triples": false,
+      "mode": "first_error"
+    },
+    {
+      "seed": 854,
+      "parent": "checkpoints_v714/checkpoint_842.pt",
+      "triples": true,
+      "mode": "control"
+    }
+  ],
+  "audit_summary": {
+    "audit_A_seed": 3650000,
+    "audit_B_seed": 3750000,
+    "episodes_per_schedule": 3,
+    "steps": 90,
+    "scrambled_ood_complete": "0/3 for all models and parents in both audits",
+    "isolated_blockmix_gain": "seed 851 completed 1/3 vs 0/3 parent in audit B; not replicated in audit A"
+  },
+  "permutation_equivariance": {
+    "comparisons": 240,
+    "max_abs_difference": 1.9073486328125e-06,
+    "failures_over_1e-5": 0
+  },
+  "test_summary": {
+    "passed": 1406,
+    "expected_xfail": 1,
+    "completed_groups": 6,
+    "monolithic_run_timed_out_at_79_percent_and_was_not_counted": true
+  }
+}

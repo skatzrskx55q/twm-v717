@@ -1,0 +1,8 @@
+{
+  "worlds": 10,
+  "permutations_per_world": 24,
+  "comparisons": 240,
+  "max_absolute_score_difference": 1.9073486328125e-06,
+  "failures_over_1e-5": 0,
+  "passed": true
+}

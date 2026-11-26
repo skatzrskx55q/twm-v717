@@ -1,0 +1,26 @@
+{
+  "groups": [
+    {
+      "name": "early_v2_to_v49",
+      "passed": 537,
+      "xfailed": 0,
+      "log": "pytest_early.log"
+    },
+    {
+      "name": "recent_v50_to_v60",
+      "passed": 456,
+      "xfailed": 1,
+      "log": "pytest_recent.log"
+    },
+    {
+      "name": "new_v61",
+      "passed": 16,
+      "xfailed": 0,
+      "log": "tests/test_v61.py"
+    }
+  ],
+  "passed_total": 1009,
+  "xfailed_total": 1,
+  "new_v61_v60_joint_smoke": "36 passed",
+  "whole_suite_single_call": "not attempted (grouped)"
+}

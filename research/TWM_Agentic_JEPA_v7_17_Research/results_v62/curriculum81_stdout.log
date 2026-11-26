@@ -1,0 +1,9 @@
+curriculum 81 {'epoch': 1, 'train_loss': 0.110681, 'val_slot_exact': 0.995656, 'val_edit_exact': 0.905626, 'false_edits': 11}
+curriculum 81 {'epoch': 2, 'train_loss': 0.099369, 'val_slot_exact': 0.997242, 'val_edit_exact': 0.960073, 'false_edits': 18}
+curriculum 81 {'epoch': 3, 'train_loss': 0.093893, 'val_slot_exact': 0.996897, 'val_edit_exact': 0.938294, 'false_edits': 11}
+curriculum 81 {'epoch': 4, 'train_loss': 0.089557, 'val_slot_exact': 0.997449, 'val_edit_exact': 0.956443, 'false_edits': 13}
+curriculum 81 {'epoch': 5, 'train_loss': 0.086137, 'val_slot_exact': 0.996415, 'val_edit_exact': 0.931035, 'false_edits': 14}
+curriculum 81 {'epoch': 6, 'train_loss': 0.082819, 'val_slot_exact': 0.996001, 'val_edit_exact': 0.907441, 'false_edits': 7}
+curriculum 81 {'epoch': 7, 'train_loss': 0.080634, 'val_slot_exact': 0.996621, 'val_edit_exact': 0.949183, 'false_edits': 21}
+curriculum 81 {'epoch': 8, 'train_loss': 0.077886, 'val_slot_exact': 0.996346, 'val_edit_exact': 0.945554, 'false_edits': 23}
+curriculum 81 {'epoch': 9, 'train_loss': 0.075654, 'val_slot_exact': 0.996552, 'val_edit_exact': 0.956443, 'false_edits': 26}

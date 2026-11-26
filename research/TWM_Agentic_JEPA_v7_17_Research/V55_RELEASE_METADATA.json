@@ -1,0 +1,49 @@
+{
+  "release": "TWM v5.5 — neural pointer plus neural fact edit research",
+  "date": "2026-10-24",
+  "base": "TWM v5.4 Research, 848 previous files verified byte-for-byte",
+  "inherited_files_verified": 848,
+  "concept_manifest": "docs/TWM_MANIFEST_CONCEPT_v1.0_RU.md — unchanged",
+  "new_files_before_release_meta": [
+    "V55_LOCAL_DEVELOPMENT.md",
+    "V55_README.md",
+    "checkpoints/v55_pilot57.pt",
+    "checkpoints/v55_seed57_450.pt",
+    "checkpoints/v55_seed57_template.pt",
+    "checkpoints/v55_seed58_template.pt",
+    "checkpoints/v55_seed59_template.pt",
+    "results_v55/holdout57.json",
+    "results_v55/holdout58.json",
+    "results_v55/holdout59.json",
+    "results_v55/logs/v55_pilot57.log",
+    "results_v55/logs/v55_seed57_450.log",
+    "results_v55/logs/v55_seed58.log",
+    "results_v55/logs/v55_seed59.log",
+    "results_v55/logs/v55_template.log",
+    "results_v55/pilot57.json",
+    "results_v55/seed57_450.json",
+    "results_v55/seed57_template.json",
+    "results_v55/seed58_template.json",
+    "results_v55/seed59_template.json",
+    "scripts/run_v55_here.py",
+    "tests/test_v55.py",
+    "twm_v55/__init__.py",
+    "twm_v55/holdout.py",
+    "twm_v55/inference.py",
+    "twm_v55/legacy_prepool.py",
+    "twm_v55/model.py",
+    "twm_v55/scenarios.py",
+    "twm_v55/train.py"
+  ],
+  "canonical_checkpoint": "checkpoints/v55_seed57_template.pt",
+  "replication_checkpoints": [
+    "checkpoints/v55_seed58_template.pt",
+    "checkpoints/v55_seed59_template.pt"
+  ],
+  "negative_checkpoints": [
+    "checkpoints/v55_pilot57.pt",
+    "checkpoints/v55_seed57_450.pt"
+  ],
+  "test_results": "652 passed, 1 xfailed (known grounded add/remove collision)",
+  "limitations": "one free variable; syntactic effect signatures; one candidate target; frozen pretrained pointer; explicit state; no JEPA or natural language"
+}

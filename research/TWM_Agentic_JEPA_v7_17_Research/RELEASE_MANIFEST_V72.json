@@ -1,0 +1,19 @@
+{
+  "release": "v7.2",
+  "previous_release": "v7.1",
+  "sha256_preserved_prior_files": 1312,
+  "new_research_files": 19,
+  "total_files_including_v72_checksums_and_manifest": 1333,
+  "primary_research_checkpoint": "checkpoints_v72/checkpoint_722.pt",
+  "alternative_checkpoint": "checkpoints_v72/checkpoint_721.pt",
+  "negative_experiment_checkpoint": "checkpoints_v72/checkpoint_720.pt",
+  "limitations": [
+    "two free roles only",
+    "typed AND clauses 2-4",
+    "explicit N(N-1) candidates",
+    "numeric amount applied by decoder",
+    "no unconstrained operators or language",
+    "autonomous errors persist"
+  ],
+  "tests": "10 v7.2 + 11 v7.1 + 10 v7.0 passed; full older regression not rerun"
+}

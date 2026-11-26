@@ -1,0 +1,3 @@
+MIX 655 {'epoch': 1, 'dev_ordinary': 74, 'dev_pair': 138, 'dev_own': 70, 'dev_rollout_exact_steps': 45, 'dev_rollout_full': 0, 'train_loss': 0.018384}
+MIX 655 {'epoch': 2, 'dev_ordinary': 75, 'dev_pair': 138, 'dev_own': 71, 'dev_rollout_exact_steps': 34, 'dev_rollout_full': 0, 'train_loss': 0.016754}
+MIX 655 {'epoch': 3, 'dev_ordinary': 75, 'dev_pair': 138, 'dev_own': 73, 'dev_rollout_exact_steps': 34, 'dev_rollout_full': 0, 'train_loss': 0.01627}

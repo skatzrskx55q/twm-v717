@@ -1,0 +1,938 @@
+{
+  "seed": 940000,
+  "dense_autonomous": {
+    "amount_1_length_45": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 134,
+        "exact_change_steps": 134,
+        "invalid_stops": 0,
+        "opposite_steps": 6,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 41,
+            "exact_change_steps": 41,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 30,
+            "exact_change_steps": 30,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 105,
+        "exact_change_steps": 105,
+        "invalid_stops": 0,
+        "opposite_steps": 14,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 25,
+            "exact_change_steps": 25,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 29,
+            "exact_change_steps": 29,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 29,
+            "exact_change_steps": 29,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 15,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 14,
+            "exact_change_steps": 14,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      }
+    },
+    "amount_1_length_90": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 173,
+        "exact_change_steps": 173,
+        "invalid_stops": 0,
+        "opposite_steps": 20,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 55,
+            "exact_change_steps": 55,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 46,
+            "exact_change_steps": 46,
+            "invalid_stop": false,
+            "opposed_steps": 5
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 39,
+            "exact_change_steps": 39,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 105,
+        "exact_change_steps": 105,
+        "invalid_stops": 0,
+        "opposite_steps": 26,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 25,
+            "exact_change_steps": 25,
+            "invalid_stop": false,
+            "opposed_steps": 5
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 29,
+            "exact_change_steps": 29,
+            "invalid_stop": false,
+            "opposed_steps": 9
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 26,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 29,
+            "exact_change_steps": 29,
+            "invalid_stop": false,
+            "opposed_steps": 6
+          },
+          {
+            "completed": false,
+            "first_error": 15,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 14,
+            "exact_change_steps": 14,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      }
+    },
+    "amount_2_length_45": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 153,
+        "exact_change_steps": 153,
+        "invalid_stops": 0,
+        "opposite_steps": 8,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 7,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 6,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 43,
+            "exact_change_steps": 43,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 41,
+            "exact_change_steps": 41,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 4
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 43,
+            "exact_change_steps": 43,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 1,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 127,
+        "exact_change_steps": 127,
+        "invalid_stops": 0,
+        "opposite_steps": 11,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 38,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 37,
+            "exact_change_steps": 37,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 33,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 32,
+            "exact_change_steps": 32,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          }
+        ]
+      }
+    },
+    "amount_2_length_90": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 210,
+        "exact_change_steps": 210,
+        "invalid_stops": 0,
+        "opposite_steps": 14,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 7,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 6,
+            "exact_change_steps": 6,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 49,
+            "exact_change_steps": 49,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 47,
+            "exact_change_steps": 47,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 4
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 88,
+            "exact_change_steps": 88,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 153,
+        "exact_change_steps": 153,
+        "invalid_stops": 0,
+        "opposite_steps": 13,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 4,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 3,
+            "exact_change_steps": 3,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 38,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 37,
+            "exact_change_steps": 37,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 33,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 32,
+            "exact_change_steps": 32,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 72,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 71,
+            "exact_change_steps": 71,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      }
+    },
+    "amount_3_length_45": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 140,
+        "exact_change_steps": 140,
+        "invalid_stops": 0,
+        "opposite_steps": 6,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 41,
+            "exact_change_steps": 41,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 8,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 10,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 9,
+            "exact_change_steps": 9,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 43,
+            "exact_change_steps": 43,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 24,
+            "exact_change_steps": 24,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 2,
+        "executed": 270,
+        "teacher_change_steps": 270,
+        "exact_steps": 157,
+        "exact_change_steps": 157,
+        "invalid_stops": 0,
+        "opposite_steps": 5,
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 8,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 45,
+            "exact_change_steps": 45,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 27,
+            "executed": 45,
+            "teacher_change_steps": 45,
+            "exact_steps": 39,
+            "exact_change_steps": 39,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      }
+    },
+    "amount_3_length_90": {
+      "model": {
+        "episodes": 6,
+        "completed": 0,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 218,
+        "exact_change_steps": 218,
+        "invalid_stops": 0,
+        "opposite_steps": 8,
+        "details": [
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 78,
+            "exact_change_steps": 78,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 8,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 10,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 9,
+            "exact_change_steps": 9,
+            "invalid_stop": false,
+            "opposed_steps": 3
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 84,
+            "exact_change_steps": 84,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 19,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 24,
+            "exact_change_steps": 24,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          }
+        ]
+      },
+      "baseline": {
+        "episodes": 6,
+        "completed": 1,
+        "executed": 540,
+        "teacher_change_steps": 540,
+        "exact_steps": 252,
+        "exact_change_steps": 252,
+        "invalid_stops": 0,
+        "opposite_steps": 7,
+        "details": [
+          {
+            "completed": true,
+            "first_error": null,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 90,
+            "exact_change_steps": 90,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 16,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 15,
+            "exact_change_steps": 15,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 9,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 8,
+            "exact_change_steps": 8,
+            "invalid_stop": false,
+            "opposed_steps": 0
+          },
+          {
+            "completed": false,
+            "first_error": 6,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 5,
+            "exact_change_steps": 5,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          },
+          {
+            "completed": false,
+            "first_error": 65,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 70,
+            "exact_change_steps": 70,
+            "invalid_stop": false,
+            "opposed_steps": 1
+          },
+          {
+            "completed": false,
+            "first_error": 27,
+            "executed": 90,
+            "teacher_change_steps": 90,
+            "exact_steps": 64,
+            "exact_change_steps": 64,
+            "invalid_stop": false,
+            "opposed_steps": 2
+          }
+        ]
+      }
+    }
+  },
+  "one_step": {
+    "familiar_mix": {
+      "total": 12,
+      "exact": 11,
+      "parent_exact": 10,
+      "invalid": 0
+    },
+    "renamed_world": {
+      "total": 12,
+      "exact": 10,
+      "parent_exact": 10,
+      "invalid": 1
+    },
+    "large_twelve_entities": {
+      "total": 12,
+      "exact": 11,
+      "parent_exact": 12,
+      "invalid": 1
+    },
+    "five_laws_ood": {
+      "total": 12,
+      "exact": 7,
+      "parent_exact": 7,
+      "invalid": 1
+    },
+    "amounts_5_to_8_ood": {
+      "total": 12,
+      "exact": 10,
+      "parent_exact": 9,
+      "invalid": 0
+    },
+    "unseen_boolean_tables": {
+      "total": 12,
+      "exact": 12,
+      "parent_exact": 12,
+      "invalid": 0
+    },
+    "simultaneous_compatible": {
+      "total": 12,
+      "exact": 12,
+      "parent_exact": 12,
+      "invalid": 0
+    },
+    "competing_resource": {
+      "total": 12,
+      "exact": 10,
+      "parent_exact": 11,
+      "invalid": 1
+    },
+    "opposing_relations": {
+      "total": 12,
+      "exact": 12,
+      "parent_exact": 12,
+      "invalid": 0
+    }
+  },
+  "type": "matched_ablation"
+}

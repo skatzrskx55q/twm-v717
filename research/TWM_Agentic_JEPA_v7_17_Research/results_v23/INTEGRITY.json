@@ -1,0 +1,18 @@
+{
+  "checkpoints/twm_v23_effect_decoder.pt": {
+    "bytes": 22389,
+    "sha256": "c97fbe69c1faa034ff1f98caaccff77dab7e0f5530343a2ea8192c17a11a52c6"
+  },
+  "checkpoints/twm_v23_graph_pointer.pt": {
+    "bytes": 33723,
+    "sha256": "c520f448b8eeace79f03c89babffe31719439897edf46029282e5d9b4b773925"
+  },
+  "checkpoints/twm_v2_hardneg_only.pt": {
+    "bytes": 451123,
+    "sha256": "96beac236dd917fa64e6954d726c0a7e31d1a5921fb10bb2caca253567b770ee"
+  },
+  "docs/TWM_MANIFEST_CONCEPT_v1.0_RU.md": {
+    "bytes": 44515,
+    "sha256": "ae379e7d5cd127c36fe218ed665abfba4483b8215a926ab5f3365b5289fca4ff"
+  }
+}

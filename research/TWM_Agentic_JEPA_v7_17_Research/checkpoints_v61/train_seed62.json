@@ -1,0 +1,124 @@
+{
+  "seed": 62,
+  "training_worlds": 25000,
+  "training_slots": 162472,
+  "epochs": 15,
+  "validation_worlds": 1300,
+  "validation_seed": 99001,
+  "elapsed_s": 7.83,
+  "best_validation_combined_score": 0.9950675368309021,
+  "last": {
+    "epoch": 15,
+    "train_loss": 0.023461,
+    "val_slot_accuracy": 0.988608,
+    "val_edit_accuracy": 0.998884,
+    "val_false_edits": 96
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.775498,
+      "val_slot_accuracy": 0.896653,
+      "val_edit_accuracy": 0.065848,
+      "val_false_edits": 43
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.863079,
+      "val_slot_accuracy": 0.901116,
+      "val_edit_accuracy": 0.309152,
+      "val_false_edits": 223
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.650661,
+      "val_slot_accuracy": 0.950323,
+      "val_edit_accuracy": 0.822545,
+      "val_false_edits": 264
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.32621,
+      "val_slot_accuracy": 0.960423,
+      "val_edit_accuracy": 0.97433,
+      "val_false_edits": 314
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.173916,
+      "val_slot_accuracy": 0.970757,
+      "val_edit_accuracy": 0.991071,
+      "val_false_edits": 241
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.088528,
+      "val_slot_accuracy": 0.973341,
+      "val_edit_accuracy": 0.998884,
+      "val_false_edits": 226
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.052602,
+      "val_slot_accuracy": 0.98532,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 125
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.039192,
+      "val_slot_accuracy": 0.988021,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 102
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.03307,
+      "val_slot_accuracy": 0.988726,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 96
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.028866,
+      "val_slot_accuracy": 0.989783,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 87
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.027497,
+      "val_slot_accuracy": 0.988608,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 97
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.028121,
+      "val_slot_accuracy": 0.98943,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 90
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.024655,
+      "val_slot_accuracy": 0.988961,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 94
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.023472,
+      "val_slot_accuracy": 0.990135,
+      "val_edit_accuracy": 1.0,
+      "val_false_edits": 84
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.023461,
+      "val_slot_accuracy": 0.988608,
+      "val_edit_accuracy": 0.998884,
+      "val_false_edits": 96
+    }
+  ]
+}

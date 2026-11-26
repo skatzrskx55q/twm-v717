@@ -1,0 +1,1130 @@
+{
+  "version": "7.1-research",
+  "status": "limited joint qualitative+quantitative neural experiment",
+  "seeds": [
+    710,
+    711
+  ],
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "numpy": "2.3.5"
+  },
+  "training": {
+    "710": {
+      "seed": 710,
+      "examples": 5400,
+      "steps": 1800,
+      "training_domains": [
+        "rooms",
+        "factory",
+        "warehouse"
+      ],
+      "max_training_amount": 3,
+      "max_training_conditions": 3,
+      "history": [
+        {
+          "step": 0,
+          "loss": 4.06848,
+          "batch_accuracy": [
+            0.5104166865348816,
+            0.2369791716337204,
+            0.0,
+            0.3229166567325592
+          ]
+        },
+        {
+          "step": 100,
+          "loss": 1.6823,
+          "batch_accuracy": [
+            0.8125,
+            0.78125,
+            0.7890625,
+            0.8177083134651184
+          ]
+        },
+        {
+          "step": 200,
+          "loss": 0.88347,
+          "batch_accuracy": [
+            0.9010416865348816,
+            0.9010416865348816,
+            0.9401041865348816,
+            0.9322916865348816
+          ]
+        },
+        {
+          "step": 300,
+          "loss": 0.78447,
+          "batch_accuracy": [
+            0.9114583134651184,
+            0.90625,
+            0.9453125,
+            0.9375
+          ]
+        },
+        {
+          "step": 400,
+          "loss": 0.61007,
+          "batch_accuracy": [
+            0.9427083134651184,
+            0.9453125,
+            0.9583333134651184,
+            0.9583333134651184
+          ]
+        },
+        {
+          "step": 500,
+          "loss": 0.62624,
+          "batch_accuracy": [
+            0.9010416865348816,
+            0.9140625,
+            0.9401041865348816,
+            0.9192708134651184
+          ]
+        },
+        {
+          "step": 600,
+          "loss": 0.33111,
+          "batch_accuracy": [
+            0.96875,
+            0.9661458134651184,
+            0.9765625,
+            0.9609375
+          ]
+        },
+        {
+          "step": 700,
+          "loss": 0.18921,
+          "batch_accuracy": [
+            0.9921875,
+            0.9921875,
+            0.9921875,
+            0.9895833134651184
+          ]
+        },
+        {
+          "step": 800,
+          "loss": 0.10332,
+          "batch_accuracy": [
+            0.9921875,
+            0.9973958134651184,
+            0.9947916865348816,
+            0.9921875
+          ]
+        },
+        {
+          "step": 900,
+          "loss": 0.06119,
+          "batch_accuracy": [
+            1.0,
+            0.9973958134651184,
+            0.9973958134651184,
+            1.0
+          ]
+        },
+        {
+          "step": 1000,
+          "loss": 0.0289,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1100,
+          "loss": 0.01161,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1200,
+          "loss": 0.00859,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1300,
+          "loss": 0.00854,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1400,
+          "loss": 0.00271,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1500,
+          "loss": 0.00319,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1600,
+          "loss": 0.0023,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1700,
+          "loss": 0.00171,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1799,
+          "loss": 0.00169,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "seconds": 16.81
+    },
+    "711": {
+      "seed": 711,
+      "examples": 3600,
+      "steps": 1800,
+      "training_domains": [
+        "rooms",
+        "factory",
+        "warehouse"
+      ],
+      "max_training_amount": 3,
+      "max_training_conditions": 3,
+      "history": [
+        {
+          "step": 0,
+          "loss": 4.07261,
+          "batch_accuracy": [
+            0.515625,
+            0.5130208134651184,
+            0.0,
+            0.3151041567325592
+          ]
+        },
+        {
+          "step": 100,
+          "loss": 1.83111,
+          "batch_accuracy": [
+            0.7473958134651184,
+            0.71875,
+            0.796875,
+            0.7994791865348816
+          ]
+        },
+        {
+          "step": 200,
+          "loss": 1.04086,
+          "batch_accuracy": [
+            0.8541666865348816,
+            0.8541666865348816,
+            0.9036458134651184,
+            0.90625
+          ]
+        },
+        {
+          "step": 300,
+          "loss": 0.77481,
+          "batch_accuracy": [
+            0.90625,
+            0.9036458134651184,
+            0.9375,
+            0.9322916865348816
+          ]
+        },
+        {
+          "step": 400,
+          "loss": 0.65317,
+          "batch_accuracy": [
+            0.9114583134651184,
+            0.9088541865348816,
+            0.9453125,
+            0.9348958134651184
+          ]
+        },
+        {
+          "step": 500,
+          "loss": 0.46271,
+          "batch_accuracy": [
+            0.9661458134651184,
+            0.9583333134651184,
+            0.9609375,
+            0.96875
+          ]
+        },
+        {
+          "step": 600,
+          "loss": 0.19885,
+          "batch_accuracy": [
+            0.9869791865348816,
+            0.9817708134651184,
+            0.9947916865348816,
+            0.9817708134651184
+          ]
+        },
+        {
+          "step": 700,
+          "loss": 0.19883,
+          "batch_accuracy": [
+            0.9869791865348816,
+            0.9817708134651184,
+            0.9791666865348816,
+            0.984375
+          ]
+        },
+        {
+          "step": 800,
+          "loss": 0.07528,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            0.9973958134651184,
+            1.0
+          ]
+        },
+        {
+          "step": 900,
+          "loss": 0.0409,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1000,
+          "loss": 0.01703,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1100,
+          "loss": 0.00612,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1200,
+          "loss": 0.00515,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1300,
+          "loss": 0.00374,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1400,
+          "loss": 0.00339,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1500,
+          "loss": 0.00255,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1600,
+          "loss": 0.00161,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1700,
+          "loss": 0.00164,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "step": 1799,
+          "loss": 0.00101,
+          "batch_accuracy": [
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "seconds": 18.94
+    }
+  },
+  "primary": {
+    "710": {
+      "suites": {
+        "seen_rooms": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "domain_magic": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "domain_biology": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "unseen_names": {
+          "count": 120,
+          "correct": 119,
+          "state_correct": 119,
+          "event_correct": 119,
+          "numeric_correct": 119,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "four_conditions": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "amount_4": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "amount_5": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "twenty_entities": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        }
+      },
+      "counterfactual": {
+        "pairs": 100,
+        "correct_sides": 200,
+        "total_sides": 200
+      },
+      "renaming": {
+        "original": 100,
+        "renamed": 100,
+        "count": 100
+      },
+      "rollouts": {
+        "count": 12,
+        "full_success": 12,
+        "exact_steps": 360,
+        "total_steps": 360,
+        "changed_teacher_steps": 152,
+        "episodes": [
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 17
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 11
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 13
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 13
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 8
+          }
+        ]
+      }
+    },
+    "711": {
+      "suites": {
+        "seen_rooms": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "domain_magic": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "domain_biology": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "unseen_names": {
+          "count": 120,
+          "correct": 119,
+          "state_correct": 119,
+          "event_correct": 119,
+          "numeric_correct": 119,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "four_conditions": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "amount_4": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        },
+        "amount_5": {
+          "count": 120,
+          "correct": 119,
+          "state_correct": 119,
+          "event_correct": 119,
+          "numeric_correct": 120,
+          "relations_correct": 119,
+          "changed": 60,
+          "invalid": 0
+        },
+        "twenty_entities": {
+          "count": 120,
+          "correct": 120,
+          "state_correct": 120,
+          "event_correct": 120,
+          "numeric_correct": 120,
+          "relations_correct": 120,
+          "changed": 60,
+          "invalid": 0
+        }
+      },
+      "counterfactual": {
+        "pairs": 100,
+        "correct_sides": 200,
+        "total_sides": 200
+      },
+      "renaming": {
+        "original": 100,
+        "renamed": 100,
+        "count": 100
+      },
+      "rollouts": {
+        "count": 12,
+        "full_success": 12,
+        "exact_steps": 360,
+        "total_steps": 360,
+        "changed_teacher_steps": 152,
+        "episodes": [
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 17
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 14
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 12
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 11
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 13
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 13
+          },
+          {
+            "steps": 30,
+            "exact_steps": 30,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 8
+          }
+        ]
+      }
+    }
+  },
+  "extended": {
+    "710": {
+      "amount_stress": {
+        "4": {
+          "count": 100,
+          "correct": 100,
+          "state_correct": 100,
+          "event_correct": 100,
+          "numeric_correct": 100,
+          "relations_correct": 100,
+          "changed": 50,
+          "invalid": 0
+        },
+        "5": {
+          "count": 100,
+          "correct": 99,
+          "state_correct": 100,
+          "event_correct": 99,
+          "numeric_correct": 100,
+          "relations_correct": 100,
+          "changed": 50,
+          "invalid": 0
+        },
+        "6": {
+          "count": 100,
+          "correct": 95,
+          "state_correct": 97,
+          "event_correct": 95,
+          "numeric_correct": 98,
+          "relations_correct": 98,
+          "changed": 50,
+          "invalid": 0
+        },
+        "7": {
+          "count": 100,
+          "correct": 85,
+          "state_correct": 86,
+          "event_correct": 87,
+          "numeric_correct": 89,
+          "relations_correct": 93,
+          "changed": 50,
+          "invalid": 0
+        },
+        "8": {
+          "count": 100,
+          "correct": 84,
+          "state_correct": 86,
+          "event_correct": 84,
+          "numeric_correct": 87,
+          "relations_correct": 93,
+          "changed": 50,
+          "invalid": 0
+        },
+        "9": {
+          "count": 100,
+          "correct": 75,
+          "state_correct": 77,
+          "event_correct": 77,
+          "numeric_correct": 79,
+          "relations_correct": 88,
+          "changed": 50,
+          "invalid": 0
+        }
+      },
+      "counterfactuals": {
+        "relation_polarity": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 50,
+          "both_correct_discriminating": 50
+        },
+        "amount_change": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 50,
+          "both_correct_discriminating": 50
+        },
+        "mode_change": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 54,
+          "both_correct_discriminating": 54
+        }
+      },
+      "ninety_step_rollouts": {
+        "full_success": 10,
+        "exact_steps": 900,
+        "total_steps": 900,
+        "episodes": [
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 40
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 48
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 36
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 38
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 36
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 40
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          }
+        ]
+      }
+    },
+    "711": {
+      "amount_stress": {
+        "4": {
+          "count": 100,
+          "correct": 100,
+          "state_correct": 100,
+          "event_correct": 100,
+          "numeric_correct": 100,
+          "relations_correct": 100,
+          "changed": 50,
+          "invalid": 0
+        },
+        "5": {
+          "count": 100,
+          "correct": 99,
+          "state_correct": 100,
+          "event_correct": 99,
+          "numeric_correct": 100,
+          "relations_correct": 100,
+          "changed": 50,
+          "invalid": 0
+        },
+        "6": {
+          "count": 100,
+          "correct": 99,
+          "state_correct": 99,
+          "event_correct": 99,
+          "numeric_correct": 99,
+          "relations_correct": 100,
+          "changed": 50,
+          "invalid": 0
+        },
+        "7": {
+          "count": 100,
+          "correct": 91,
+          "state_correct": 91,
+          "event_correct": 92,
+          "numeric_correct": 91,
+          "relations_correct": 96,
+          "changed": 50,
+          "invalid": 0
+        },
+        "8": {
+          "count": 100,
+          "correct": 77,
+          "state_correct": 78,
+          "event_correct": 87,
+          "numeric_correct": 82,
+          "relations_correct": 91,
+          "changed": 50,
+          "invalid": 0
+        },
+        "9": {
+          "count": 100,
+          "correct": 76,
+          "state_correct": 77,
+          "event_correct": 83,
+          "numeric_correct": 77,
+          "relations_correct": 92,
+          "changed": 50,
+          "invalid": 0
+        }
+      },
+      "counterfactuals": {
+        "relation_polarity": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 50,
+          "both_correct_discriminating": 50
+        },
+        "amount_change": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 50,
+          "both_correct_discriminating": 50
+        },
+        "mode_change": {
+          "count": 100,
+          "both_correct": 100,
+          "discriminating_pairs": 54,
+          "both_correct_discriminating": 54
+        }
+      },
+      "ninety_step_rollouts": {
+        "full_success": 9,
+        "exact_steps": 877,
+        "total_steps": 900,
+        "episodes": [
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 40
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 48
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 36
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 38
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 37
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 36
+          },
+          {
+            "steps": 90,
+            "exact_steps": 90,
+            "first_error": null,
+            "fully_correct": true,
+            "changed_teacher_steps": 40
+          },
+          {
+            "steps": 90,
+            "exact_steps": 67,
+            "first_error": 68,
+            "fully_correct": false,
+            "changed_teacher_steps": 37
+          }
+        ]
+      }
+    }
+  },
+  "tests": {
+    "v71": 11,
+    "v70_regression": 10,
+    "full_historical_regression_completed": false
+  }
+}

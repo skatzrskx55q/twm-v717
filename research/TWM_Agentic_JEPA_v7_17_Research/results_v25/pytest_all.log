@@ -1,0 +1,18 @@
+
+==================================== ERRORS ====================================
+_________ ERROR collecting original_agentic_jepa/tests/test_forward.py _________
+ImportError while importing test module '/mnt/data/TWM_Agentic_JEPA_v2_5_Local/original_agentic_jepa/tests/test_forward.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+original_agentic_jepa/tests/test_forward.py:6: in <module>
+    from src.model import AgenticJEPAModel, StateEncoder, ActionEncoder, JEPAPredictor
+original_agentic_jepa/src/model.py:11: in <module>
+    from transformers import AutoModel, AutoConfig, BitsAndBytesConfig
+E   ModuleNotFoundError: No module named 'transformers'
+=========================== short test summary info ============================
+ERROR original_agentic_jepa/tests/test_forward.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 1.16s

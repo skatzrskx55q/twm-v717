@@ -1,0 +1,65 @@
+{
+  "release": "7.16",
+  "previous_release": "7.15",
+  "previous_archive_sha256": "7b1d10b9c713fc2f9ded42a8575cde5520904e8691c5c4b5fd75af300533c1ee",
+  "previous_file_count": 1746,
+  "all_previous_files_verified_byte_exact": true,
+  "added_files_excluding_release_manifests": [
+    "TWM_V716_Development_Report_RU.md",
+    "TWM_V716_Results.json",
+    "V716_LOCAL_DEVELOPMENT.md",
+    "V716_README.md",
+    "checkpoints_v716/checkpoint_861.pt",
+    "checkpoints_v716/checkpoint_862.pt",
+    "checkpoints_v716/checkpoint_863.pt",
+    "checkpoints_v716/train_861.json",
+    "checkpoints_v716/train_862.json",
+    "checkpoints_v716/train_863.json",
+    "results_v716/audit_A.json",
+    "results_v716/audit_B.json",
+    "results_v716/summary.json",
+    "results_v716/test_groups.json",
+    "tests/test_v716.py",
+    "twm_v716/__init__.py",
+    "twm_v716/diagnostics.py",
+    "twm_v716/evaluate.py",
+    "twm_v716/inference.py",
+    "twm_v716/model.py",
+    "twm_v716/train.py"
+  ],
+  "primary_research_result": "First-error subset attribution and counterfactual ranking implemented; no robust OOD sequence transfer demonstrated",
+  "parents": [
+    "checkpoints_v715/checkpoint_851.pt",
+    "checkpoints_v715/checkpoint_852.pt"
+  ],
+  "new_checkpoints": [
+    {
+      "name": "checkpoint_861.pt",
+      "mode": "hard",
+      "parent": "851"
+    },
+    {
+      "name": "checkpoint_862.pt",
+      "mode": "hard",
+      "parent": "852"
+    },
+    {
+      "name": "checkpoint_863.pt",
+      "mode": "control",
+      "parent": "851"
+    }
+  ],
+  "audits": {
+    "audit_A_seed": 9160000,
+    "audit_B_seed": 9260000,
+    "episodes_per_schedule_per_model": 4,
+    "steps": 90,
+    "static_worlds_per_model_per_audit": 42,
+    "ood_scrambled_full_histories": "0/4 on both audits for parents and newly trained models"
+  },
+  "tests": {
+    "passed": 1298,
+    "historical_expected_xfail": 1,
+    "nonoverlapping_groups": 3
+  }
+}

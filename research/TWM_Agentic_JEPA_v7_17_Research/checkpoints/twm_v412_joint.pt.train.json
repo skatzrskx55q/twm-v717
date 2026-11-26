@@ -1,0 +1,33 @@
+{
+  "seed": 41202,
+  "steps": 550,
+  "independent_heldout_pair_accuracy": 0.71375,
+  "history": [
+    {
+      "step": 110,
+      "loss": 0.53741,
+      "validation_accuracy": 0.70703
+    },
+    {
+      "step": 220,
+      "loss": 0.54837,
+      "validation_accuracy": 0.7168
+    },
+    {
+      "step": 330,
+      "loss": 0.51467,
+      "validation_accuracy": 0.69141
+    },
+    {
+      "step": 440,
+      "loss": 0.54157,
+      "validation_accuracy": 0.69531
+    },
+    {
+      "step": 550,
+      "loss": 0.62699,
+      "validation_accuracy": 0.6875
+    }
+  ],
+  "note": "neural SECONDARY pair matching/veto only; Bayesian posterior and planner are symbolic"
+}
